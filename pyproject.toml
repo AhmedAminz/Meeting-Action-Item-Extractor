@@ -1,0 +1,33 @@
+[project]
+name = "meeting-action-item-extractor"
+version = "0.1.0"
+description = "NLP system for extracting structured action items, assignees, and deadlines from meeting transcripts."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.0",
+]
+
+[project.optional-dependencies]
+# Planned downstream stacks (not yet implemented)
+ml = [
+    "torch",
+    "transformers",
+    "peft",
+    "accelerate",
+    "scikit-learn",
+]
+app = [
+    "fastapi",
+    "uvicorn",
+    "streamlit",
+    "python-dateutil",
+]
+dev = [
+    "pytest",
+    "ruff",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

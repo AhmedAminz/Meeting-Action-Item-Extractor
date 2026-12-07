@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+ENV/
+
+# Testing & caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Jupyter & editors
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# OS & archives
+.DS_Store
+Thumbs.db
+*.zip
+*.tar.gz
+
+# Environments & secrets
+.env
+.env.*
+
+# Raw and bulk derived datasets (reproducible via scripts/)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/transcripts/
+data/processed/candidates/
+
+# Model weights, logs, and training outputs
+models/
+outputs/
+checkpoints/
+mlruns/
+logs/
+*.bin
+*.safetensors
+*.pt
+*.pth

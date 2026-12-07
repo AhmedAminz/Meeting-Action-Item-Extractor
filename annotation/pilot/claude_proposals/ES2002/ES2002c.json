@@ -1,0 +1,225 @@
+{
+  "meeting_id": "ES2002c",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "Work on the design with Play-Doh",
+      "assignee": {
+        "participant_ids": [
+          "A",
+          "C"
+        ],
+        "global_ids": [
+          "MEE006",
+          "MEE007"
+        ],
+        "roles": [
+          "Industrial Designer",
+          "User Interface Designer"
+        ],
+        "names": [
+          "David",
+          "Craig"
+        ],
+        "type": "GROUP",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "the next meeting's gonna be in thirty minutes",
+        "normalized_date": "2004-12-13",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0958",
+          "speaker_id": "B",
+          "da_id": "ES2002c.B.dialog-act.dharshi.313"
+        },
+        {
+          "utterance_id": "U0961",
+          "speaker_id": "B",
+          "da_id": "ES2002c.B.dialog-act.dharshi.315"
+        },
+        {
+          "utterance_id": "U1015",
+          "speaker_id": "B",
+          "da_id": "ES2002c.B.dialog-act.dharshi.335"
+        },
+        {
+          "utterance_id": "U1019",
+          "speaker_id": "A",
+          "da_id": "ES2002c.A.dialog-act.dharshi.242"
+        }
+      ],
+      "uncertainty_notes": "\"The designers\" read as Industrial Designer and User Interface Designer. U0959 refers to tasks shown on screen; the Marketing Expert's task is never spoken, so no record was created for it.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "Get the minutes up",
+      "assignee": {
+        "participant_ids": [
+          "B"
+        ],
+        "global_ids": [
+          "FEE005"
+        ],
+        "roles": [
+          "Project Manager"
+        ],
+        "names": [
+          "Laura"
+        ],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "as soon as possible",
+        "normalized_date": null,
+        "status": "EXPLICIT"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0965",
+          "speaker_id": "B",
+          "da_id": "ES2002c.B.dialog-act.dharshi.318"
+        }
+      ],
+      "uncertainty_notes": "Absent from the AMI action summary.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A003",
+      "action_status": "PROPOSED",
+      "task_text": "Check back on whether case materials can be combined",
+      "assignee": {
+        "participant_ids": [
+          "A"
+        ],
+        "global_ids": [
+          "MEE006"
+        ],
+        "roles": [
+          "Industrial Designer"
+        ],
+        "names": [
+          "David"
+        ],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0373",
+          "speaker_id": "A",
+          "da_id": "ES2002c.A.dialog-act.dharshi.65"
+        },
+        {
+          "utterance_id": "U0374",
+          "speaker_id": "A",
+          "da_id": "ES2002c.A.dialog-act.dharshi.66"
+        },
+        {
+          "utterance_id": "U0375",
+          "speaker_id": "B",
+          "da_id": "ES2002c.B.dialog-act.dharshi.94"
+        }
+      ],
+      "uncertainty_notes": "Offer that nobody takes up.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A004",
+      "action_status": "PROPOSED",
+      "task_text": "Discuss how to incorporate the logo/slogan in the design",
+      "assignee": {
+        "participant_ids": [
+          "A",
+          "C"
+        ],
+        "global_ids": [
+          "MEE006",
+          "MEE007"
+        ],
+        "roles": [
+          "Industrial Designer",
+          "User Interface Designer"
+        ],
+        "names": [
+          "David",
+          "Craig"
+        ],
+        "type": "GROUP",
+        "status": "INFERRED"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0978",
+          "speaker_id": "A",
+          "da_id": "ES2002c.A.dialog-act.dharshi.233"
+        },
+        {
+          "utterance_id": "U0981",
+          "speaker_id": "B",
+          "da_id": "ES2002c.B.dialog-act.dharshi.322"
+        },
+        {
+          "utterance_id": "U0983",
+          "speaker_id": "A",
+          "da_id": "ES2002c.A.dialog-act.dharshi.235"
+        }
+      ],
+      "uncertainty_notes": "PM hands it to \"you guys\"; the Industrial Designer says it also involves marketing and function. Could be COMMITTED under the authority rule.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A005",
+      "action_status": "NON_ACTION",
+      "task_text": "Put the slogan on the casing",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0927",
+          "speaker_id": "D",
+          "da_id": "ES2002c.D.dialog-act.dharshi.340"
+        },
+        {
+          "utterance_id": "U0929",
+          "speaker_id": "B",
+          "da_id": "ES2002c.B.dialog-act.dharshi.301"
+        },
+        {
+          "utterance_id": "U0934",
+          "speaker_id": "B",
+          "da_id": "ES2002c.B.dialog-act.dharshi.304"
+        }
+      ],
+      "uncertainty_notes": "Hard negative: a design decision.",
+      "needs_review": true
+    }
+  ]
+}
