@@ -45,6 +45,7 @@ Meeting-Action-Item-Extractor/
 │       ├── candidates/                  # AMI <actions> + summlink JSONs (gitignored)
 │       └── led_dataset/                 # Seq2Seq JSONL files (gitignored)
 ├── docs/
+│   ├── baselines.md                     # Baseline designs and benchmark results (B0, B1, ...)
 │   └── evaluation.md                    # Evaluation harness methodology and CLI usage
 ├── scripts/
 │   ├── build_ami_prep.py                # Extracts transcripts, dialogue acts, and silver candidates
@@ -52,10 +53,14 @@ Meeting-Action-Item-Extractor/
 │   ├── generate_silver_proposals.py     # Builds schema-valid silver proposals across all 139 meetings
 │   ├── validate_annotations.py          # Pydantic schema + transcript cross-check validator
 │   ├── prepare_led_dataset.py           # Exports LED-ready train/val/test JSONL splits
-│   └── evaluate.py                      # Evaluates predictions against curated gold splits
+│   ├── evaluate.py                      # Evaluates predictions against curated gold splits
+│   └── run_baseline_b0.py               # Runs and evaluates rule baseline B0
 ├── src/
-│   └── eval/                            # Matching and component/end-to-end metric modules
+│   ├── baselines/                       # Baseline detectors (B0 rule, ...)
+│   ├── eval/                            # Matching and component/end-to-end metric modules
+│   └── extractors/                      # Deterministic slot and temporal normalizers
 ├── tests/
+│   ├── test_date_normalizer.py          # Unit tests for date normalization and B0
 │   └── test_eval_harness.py             # Unit tests for evaluation harness
 ├── pyproject.toml
 └── README.md
