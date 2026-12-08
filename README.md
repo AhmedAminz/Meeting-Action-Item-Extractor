@@ -12,6 +12,7 @@ NLP pipeline for processing meeting transcripts to detect actionable commitments
   - **Full AMI Silver Proposals (`annotation/dataset/ai_proposed/`):** `139` meetings (`315` records) derived from AMI `<actions>`, `summlink`, role-to-speaker resolution, and mined `NON_ACTION` hard negatives.
   - **Series-Grouped Splits (`data/processed/splits.json`):** `36` meeting series grouped without series-level leakage (`train: 98`, `val: 20`, `test: 21`).
   - **Seq2Seq Dataset (`data/processed/led_dataset/`):** Reproducible `{train,val,test}.jsonl` ready for `allenai/led-large-16384` experiments.
+- **Evaluation Harness (`src/eval/`, `scripts/evaluate.py`):** Completed. See [`docs/evaluation.md`](docs/evaluation.md).
 - **Phases 4–6 (`allenai/led-large-16384` modeling, Evaluation, FastAPI/Streamlit app):** Planned; not yet implemented.
 
 ## Repository Structure
@@ -43,12 +44,19 @@ Meeting-Action-Item-Extractor/
 │       ├── transcripts/                 # Normalized utterance JSONs (gitignored)
 │       ├── candidates/                  # AMI <actions> + summlink JSONs (gitignored)
 │       └── led_dataset/                 # Seq2Seq JSONL files (gitignored)
+├── docs/
+│   └── evaluation.md                    # Evaluation harness methodology and CLI usage
 ├── scripts/
 │   ├── build_ami_prep.py                # Extracts transcripts, dialogue acts, and silver candidates
 │   ├── build_dataset_splits.py          # Generates series-grouped train/val/test splits
 │   ├── generate_silver_proposals.py     # Builds schema-valid silver proposals across all 139 meetings
 │   ├── validate_annotations.py          # Pydantic schema + transcript cross-check validator
-│   └── prepare_led_dataset.py           # Exports LED-ready train/val/test JSONL splits
+│   ├── prepare_led_dataset.py           # Exports LED-ready train/val/test JSONL splits
+│   └── evaluate.py                      # Evaluates predictions against curated gold splits
+├── src/
+│   └── eval/                            # Matching and component/end-to-end metric modules
+├── tests/
+│   └── test_eval_harness.py             # Unit tests for evaluation harness
 ├── pyproject.toml
 └── README.md
 ```
