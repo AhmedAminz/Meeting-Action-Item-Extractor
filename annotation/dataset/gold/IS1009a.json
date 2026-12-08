@@ -1,0 +1,164 @@
+{
+  "meeting_id": "IS1009a",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "Work on the working design (technical-functional design)",
+      "assignee": {
+        "participant_ids": [
+          "C"
+        ],
+        "global_ids": [
+          "FIO084"
+        ],
+        "roles": [
+          "Industrial Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "in about thirty minutes",
+        "normalized_date": "2004-12-13",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0285",
+          "speaker_id": "A",
+          "da_id": "IS1009a.A.dialog-act.dharshi.124"
+        },
+        {
+          "utterance_id": "U0287",
+          "speaker_id": "C",
+          "da_id": "IS1009a.C.dialog-act.dharshi.55"
+        },
+        {
+          "utterance_id": "U0292",
+          "speaker_id": "C",
+          "da_id": "IS1009a.C.dialog-act.dharshi.57"
+        },
+        {
+          "utterance_id": "U0325",
+          "speaker_id": "C",
+          "da_id": "IS1009a.C.dialog-act.dharshi.61"
+        },
+        {
+          "utterance_id": "U0336",
+          "speaker_id": "A",
+          "da_id": "IS1009a.A.dialog-act.dharshi.152"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "Work on the functional design and technical functions",
+      "assignee": {
+        "participant_ids": [
+          "B"
+        ],
+        "global_ids": [
+          "FIO087"
+        ],
+        "roles": [
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "in about thirty minutes",
+        "normalized_date": "2004-12-13",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0294",
+          "speaker_id": "A",
+          "da_id": "IS1009a.A.dialog-act.dharshi.129"
+        },
+        {
+          "utterance_id": "U0298",
+          "speaker_id": "A",
+          "da_id": "IS1009a.A.dialog-act.dharshi.131"
+        },
+        {
+          "utterance_id": "U0299",
+          "speaker_id": "B",
+          "da_id": "IS1009a.B.dialog-act.dharshi.45"
+        },
+        {
+          "utterance_id": "U0328",
+          "speaker_id": "B",
+          "da_id": "IS1009a.B.dialog-act.dharshi.48"
+        },
+        {
+          "utterance_id": "U0336",
+          "speaker_id": "A",
+          "da_id": "IS1009a.A.dialog-act.dharshi.152"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A003",
+      "action_status": "COMMITTED",
+      "task_text": "Come up with user requirement specifications including friendliness and price justification",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "FIO089"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "in about thirty minutes",
+        "normalized_date": "2004-12-13",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0300",
+          "speaker_id": "A",
+          "da_id": "IS1009a.A.dialog-act.dharshi.132"
+        },
+        {
+          "utterance_id": "U0301",
+          "speaker_id": "A",
+          "da_id": "IS1009a.A.dialog-act.dharshi.133"
+        },
+        {
+          "utterance_id": "U0307",
+          "speaker_id": "D",
+          "da_id": "IS1009a.D.dialog-act.dharshi.70"
+        },
+        {
+          "utterance_id": "U0323",
+          "speaker_id": "D",
+          "da_id": "IS1009a.D.dialog-act.dharshi.72"
+        },
+        {
+          "utterance_id": "U0336",
+          "speaker_id": "A",
+          "da_id": "IS1009a.A.dialog-act.dharshi.152"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    }
+  ]
+}

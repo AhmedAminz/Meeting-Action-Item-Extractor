@@ -1,0 +1,87 @@
+{
+  "meeting_id": "ES2003b",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "PROPOSED",
+      "task_text": "Email the Project Manager if anything needs to be rectified",
+      "assignee": {
+        "participant_ids": [
+          "A",
+          "C",
+          "D"
+        ],
+        "global_ids": [
+          "MEE011",
+          "MEE012",
+          "MEE010"
+        ],
+        "roles": [
+          "User Interface Designer",
+          "Marketing Expert",
+          "Industrial Designer"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "INFERRED"
+      },
+      "deadline": {
+        "raw_text": "as soon as possible",
+        "normalized_date": null,
+        "status": "EXPLICIT"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0728",
+          "speaker_id": "B",
+          "da_id": "ES2003b.B.dialog-act.vkaraisk.278"
+        }
+      ],
+      "uncertainty_notes": "Conditional invitation (\"Feel free to email me if...\").",
+      "needs_review": true
+    },
+    {
+      "action_id": "A002",
+      "action_status": "PROPOSED",
+      "task_text": "Consider incorporating the slogan and two Rs when thinking about shapes",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "MEE010"
+        ],
+        "roles": [
+          "Industrial Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "INFERRED"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0779",
+          "speaker_id": "B",
+          "da_id": "ES2003b.B.dialog-act.vkaraisk.306"
+        },
+        {
+          "utterance_id": "U0780",
+          "speaker_id": "B",
+          "da_id": "ES2003b.B.dialog-act.vkaraisk.307"
+        },
+        {
+          "utterance_id": "U0782",
+          "speaker_id": "B",
+          "da_id": "ES2003b.B.dialog-act.vkaraisk.308"
+        }
+      ],
+      "uncertainty_notes": "Tentative design consideration (\"might be something you could consider\").",
+      "needs_review": true
+    }
+  ]
+}

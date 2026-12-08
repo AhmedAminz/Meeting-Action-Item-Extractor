@@ -1,0 +1,41 @@
+{
+  "meeting_id": "ES2014c",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "The User Interface Designer and the Industrial Designer will construct the prototype",
+      "assignee": {
+        "participant_ids": [
+          "B",
+          "C"
+        ],
+        "global_ids": [
+          "MEE054",
+          "FEE055"
+        ],
+        "roles": [
+          "Industrial Designer",
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0917",
+          "speaker_id": "A",
+          "da_id": "ES2014c.A.dialog-act.s9553330.275"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    }
+  ]
+}

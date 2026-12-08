@@ -1,0 +1,156 @@
+{
+  "meeting_id": "ES2016b",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "The industrial designer will work on components",
+      "assignee": {
+        "participant_ids": [
+          "B"
+        ],
+        "global_ids": [
+          "MEO062"
+        ],
+        "roles": [
+          "Industrial Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0745",
+          "speaker_id": "A",
+          "da_id": "ES2016b.A.dialog-act.vkaraisk.286"
+        },
+        {
+          "utterance_id": "U0746",
+          "speaker_id": "B",
+          "da_id": "ES2016b.B.dialog-act.vkaraisk.157"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "The team will explore the option of a two-piece remote",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0749",
+          "speaker_id": "A",
+          "da_id": "ES2016b.A.dialog-act.vkaraisk.289"
+        },
+        {
+          "utterance_id": "U0750",
+          "speaker_id": "A",
+          "da_id": "ES2016b.A.dialog-act.vkaraisk.290"
+        },
+        {
+          "utterance_id": "U0751",
+          "speaker_id": "B",
+          "da_id": "ES2016b.B.dialog-act.vkaraisk.158"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A003",
+      "action_status": "COMMITTED",
+      "task_text": "The user interface designer will explore how well a rounded, ergonomic remote and a two-piece remote work with the user",
+      "assignee": {
+        "participant_ids": [
+          "C"
+        ],
+        "global_ids": [
+          "MEE063"
+        ],
+        "roles": [
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0753",
+          "speaker_id": "A",
+          "da_id": "ES2016b.A.dialog-act.vkaraisk.291"
+        },
+        {
+          "utterance_id": "U0754",
+          "speaker_id": "C",
+          "da_id": "ES2016b.C.dialog-act.vkaraisk.163"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A004",
+      "action_status": "COMMITTED",
+      "task_text": "The marketing expert will examine trend watching reports",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "FEE064"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0741",
+          "speaker_id": "A",
+          "da_id": "ES2016b.A.dialog-act.vkaraisk.284"
+        },
+        {
+          "utterance_id": "U0742",
+          "speaker_id": "D",
+          "da_id": "ES2016b.D.dialog-act.vkaraisk.149"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    }
+  ]
+}

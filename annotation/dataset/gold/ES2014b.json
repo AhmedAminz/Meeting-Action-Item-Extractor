@@ -1,0 +1,110 @@
+{
+  "meeting_id": "ES2014b",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "Look into Dolby surround remote controls and continue working on remote functions",
+      "assignee": {
+        "participant_ids": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "global_ids": [
+          "MEE053",
+          "MEE054",
+          "FEE055",
+          "MEE056"
+        ],
+        "roles": [
+          "Project Manager",
+          "Industrial Designer",
+          "User Interface Designer",
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "forty minutes",
+        "normalized_date": "2005-03-02",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0857",
+          "speaker_id": "B",
+          "da_id": "ES2014b.B.dialog-act.s9553330.247"
+        },
+        {
+          "utterance_id": "U0858",
+          "speaker_id": "A",
+          "da_id": "ES2014b.A.dialog-act.s9553330.267"
+        },
+        {
+          "utterance_id": "U0859",
+          "speaker_id": "D",
+          "da_id": "ES2014b.D.dialog-act.s9553330.193"
+        },
+        {
+          "utterance_id": "U0860",
+          "speaker_id": "C",
+          "da_id": "ES2014b.C.dialog-act.s9553330.157"
+        },
+        {
+          "utterance_id": "U0864",
+          "speaker_id": "A",
+          "da_id": "ES2014b.A.dialog-act.s9553330.270"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "Write the minutes of this meeting",
+      "assignee": {
+        "participant_ids": [
+          "A"
+        ],
+        "global_ids": [
+          "MEE053"
+        ],
+        "roles": [
+          "Project Manager"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "forty minutes",
+        "normalized_date": "2005-03-02",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0861",
+          "speaker_id": "A",
+          "da_id": "ES2014b.A.dialog-act.s9553330.268"
+        },
+        {
+          "utterance_id": "U0862",
+          "speaker_id": "D",
+          "da_id": "ES2014b.D.dialog-act.s9553330.194"
+        },
+        {
+          "utterance_id": "U0864",
+          "speaker_id": "A",
+          "da_id": "ES2014b.A.dialog-act.s9553330.270"
+        }
+      ],
+      "uncertainty_notes": "Absent from AMI action summary.",
+      "needs_review": false
+    }
+  ]
+}

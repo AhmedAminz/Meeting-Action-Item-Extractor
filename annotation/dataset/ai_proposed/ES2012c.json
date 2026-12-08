@@ -1,0 +1,151 @@
+{
+  "meeting_id": "ES2012c",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "The marketing expert will be doing the product evaulation",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "MEE048"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0052",
+          "speaker_id": "A",
+          "da_id": "ES2012c.A.dialog-act.vkaraisk.49"
+        },
+        {
+          "utterance_id": "U0899",
+          "speaker_id": "A",
+          "da_id": "ES2012c.A.dialog-act.vkaraisk.328"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "The interface designer will be looking at the look, feel, and design",
+      "assignee": {
+        "participant_ids": [
+          "C"
+        ],
+        "global_ids": [
+          "FEE047"
+        ],
+        "roles": [
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "for the next meeting",
+        "normalized_date": "2005-02-23",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0050",
+          "speaker_id": "A",
+          "da_id": "ES2012c.A.dialog-act.vkaraisk.47"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A003",
+      "action_status": "COMMITTED",
+      "task_text": "The industrial specialist will be looking at how the user uses the product",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0051",
+          "speaker_id": "A",
+          "da_id": "ES2012c.A.dialog-act.vkaraisk.48"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A004",
+      "action_status": "COMMITTED",
+      "task_text": "The interface designer and industrial specialist will be producing a model of the product",
+      "assignee": {
+        "participant_ids": [
+          "C"
+        ],
+        "global_ids": [
+          "FEE047"
+        ],
+        "roles": [
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0053",
+          "speaker_id": "A",
+          "da_id": "ES2012c.A.dialog-act.vkaraisk.50"
+        },
+        {
+          "utterance_id": "U0888",
+          "speaker_id": "A",
+          "da_id": "ES2012c.A.dialog-act.vkaraisk.322"
+        },
+        {
+          "utterance_id": "U0889",
+          "speaker_id": "A",
+          "da_id": "ES2012c.A.dialog-act.vkaraisk.323"
+        },
+        {
+          "utterance_id": "U0895",
+          "speaker_id": "A",
+          "da_id": "ES2012c.A.dialog-act.vkaraisk.325"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    }
+  ]
+}

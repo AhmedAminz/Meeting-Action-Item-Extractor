@@ -1,0 +1,57 @@
+{
+  "meeting_id": "ES2004a",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "The group will prepare for the functional design meeting to discuss the components and functions of the product",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0043",
+          "speaker_id": "B",
+          "da_id": "ES2004a.B.dialog-act.s9553330.32"
+        },
+        {
+          "utterance_id": "U0044",
+          "speaker_id": "B",
+          "da_id": "ES2004a.B.dialog-act.s9553330.33"
+        },
+        {
+          "utterance_id": "U0045",
+          "speaker_id": "B",
+          "da_id": "ES2004a.B.dialog-act.s9553330.34"
+        },
+        {
+          "utterance_id": "U0046",
+          "speaker_id": "B",
+          "da_id": "ES2004a.B.dialog-act.s9553330.35"
+        },
+        {
+          "utterance_id": "U0447",
+          "speaker_id": "B",
+          "da_id": "ES2004a.B.dialog-act.s9553330.172"
+        },
+        {
+          "utterance_id": "U0449",
+          "speaker_id": "B",
+          "da_id": "ES2004a.B.dialog-act.s9553330.174"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    }
+  ]
+}

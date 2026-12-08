@@ -1,0 +1,46 @@
+{
+  "meeting_id": "TS3004c",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "The User Interface Designer and the Industrial Designer will draw the prototype design on the smartboard at the next meeting",
+      "assignee": {
+        "participant_ids": [
+          "C",
+          "B"
+        ],
+        "global_ids": [
+          "MTD014ID",
+          "MTD015UID"
+        ],
+        "roles": [
+          "Industrial Designer",
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0883",
+          "speaker_id": "B",
+          "da_id": "TS3004c.B.dialog-act.vkaraisk.279"
+        },
+        {
+          "utterance_id": "U0886",
+          "speaker_id": "A",
+          "da_id": "TS3004c.A.dialog-act.vkaraisk.211"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    }
+  ]
+}

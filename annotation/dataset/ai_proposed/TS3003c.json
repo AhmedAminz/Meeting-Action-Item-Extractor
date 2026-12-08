@@ -1,0 +1,111 @@
+{
+  "meeting_id": "TS3003c",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "The team members will look at the corporate website",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0719",
+          "speaker_id": "A",
+          "da_id": "TS3003c.A.dialog-act.vkaraisk.256"
+        },
+        {
+          "utterance_id": "U0720",
+          "speaker_id": "A",
+          "da_id": "TS3003c.A.dialog-act.vkaraisk.257"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "The user interface designer will continue with what he has been working on",
+      "assignee": {
+        "participant_ids": [
+          "B"
+        ],
+        "global_ids": [
+          "MTD011UID"
+        ],
+        "roles": [
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0721",
+          "speaker_id": "A",
+          "da_id": "TS3003c.A.dialog-act.vkaraisk.258"
+        },
+        {
+          "utterance_id": "U0722",
+          "speaker_id": "A",
+          "da_id": "TS3003c.A.dialog-act.vkaraisk.259"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A003",
+      "action_status": "COMMITTED",
+      "task_text": "The industrial designer and user interface designer will work together",
+      "assignee": {
+        "participant_ids": [
+          "C",
+          "B"
+        ],
+        "global_ids": [
+          "MTD0010ID",
+          "MTD011UID"
+        ],
+        "roles": [
+          "Industrial Designer",
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0723",
+          "speaker_id": "A",
+          "da_id": "TS3003c.A.dialog-act.vkaraisk.260"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    }
+  ]
+}

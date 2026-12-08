@@ -1,0 +1,141 @@
+{
+  "meeting_id": "ES2002a",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "The industrial designer will work on the working design of the remote",
+      "assignee": {
+        "participant_ids": [
+          "A"
+        ],
+        "global_ids": [
+          "MEE006"
+        ],
+        "roles": [
+          "Industrial Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "inbetween now and then",
+        "normalized_date": "2004-12-13",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0416",
+          "speaker_id": "B",
+          "da_id": "ES2002a.B.dialog-act.dharshi.196"
+        },
+        {
+          "utterance_id": "U0417",
+          "speaker_id": "A",
+          "da_id": "ES2002a.A.dialog-act.dharshi.42"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "The user interface designer will work on the technical functions of the remote",
+      "assignee": {
+        "participant_ids": [
+          "C"
+        ],
+        "global_ids": [
+          "MEE007"
+        ],
+        "roles": [
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0419",
+          "speaker_id": "B",
+          "da_id": "ES2002a.B.dialog-act.dharshi.199"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A003",
+      "action_status": "COMMITTED",
+      "task_text": "The marketing executive will work on what requirements the remote has to fulfill",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "MEE008"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0422",
+          "speaker_id": "B",
+          "da_id": "ES2002a.B.dialog-act.dharshi.202"
+        },
+        {
+          "utterance_id": "U0423",
+          "speaker_id": "B",
+          "da_id": "ES2002a.B.dialog-act.dharshi.203"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A004",
+      "action_status": "NON_ACTION",
+      "task_text": "Maybe we could think about how, could be more, you know, streamlined. S",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0393",
+          "speaker_id": "D",
+          "da_id": "ES2002a.D.dialog-act.dharshi.158"
+        }
+      ],
+      "uncertainty_notes": "Hard negative silver candidate mined from unlinked sug/off turn.",
+      "needs_review": true
+    }
+  ]
+}

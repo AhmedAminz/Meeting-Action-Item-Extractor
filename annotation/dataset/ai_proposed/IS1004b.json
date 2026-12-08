@@ -1,0 +1,131 @@
+{
+  "meeting_id": "IS1004b",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "The industrial designer will work on the component concept",
+      "assignee": {
+        "participant_ids": [
+          "C"
+        ],
+        "global_ids": [
+          "MIO022"
+        ],
+        "roles": [
+          "Industrial Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0720",
+          "speaker_id": "A",
+          "da_id": "IS1004b.A.dialog-act.dharshi.226"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "The interface specialist will work on the user interface",
+      "assignee": {
+        "participant_ids": [
+          "B"
+        ],
+        "global_ids": [
+          "MIE090"
+        ],
+        "roles": [
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0722",
+          "speaker_id": "A",
+          "da_id": "IS1004b.A.dialog-act.dharshi.227"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A003",
+      "action_status": "COMMITTED",
+      "task_text": "The marketing expert will work on trend-watching",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "MIO047"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0723",
+          "speaker_id": "A",
+          "da_id": "IS1004b.A.dialog-act.dharshi.228"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A004",
+      "action_status": "NON_ACTION",
+      "task_text": "So, will you go to the next slide?",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0482",
+          "speaker_id": "C",
+          "da_id": "IS1004b.C.dialog-act.dharshi.96"
+        }
+      ],
+      "uncertainty_notes": "Hard negative silver candidate mined from unlinked sug/off turn.",
+      "needs_review": true
+    }
+  ]
+}

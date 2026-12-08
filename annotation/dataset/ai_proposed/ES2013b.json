@@ -1,0 +1,158 @@
+{
+  "meeting_id": "ES2013b",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "The industrial designer will work on the components",
+      "assignee": {
+        "participant_ids": [
+          "B"
+        ],
+        "global_ids": [
+          "FEE050"
+        ],
+        "roles": [
+          "Industrial Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0684",
+          "speaker_id": "A",
+          "da_id": "ES2013b.A.dialog-act.vkaraisk.221"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "The user interface designer will work on the user interface",
+      "assignee": {
+        "participant_ids": [
+          "C"
+        ],
+        "global_ids": [
+          "FEE051"
+        ],
+        "roles": [
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0685",
+          "speaker_id": "A",
+          "da_id": "ES2013b.A.dialog-act.vkaraisk.222"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A003",
+      "action_status": "COMMITTED",
+      "task_text": "The marketing expert will work on trend watching",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "FEE052"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0686",
+          "speaker_id": "A",
+          "da_id": "ES2013b.A.dialog-act.vkaraisk.223"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A004",
+      "action_status": "NON_ACTION",
+      "task_text": "Maybe afterwards we could do a uh whiteboard with that your the one on the right as a as a basis.",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0284",
+          "speaker_id": "D",
+          "da_id": "ES2013b.D.dialog-act.vkaraisk.100"
+        }
+      ],
+      "uncertainty_notes": "Hard negative silver candidate mined from unlinked sug/off turn.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A005",
+      "action_status": "NON_ACTION",
+      "task_text": "so if you'll bear with me I'll do it on the whiteboard.",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0338",
+          "speaker_id": "B",
+          "da_id": "ES2013b.B.dialog-act.vkaraisk.52"
+        }
+      ],
+      "uncertainty_notes": "Hard negative silver candidate mined from unlinked sug/off turn.",
+      "needs_review": true
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "meeting_id": "TS3003a",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "Put the minutes from this meeting in the project folder",
+      "assignee": {
+        "participant_ids": [
+          "A"
+        ],
+        "global_ids": [
+          "MTD009PM"
+        ],
+        "roles": [
+          "Project Manager"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0527",
+          "speaker_id": "A",
+          "da_id": "TS3003a.A.dialog-act.vkaraisk.309"
+        }
+      ],
+      "uncertainty_notes": "Absent from AMI action summary.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "Work on individual projects before the next meeting",
+      "assignee": {
+        "participant_ids": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "global_ids": [
+          "MTD009PM",
+          "MTD011UID",
+          "MTD0010ID",
+          "MTD012ME"
+        ],
+        "roles": [
+          "Project Manager",
+          "User Interface Designer",
+          "Industrial Designer",
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "in about a half an hour",
+        "normalized_date": "2004-10-11",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0532",
+          "speaker_id": "A",
+          "da_id": "TS3003a.A.dialog-act.vkaraisk.313"
+        },
+        {
+          "utterance_id": "U0533",
+          "speaker_id": "D",
+          "da_id": "TS3003a.D.dialog-act.vkaraisk.112"
+        },
+        {
+          "utterance_id": "U0535",
+          "speaker_id": "A",
+          "da_id": "TS3003a.A.dialog-act.vkaraisk.315"
+        },
+        {
+          "utterance_id": "U0537",
+          "speaker_id": "C",
+          "da_id": "TS3003a.C.dialog-act.vkaraisk.33"
+        },
+        {
+          "utterance_id": "U0538",
+          "speaker_id": "B",
+          "da_id": "TS3003a.B.dialog-act.vkaraisk.82"
+        },
+        {
+          "utterance_id": "U0539",
+          "speaker_id": "D",
+          "da_id": "TS3003a.D.dialog-act.vkaraisk.114"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "meeting_id": "ES2014a",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "Prepare the working design",
+      "assignee": {
+        "participant_ids": [
+          "B"
+        ],
+        "global_ids": [
+          "MEE054"
+        ],
+        "roles": [
+          "Industrial Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "in the next thirty minutes",
+        "normalized_date": "2005-03-02",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0298",
+          "speaker_id": "A",
+          "da_id": "ES2014a.A.dialog-act.s9553330.129"
+        },
+        {
+          "utterance_id": "U0327",
+          "speaker_id": "A",
+          "da_id": "ES2014a.A.dialog-act.s9553330.143"
+        },
+        {
+          "utterance_id": "U0332",
+          "speaker_id": "A",
+          "da_id": "ES2014a.A.dialog-act.s9553330.148"
+        }
+      ],
+      "uncertainty_notes": "Assigned by PM with no objection.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "Prepare the technical functions design",
+      "assignee": {
+        "participant_ids": [
+          "C"
+        ],
+        "global_ids": [
+          "FEE055"
+        ],
+        "roles": [
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "in the next thirty minutes",
+        "normalized_date": "2005-03-02",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0298",
+          "speaker_id": "A",
+          "da_id": "ES2014a.A.dialog-act.s9553330.129"
+        },
+        {
+          "utterance_id": "U0328",
+          "speaker_id": "A",
+          "da_id": "ES2014a.A.dialog-act.s9553330.144"
+        },
+        {
+          "utterance_id": "U0332",
+          "speaker_id": "A",
+          "da_id": "ES2014a.A.dialog-act.s9553330.148"
+        }
+      ],
+      "uncertainty_notes": "Assigned by PM with no objection.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A003",
+      "action_status": "COMMITTED",
+      "task_text": "Prepare the user requirement specification",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "MEE056"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "in the next thirty minutes",
+        "normalized_date": "2005-03-02",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0298",
+          "speaker_id": "A",
+          "da_id": "ES2014a.A.dialog-act.s9553330.129"
+        },
+        {
+          "utterance_id": "U0329",
+          "speaker_id": "A",
+          "da_id": "ES2014a.A.dialog-act.s9553330.145"
+        },
+        {
+          "utterance_id": "U0332",
+          "speaker_id": "A",
+          "da_id": "ES2014a.A.dialog-act.s9553330.148"
+        },
+        {
+          "utterance_id": "U0334",
+          "speaker_id": "D",
+          "da_id": "ES2014a.D.dialog-act.s9553330.73"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A004",
+      "action_status": "COMMITTED",
+      "task_text": "Write up minutes of this meeting for the next meeting",
+      "assignee": {
+        "participant_ids": [
+          "A"
+        ],
+        "global_ids": [
+          "MEE053"
+        ],
+        "roles": [
+          "Project Manager"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "for the next meeting",
+        "normalized_date": "2005-03-02",
+        "status": "EXPLICIT"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0335",
+          "speaker_id": "A",
+          "da_id": "ES2014a.A.dialog-act.s9553330.149"
+        },
+        {
+          "utterance_id": "U0336",
+          "speaker_id": "B",
+          "da_id": "ES2014a.B.dialog-act.s9553330.68"
+        },
+        {
+          "utterance_id": "U0354",
+          "speaker_id": "A",
+          "da_id": "ES2014a.A.dialog-act.s9553330.157"
+        },
+        {
+          "utterance_id": "U0355",
+          "speaker_id": "A",
+          "da_id": "ES2014a.A.dialog-act.s9553330.158"
+        }
+      ],
+      "uncertainty_notes": "Absent from AMI action summary.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A005",
+      "action_status": "NON_ACTION",
+      "task_text": "Hit return and pull the slide down to fix the presentation",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0305",
+          "speaker_id": "D",
+          "da_id": "ES2014a.D.dialog-act.s9553330.66"
+        },
+        {
+          "utterance_id": "U0309",
+          "speaker_id": "D",
+          "da_id": "ES2014a.D.dialog-act.s9553330.68"
+        },
+        {
+          "utterance_id": "U0319",
+          "speaker_id": "C",
+          "da_id": "ES2014a.C.dialog-act.s9553330.48"
+        }
+      ],
+      "uncertainty_notes": "Hard negative: immediate in-meeting technical troubleshooting.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A006",
+      "action_status": "NON_ACTION",
+      "task_text": "Make the product just a TV remote control",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0344",
+          "speaker_id": "B",
+          "da_id": "ES2014a.B.dialog-act.s9553330.72"
+        },
+        {
+          "utterance_id": "U0349",
+          "speaker_id": "A",
+          "da_id": "ES2014a.A.dialog-act.s9553330.153"
+        }
+      ],
+      "uncertainty_notes": "Hard negative: product scope decision.",
+      "needs_review": false
+    }
+  ]
+}

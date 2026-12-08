@@ -1,0 +1,253 @@
+{
+  "meeting_id": "IS1008a",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "Prepare a sales plan with technical input from the Industrial Designer",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "MIE085"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [
+          "Ed"
+        ],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0188",
+          "speaker_id": "A",
+          "da_id": "IS1008a.A.dialog-act.s9553330.97"
+        },
+        {
+          "utterance_id": "U0191",
+          "speaker_id": "A",
+          "da_id": "IS1008a.A.dialog-act.s9553330.100"
+        },
+        {
+          "utterance_id": "U0192",
+          "speaker_id": "D",
+          "da_id": "IS1008a.D.dialog-act.s9553330.49"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "Interact with Christine and Ed to contribute user acceptability and usability studies to the functional design",
+      "assignee": {
+        "participant_ids": [
+          "B"
+        ],
+        "global_ids": [
+          "FIE038"
+        ],
+        "roles": [
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0200",
+          "speaker_id": "B",
+          "da_id": "IS1008a.B.dialog-act.s9553330.9"
+        },
+        {
+          "utterance_id": "U0202",
+          "speaker_id": "B",
+          "da_id": "IS1008a.B.dialog-act.s9553330.10"
+        },
+        {
+          "utterance_id": "U0208",
+          "speaker_id": "A",
+          "da_id": "IS1008a.A.dialog-act.s9553330.109"
+        },
+        {
+          "utterance_id": "U0224",
+          "speaker_id": "A",
+          "da_id": "IS1008a.A.dialog-act.s9553330.117"
+        },
+        {
+          "utterance_id": "U0225",
+          "speaker_id": "B",
+          "da_id": "IS1008a.B.dialog-act.s9553330.21"
+        },
+        {
+          "utterance_id": "U0240",
+          "speaker_id": "A",
+          "da_id": "IS1008a.A.dialog-act.s9553330.125"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A003",
+      "action_status": "COMMITTED",
+      "task_text": "Copy the Project Manager on all email discussions",
+      "assignee": {
+        "participant_ids": [
+          "B",
+          "C",
+          "D"
+        ],
+        "global_ids": [
+          "FIE038",
+          "FIE073",
+          "MIE085"
+        ],
+        "roles": [
+          "User Interface Designer",
+          "Industrial Designer",
+          "Marketing Expert"
+        ],
+        "names": [
+          "Christine",
+          "Ed"
+        ],
+        "type": "GROUP",
+        "status": "INFERRED"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0228",
+          "speaker_id": "A",
+          "da_id": "IS1008a.A.dialog-act.s9553330.119"
+        },
+        {
+          "utterance_id": "U0229",
+          "speaker_id": "B",
+          "da_id": "IS1008a.B.dialog-act.s9553330.23"
+        },
+        {
+          "utterance_id": "U0253",
+          "speaker_id": "A",
+          "da_id": "IS1008a.A.dialog-act.s9553330.132"
+        },
+        {
+          "utterance_id": "U0254",
+          "speaker_id": "B",
+          "da_id": "IS1008a.B.dialog-act.s9553330.32"
+        }
+      ],
+      "uncertainty_notes": "Absent from AMI action summary.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A004",
+      "action_status": "COMMITTED",
+      "task_text": "Come up with the initial functional design",
+      "assignee": {
+        "participant_ids": [
+          "C"
+        ],
+        "global_ids": [
+          "FIE073"
+        ],
+        "roles": [
+          "Industrial Designer"
+        ],
+        "names": [
+          "Christine"
+        ],
+        "type": "INDIVIDUAL",
+        "status": "INFERRED"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0235",
+          "speaker_id": "B",
+          "da_id": "IS1008a.B.dialog-act.s9553330.25"
+        },
+        {
+          "utterance_id": "U0236",
+          "speaker_id": "A",
+          "da_id": "IS1008a.A.dialog-act.s9553330.122"
+        },
+        {
+          "utterance_id": "U0239",
+          "speaker_id": "A",
+          "da_id": "IS1008a.A.dialog-act.s9553330.124"
+        }
+      ],
+      "uncertainty_notes": "Assigned during wrap-up with no objection.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A005",
+      "action_status": "COMMITTED",
+      "task_text": "Send a copy of the presentation slides to the team",
+      "assignee": {
+        "participant_ids": [
+          "A"
+        ],
+        "global_ids": [
+          "MIO086"
+        ],
+        "roles": [
+          "Project Manager"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "at the conclusion of our meeting",
+        "normalized_date": "2004-12-10",
+        "status": "EXPLICIT"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0248",
+          "speaker_id": "C",
+          "da_id": "IS1008a.C.dialog-act.s9553330.42"
+        },
+        {
+          "utterance_id": "U0249",
+          "speaker_id": "A",
+          "da_id": "IS1008a.A.dialog-act.s9553330.130"
+        },
+        {
+          "utterance_id": "U0251",
+          "speaker_id": "B",
+          "da_id": "IS1008a.B.dialog-act.s9553330.31"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    }
+  ]
+}

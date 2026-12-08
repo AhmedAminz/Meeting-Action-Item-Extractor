@@ -1,0 +1,66 @@
+{
+  "meeting_id": "ES2014c",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "Construct the plasticine prototype keeping button shapes and labelling simple",
+      "assignee": {
+        "participant_ids": [
+          "B",
+          "C"
+        ],
+        "global_ids": [
+          "MEE054",
+          "FEE055"
+        ],
+        "roles": [
+          "Industrial Designer",
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0905",
+          "speaker_id": "C",
+          "da_id": "ES2014c.C.dialog-act.s9553330.204"
+        },
+        {
+          "utterance_id": "U0910",
+          "speaker_id": "B",
+          "da_id": "ES2014c.B.dialog-act.s9553330.270"
+        },
+        {
+          "utterance_id": "U0913",
+          "speaker_id": "A",
+          "da_id": "ES2014c.A.dialog-act.s9553330.270"
+        },
+        {
+          "utterance_id": "U0916",
+          "speaker_id": "A",
+          "da_id": "ES2014c.A.dialog-act.s9553330.273"
+        },
+        {
+          "utterance_id": "U0917",
+          "speaker_id": "A",
+          "da_id": "ES2014c.A.dialog-act.s9553330.275"
+        },
+        {
+          "utterance_id": "U0920",
+          "speaker_id": "B",
+          "da_id": "ES2014c.B.dialog-act.s9553330.273"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    }
+  ]
+}

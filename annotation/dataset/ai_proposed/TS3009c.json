@@ -1,0 +1,79 @@
+{
+  "meeting_id": "TS3009c",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "The industrial designer and the user interface designer will work on a drawing of a prototype, where they will also sort out the details about the buttons",
+      "assignee": {
+        "participant_ids": [
+          "C",
+          "B"
+        ],
+        "global_ids": [
+          "MTD034ID",
+          "MTD035UID"
+        ],
+        "roles": [
+          "Industrial Designer",
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0987",
+          "speaker_id": "A",
+          "da_id": "TS3009c.A.dialog-act.s9553330.287"
+        },
+        {
+          "utterance_id": "U0988",
+          "speaker_id": "B",
+          "da_id": "TS3009c.B.dialog-act.s9553330.201"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "The marketing expert will carry out an evaluation of the product",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "MTD036ME"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U1021",
+          "speaker_id": "A",
+          "da_id": "TS3009c.A.dialog-act.s9553330.302"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "meeting_id": "IS1007d",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "NON_ACTION",
+      "task_text": "Okay and if we go to the next slide,",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0405",
+          "speaker_id": "D",
+          "da_id": "IS1007d.D.dialog-act.s9553330.59"
+        }
+      ],
+      "uncertainty_notes": "Hard negative silver candidate mined from unlinked sug/off turn.",
+      "needs_review": true
+    }
+  ]
+}

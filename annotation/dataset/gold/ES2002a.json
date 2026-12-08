@@ -1,0 +1,276 @@
+{
+  "meeting_id": "ES2002a",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "Work on the actual working design of the remote",
+      "assignee": {
+        "participant_ids": [
+          "A"
+        ],
+        "global_ids": [
+          "MEE006"
+        ],
+        "roles": [
+          "Industrial Designer"
+        ],
+        "names": [
+          "David"
+        ],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "inbetween now and then",
+        "normalized_date": "2004-12-13",
+        "status": "EXPLICIT"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0414",
+          "speaker_id": "B",
+          "da_id": "ES2002a.B.dialog-act.dharshi.194"
+        },
+        {
+          "utterance_id": "U0416",
+          "speaker_id": "B",
+          "da_id": "ES2002a.B.dialog-act.dharshi.196"
+        },
+        {
+          "utterance_id": "U0417",
+          "speaker_id": "A",
+          "da_id": "ES2002a.A.dialog-act.dharshi.42"
+        },
+        {
+          "utterance_id": "U0418",
+          "speaker_id": "B",
+          "da_id": "ES2002a.B.dialog-act.dharshi.197"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "Work on the technical functions of the remote (what it will actually do)",
+      "assignee": {
+        "participant_ids": [
+          "C"
+        ],
+        "global_ids": [
+          "MEE007"
+        ],
+        "roles": [
+          "User Interface Designer"
+        ],
+        "names": [
+          "Craig"
+        ],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "inbetween now and then",
+        "normalized_date": "2004-12-13",
+        "status": "EXPLICIT"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0414",
+          "speaker_id": "B",
+          "da_id": "ES2002a.B.dialog-act.dharshi.194"
+        },
+        {
+          "utterance_id": "U0416",
+          "speaker_id": "B",
+          "da_id": "ES2002a.B.dialog-act.dharshi.196"
+        },
+        {
+          "utterance_id": "U0419",
+          "speaker_id": "B",
+          "da_id": "ES2002a.B.dialog-act.dharshi.199"
+        },
+        {
+          "utterance_id": "U0421",
+          "speaker_id": "B",
+          "da_id": "ES2002a.B.dialog-act.dharshi.201"
+        }
+      ],
+      "uncertainty_notes": "Assigned by the PM with no verbal reply from the assignee and no objection.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A003",
+      "action_status": "COMMITTED",
+      "task_text": "Think about what requirements the remote has to fulfil",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "MEE008"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [
+          "Andrew"
+        ],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "inbetween now and then",
+        "normalized_date": "2004-12-13",
+        "status": "EXPLICIT"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0414",
+          "speaker_id": "B",
+          "da_id": "ES2002a.B.dialog-act.dharshi.194"
+        },
+        {
+          "utterance_id": "U0416",
+          "speaker_id": "B",
+          "da_id": "ES2002a.B.dialog-act.dharshi.196"
+        },
+        {
+          "utterance_id": "U0422",
+          "speaker_id": "B",
+          "da_id": "ES2002a.B.dialog-act.dharshi.202"
+        },
+        {
+          "utterance_id": "U0423",
+          "speaker_id": "B",
+          "da_id": "ES2002a.B.dialog-act.dharshi.203"
+        },
+        {
+          "utterance_id": "U0425",
+          "speaker_id": "D",
+          "da_id": "ES2002a.D.dialog-act.dharshi.173"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A004",
+      "action_status": "NON_ACTION",
+      "task_text": "Draw your favourite animal on the whiteboard",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0042",
+          "speaker_id": "B",
+          "da_id": "ES2002a.B.dialog-act.dharshi.32"
+        },
+        {
+          "utterance_id": "U0044",
+          "speaker_id": "B",
+          "da_id": "ES2002a.B.dialog-act.dharshi.33"
+        },
+        {
+          "utterance_id": "U0045",
+          "speaker_id": "B",
+          "da_id": "ES2002a.B.dialog-act.dharshi.30"
+        },
+        {
+          "utterance_id": "U0046",
+          "speaker_id": "D",
+          "da_id": "ES2002a.D.dialog-act.dharshi.8"
+        }
+      ],
+      "uncertainty_notes": "Hard negative: carried out inside the meeting.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A005",
+      "action_status": "NON_ACTION",
+      "task_text": "Record who is present",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0019",
+          "speaker_id": "B",
+          "da_id": "ES2002a.B.dialog-act.dharshi.13"
+        },
+        {
+          "utterance_id": "U0020",
+          "speaker_id": "B",
+          "da_id": "ES2002a.B.dialog-act.dharshi.14"
+        }
+      ],
+      "uncertainty_notes": "Hard negative: meeting logistics done on the spot.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A006",
+      "action_status": "NON_ACTION",
+      "task_text": "Explore a more streamlined look, touch screen and nicer materials",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0393",
+          "speaker_id": "D",
+          "da_id": "ES2002a.D.dialog-act.dharshi.158"
+        },
+        {
+          "utterance_id": "U0394",
+          "speaker_id": "B",
+          "da_id": "ES2002a.B.dialog-act.dharshi.184"
+        },
+        {
+          "utterance_id": "U0399",
+          "speaker_id": "B",
+          "da_id": "ES2002a.B.dialog-act.dharshi.187"
+        },
+        {
+          "utterance_id": "U0410",
+          "speaker_id": "D",
+          "da_id": "ES2002a.D.dialog-act.dharshi.172"
+        }
+      ],
+      "uncertainty_notes": "Hard negative: design opinion. U0399 mentions the Industrial Designer but assigns no concrete task.",
+      "needs_review": true
+    }
+  ]
+}

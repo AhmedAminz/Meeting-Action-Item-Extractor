@@ -1,0 +1,142 @@
+{
+  "meeting_id": "ES2004a",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "Do individual preparation work and come back to liaise for the next meeting",
+      "assignee": {
+        "participant_ids": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "global_ids": [
+          "MEO015",
+          "FEE013",
+          "MEE014",
+          "FEE016"
+        ],
+        "roles": [
+          "User Interface Designer",
+          "Project Manager",
+          "Industrial Designer",
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "half an hour before the next meeting",
+        "normalized_date": "2005-01-19",
+        "status": "EXPLICIT"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0446",
+          "speaker_id": "B",
+          "da_id": "ES2004a.B.dialog-act.s9553330.171"
+        },
+        {
+          "utterance_id": "U0447",
+          "speaker_id": "B",
+          "da_id": "ES2004a.B.dialog-act.s9553330.172"
+        },
+        {
+          "utterance_id": "U0449",
+          "speaker_id": "B",
+          "da_id": "ES2004a.B.dialog-act.s9553330.174"
+        },
+        {
+          "utterance_id": "U0486",
+          "speaker_id": "B",
+          "da_id": "ES2004a.B.dialog-act.s9553330.187"
+        },
+        {
+          "utterance_id": "U0490",
+          "speaker_id": "B",
+          "da_id": "ES2004a.B.dialog-act.s9553330.189"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "Prepare the next PowerPoint presentation",
+      "assignee": {
+        "participant_ids": [
+          "B"
+        ],
+        "global_ids": [
+          "FEE013"
+        ],
+        "roles": [
+          "Project Manager"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "half an hour before the next meeting",
+        "normalized_date": "2005-01-19",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0446",
+          "speaker_id": "B",
+          "da_id": "ES2004a.B.dialog-act.s9553330.171"
+        },
+        {
+          "utterance_id": "U0451",
+          "speaker_id": "B",
+          "da_id": "ES2004a.B.dialog-act.s9553330.175"
+        }
+      ],
+      "uncertainty_notes": "Absent from AMI action summary.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A003",
+      "action_status": "NON_ACTION",
+      "task_text": "Consider using moulded plastic instead of metal for the casing",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0470",
+          "speaker_id": "D",
+          "da_id": "ES2004a.D.dialog-act.s9553330.150"
+        },
+        {
+          "utterance_id": "U0471",
+          "speaker_id": "D",
+          "da_id": "ES2004a.D.dialog-act.s9553330.151"
+        },
+        {
+          "utterance_id": "U0484",
+          "speaker_id": "B",
+          "da_id": "ES2004a.B.dialog-act.s9553330.186"
+        }
+      ],
+      "uncertainty_notes": "Hard negative: product material discussion.",
+      "needs_review": false
+    }
+  ]
+}

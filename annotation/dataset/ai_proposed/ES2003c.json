@@ -1,0 +1,148 @@
+{
+  "meeting_id": "ES2003c",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "The industrial designer and user interface designer will work on a prototype",
+      "assignee": {
+        "participant_ids": [
+          "D",
+          "A"
+        ],
+        "global_ids": [
+          "MEE010",
+          "MEE011"
+        ],
+        "roles": [
+          "Industrial Designer",
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0634",
+          "speaker_id": "B",
+          "da_id": "ES2003c.B.dialog-act.vkaraisk.181"
+        },
+        {
+          "utterance_id": "U0636",
+          "speaker_id": "B",
+          "da_id": "ES2003c.B.dialog-act.vkaraisk.183"
+        },
+        {
+          "utterance_id": "U0744",
+          "speaker_id": "B",
+          "da_id": "ES2003c.B.dialog-act.vkaraisk.233"
+        },
+        {
+          "utterance_id": "U0745",
+          "speaker_id": "A",
+          "da_id": "ES2003c.A.dialog-act.vkaraisk.181"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "The marketing expert will work on a product evaluation",
+      "assignee": {
+        "participant_ids": [
+          "C"
+        ],
+        "global_ids": [
+          "MEE012"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0655",
+          "speaker_id": "C",
+          "da_id": "ES2003c.C.dialog-act.vkaraisk.183"
+        },
+        {
+          "utterance_id": "U0740",
+          "speaker_id": "B",
+          "da_id": "ES2003c.B.dialog-act.vkaraisk.229"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A003",
+      "action_status": "NON_ACTION",
+      "task_text": "if you go on to the next slide. Uh",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0051",
+          "speaker_id": "D",
+          "da_id": "ES2003c.D.dialog-act.vkaraisk.19"
+        }
+      ],
+      "uncertainty_notes": "Hard negative silver candidate mined from unlinked sug/off turn.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A004",
+      "action_status": "NON_ACTION",
+      "task_text": "next slide, if you please.",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0248",
+          "speaker_id": "A",
+          "da_id": "ES2003c.A.dialog-act.vkaraisk.25"
+        }
+      ],
+      "uncertainty_notes": "Hard negative silver candidate mined from unlinked sug/off turn.",
+      "needs_review": true
+    }
+  ]
+}

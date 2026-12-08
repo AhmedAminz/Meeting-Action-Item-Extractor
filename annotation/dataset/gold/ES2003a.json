@@ -1,0 +1,152 @@
+{
+  "meeting_id": "ES2003a",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "Decide on basic functionality, how the user interface might work, and what the user wants",
+      "assignee": {
+        "participant_ids": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "global_ids": [
+          "MEE011",
+          "MEE009",
+          "MEE012",
+          "MEE010"
+        ],
+        "roles": [
+          "User Interface Designer",
+          "Project Manager",
+          "Marketing Expert",
+          "Industrial Designer"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "thirty minutes until the next meeting",
+        "normalized_date": "2004-12-15",
+        "status": "EXPLICIT"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0254",
+          "speaker_id": "B",
+          "da_id": "ES2003a.B.dialog-act.vkaraisk.116"
+        },
+        {
+          "utterance_id": "U0255",
+          "speaker_id": "B",
+          "da_id": "ES2003a.B.dialog-act.vkaraisk.117"
+        },
+        {
+          "utterance_id": "U0256",
+          "speaker_id": "B",
+          "da_id": "ES2003a.B.dialog-act.vkaraisk.118"
+        },
+        {
+          "utterance_id": "U0261",
+          "speaker_id": "B",
+          "da_id": "ES2003a.B.dialog-act.vkaraisk.122"
+        },
+        {
+          "utterance_id": "U0262",
+          "speaker_id": "C",
+          "da_id": "ES2003a.C.dialog-act.vkaraisk.68"
+        },
+        {
+          "utterance_id": "U0263",
+          "speaker_id": "B",
+          "da_id": "ES2003a.B.dialog-act.vkaraisk.123"
+        },
+        {
+          "utterance_id": "U0264",
+          "speaker_id": "C",
+          "da_id": "ES2003a.C.dialog-act.vkaraisk.69"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "Write up what was discussed and send it out to everybody",
+      "assignee": {
+        "participant_ids": [
+          "B"
+        ],
+        "global_ids": [
+          "MEE009"
+        ],
+        "roles": [
+          "Project Manager"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0299",
+          "speaker_id": "B",
+          "da_id": "ES2003a.B.dialog-act.vkaraisk.142"
+        },
+        {
+          "utterance_id": "U0300",
+          "speaker_id": "B",
+          "da_id": "ES2003a.B.dialog-act.vkaraisk.143"
+        },
+        {
+          "utterance_id": "U0301",
+          "speaker_id": "C",
+          "da_id": "ES2003a.C.dialog-act.vkaraisk.72"
+        }
+      ],
+      "uncertainty_notes": "Absent from AMI action summary.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A003",
+      "action_status": "NON_ACTION",
+      "task_text": "Leave the microphones here and take the laptops with us",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0308",
+          "speaker_id": "B",
+          "da_id": "ES2003a.B.dialog-act.vkaraisk.147"
+        },
+        {
+          "utterance_id": "U0309",
+          "speaker_id": "B",
+          "da_id": "ES2003a.B.dialog-act.vkaraisk.148"
+        }
+      ],
+      "uncertainty_notes": "Hard negative: immediate meeting logistics.",
+      "needs_review": false
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "meeting_id": "TS3007a",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "Look at the working design",
+      "assignee": {
+        "participant_ids": [
+          "C"
+        ],
+        "global_ids": [
+          "MTD026UID"
+        ],
+        "roles": [
+          "Industrial Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "in thirty minutes",
+        "normalized_date": "2004-10-18",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0630",
+          "speaker_id": "A",
+          "da_id": "TS3007a.A.dialog-act.vkaraisk.301"
+        },
+        {
+          "utterance_id": "U0634",
+          "speaker_id": "A",
+          "da_id": "TS3007a.A.dialog-act.vkaraisk.305"
+        }
+      ],
+      "uncertainty_notes": "No verbal objection.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "Look at the technical functions",
+      "assignee": {
+        "participant_ids": [
+          "B"
+        ],
+        "global_ids": [
+          "MTD027ID"
+        ],
+        "roles": [
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "in thirty minutes",
+        "normalized_date": "2004-10-18",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0630",
+          "speaker_id": "A",
+          "da_id": "TS3007a.A.dialog-act.vkaraisk.301"
+        },
+        {
+          "utterance_id": "U0635",
+          "speaker_id": "A",
+          "da_id": "TS3007a.A.dialog-act.vkaraisk.306"
+        }
+      ],
+      "uncertainty_notes": "No verbal objection.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A003",
+      "action_status": "PROPOSED",
+      "task_text": "Decide at the next meeting whether the remote will support multiple systems",
+      "assignee": {
+        "participant_ids": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "global_ids": [
+          "MTD025PM",
+          "MTD027ID",
+          "MTD026UID",
+          "MTD028ME"
+        ],
+        "roles": [
+          "Project Manager",
+          "User Interface Designer",
+          "Industrial Designer",
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "INFERRED"
+      },
+      "deadline": {
+        "raw_text": "on the next meeting",
+        "normalized_date": "2004-10-18",
+        "status": "EXPLICIT"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0643",
+          "speaker_id": "B",
+          "da_id": "TS3007a.B.dialog-act.vkaraisk.102"
+        },
+        {
+          "utterance_id": "U0645",
+          "speaker_id": "B",
+          "da_id": "TS3007a.B.dialog-act.vkaraisk.104"
+        },
+        {
+          "utterance_id": "U0650",
+          "speaker_id": "C",
+          "da_id": "TS3007a.C.dialog-act.vkaraisk.62"
+        }
+      ],
+      "uncertainty_notes": "Deferred to next meeting without unanimous agreement.",
+      "needs_review": true
+    }
+  ]
+}

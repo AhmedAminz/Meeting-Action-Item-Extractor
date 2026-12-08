@@ -1,0 +1,197 @@
+{
+  "meeting_id": "TS3006b",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "Reorganize project documents into a structured folder map",
+      "assignee": {
+        "participant_ids": [
+          "A"
+        ],
+        "global_ids": [
+          "MTD021PM"
+        ],
+        "roles": [
+          "Project Manager"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0966",
+          "speaker_id": "B",
+          "da_id": "TS3006b.B.dialog-act.dharshi.148"
+        },
+        {
+          "utterance_id": "U0969",
+          "speaker_id": "A",
+          "da_id": "TS3006b.A.dialog-act.dharshi.308"
+        },
+        {
+          "utterance_id": "U0971",
+          "speaker_id": "A",
+          "da_id": "TS3006b.A.dialog-act.dharshi.309"
+        },
+        {
+          "utterance_id": "U1237",
+          "speaker_id": "A",
+          "da_id": "TS3006b.A.dialog-act.dharshi.398"
+        }
+      ],
+      "uncertainty_notes": "Absent from AMI action summary.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "Work on the LCD screen menu and layout of the remote control",
+      "assignee": {
+        "participant_ids": [
+          "B"
+        ],
+        "global_ids": [
+          "MTD023UID"
+        ],
+        "roles": [
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "thirty minutes",
+        "normalized_date": "2004-10-15",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0962",
+          "speaker_id": "A",
+          "da_id": "TS3006b.A.dialog-act.dharshi.305"
+        },
+        {
+          "utterance_id": "U0974",
+          "speaker_id": "A",
+          "da_id": "TS3006b.A.dialog-act.dharshi.311"
+        },
+        {
+          "utterance_id": "U0981",
+          "speaker_id": "A",
+          "da_id": "TS3006b.A.dialog-act.dharshi.315"
+        },
+        {
+          "utterance_id": "U0992",
+          "speaker_id": "A",
+          "da_id": "TS3006b.A.dialog-act.dharshi.320"
+        },
+        {
+          "utterance_id": "U1180",
+          "speaker_id": "A",
+          "da_id": "TS3006b.A.dialog-act.dharshi.377"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A003",
+      "action_status": "COMMITTED",
+      "task_text": "Work on the functional aspects of the remote",
+      "assignee": {
+        "participant_ids": [
+          "C"
+        ],
+        "global_ids": [
+          "MTD022ID"
+        ],
+        "roles": [
+          "Industrial Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "thirty minutes",
+        "normalized_date": "2004-10-15",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0986",
+          "speaker_id": "C",
+          "da_id": "TS3006b.C.dialog-act.dharshi.172"
+        },
+        {
+          "utterance_id": "U0990",
+          "speaker_id": "C",
+          "da_id": "TS3006b.C.dialog-act.dharshi.173"
+        },
+        {
+          "utterance_id": "U0992",
+          "speaker_id": "A",
+          "da_id": "TS3006b.A.dialog-act.dharshi.320"
+        },
+        {
+          "utterance_id": "U0993",
+          "speaker_id": "C",
+          "da_id": "TS3006b.C.dialog-act.dharshi.175"
+        },
+        {
+          "utterance_id": "U1180",
+          "speaker_id": "A",
+          "da_id": "TS3006b.A.dialog-act.dharshi.377"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A004",
+      "action_status": "COMMITTED",
+      "task_text": "Write up the meeting minutes and put them in the project folder",
+      "assignee": {
+        "participant_ids": [
+          "A"
+        ],
+        "global_ids": [
+          "MTD021PM"
+        ],
+        "roles": [
+          "Project Manager"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U1181",
+          "speaker_id": "A",
+          "da_id": "TS3006b.A.dialog-act.dharshi.378"
+        },
+        {
+          "utterance_id": "U1243",
+          "speaker_id": "A",
+          "da_id": "TS3006b.A.dialog-act.dharshi.401"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    }
+  ]
+}

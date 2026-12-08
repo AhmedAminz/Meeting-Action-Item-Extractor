@@ -1,0 +1,167 @@
+{
+  "meeting_id": "ES2006b",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "When they return to their desks they will complete a questionaire, do a summary, and send the project manager their powerpoint presentations",
+      "assignee": {
+        "participant_ids": [
+          "C"
+        ],
+        "global_ids": [
+          "FEE021"
+        ],
+        "roles": [
+          "Project Manager"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0820",
+          "speaker_id": "C",
+          "da_id": "ES2006b.C.dialog-act.s9553330.252"
+        },
+        {
+          "utterance_id": "U0821",
+          "speaker_id": "C",
+          "da_id": "ES2006b.C.dialog-act.s9553330.253"
+        },
+        {
+          "utterance_id": "U0822",
+          "speaker_id": "C",
+          "da_id": "ES2006b.C.dialog-act.s9553330.254"
+        },
+        {
+          "utterance_id": "U0824",
+          "speaker_id": "C",
+          "da_id": "ES2006b.C.dialog-act.s9553330.256"
+        },
+        {
+          "utterance_id": "U0895",
+          "speaker_id": "C",
+          "da_id": "ES2006b.C.dialog-act.s9553330.291"
+        },
+        {
+          "utterance_id": "U0896",
+          "speaker_id": "D",
+          "da_id": "ES2006b.D.dialog-act.s9553330.185"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "The interface specialist will look at the user interface concept",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "FEO023"
+        ],
+        "roles": [
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0873",
+          "speaker_id": "C",
+          "da_id": "ES2006b.C.dialog-act.s9553330.280"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A003",
+      "action_status": "COMMITTED",
+      "task_text": "The marketing expert will be watching trends (possibly relating to voice recognition)",
+      "assignee": {
+        "participant_ids": [
+          "B"
+        ],
+        "global_ids": [
+          "FEE024"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0877",
+          "speaker_id": "C",
+          "da_id": "ES2006b.C.dialog-act.s9553330.282"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A004",
+      "action_status": "COMMITTED",
+      "task_text": "The industrial designer will look into components",
+      "assignee": {
+        "participant_ids": [
+          "A"
+        ],
+        "global_ids": [
+          "MEO022"
+        ],
+        "roles": [
+          "Industrial Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0865",
+          "speaker_id": "C",
+          "da_id": "ES2006b.C.dialog-act.s9553330.276"
+        },
+        {
+          "utterance_id": "U0866",
+          "speaker_id": "A",
+          "da_id": "ES2006b.A.dialog-act.s9553330.232"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    }
+  ]
+}

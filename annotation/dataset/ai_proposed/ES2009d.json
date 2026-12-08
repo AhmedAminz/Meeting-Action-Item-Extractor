@@ -1,0 +1,43 @@
+{
+  "meeting_id": "ES2009d",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "The Project Manager will create a final report containing the summary of the meeting proceedings, including the evaluation of the project process",
+      "assignee": {
+        "participant_ids": [
+          "A"
+        ],
+        "global_ids": [
+          "MEE033"
+        ],
+        "roles": [
+          "Project Manager"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U1127",
+          "speaker_id": "A",
+          "da_id": "ES2009d.A.dialog-act.vkaraisk.369"
+        },
+        {
+          "utterance_id": "U1128",
+          "speaker_id": "A",
+          "da_id": "ES2009d.A.dialog-act.vkaraisk.370"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "meeting_id": "TS3006c",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "Work together on the smartboard/sketchboard on the prototype look-and-feel design",
+      "assignee": {
+        "participant_ids": [
+          "C",
+          "B"
+        ],
+        "global_ids": [
+          "MTD022ID",
+          "MTD023UID"
+        ],
+        "roles": [
+          "Industrial Designer",
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "Next thirty minutes",
+        "normalized_date": "2004-10-15",
+        "status": "EXPLICIT"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U1007",
+          "speaker_id": "A",
+          "da_id": "TS3006c.A.dialog-act.dharshi.273"
+        },
+        {
+          "utterance_id": "U1008",
+          "speaker_id": "A",
+          "da_id": "TS3006c.A.dialog-act.dharshi.274"
+        },
+        {
+          "utterance_id": "U1035",
+          "speaker_id": "A",
+          "da_id": "TS3006c.A.dialog-act.dharshi.287"
+        },
+        {
+          "utterance_id": "U1036",
+          "speaker_id": "B",
+          "da_id": "TS3006c.B.dialog-act.dharshi.195"
+        },
+        {
+          "utterance_id": "U1037",
+          "speaker_id": "C",
+          "da_id": "TS3006c.C.dialog-act.dharshi.281"
+        },
+        {
+          "utterance_id": "U1042",
+          "speaker_id": "C",
+          "da_id": "TS3006c.C.dialog-act.dharshi.282"
+        },
+        {
+          "utterance_id": "U1336",
+          "speaker_id": "C",
+          "da_id": "TS3006c.C.dialog-act.dharshi.381"
+        },
+        {
+          "utterance_id": "U1343",
+          "speaker_id": "D",
+          "da_id": "TS3006c.D.dialog-act.dharshi.377"
+        }
+      ],
+      "uncertainty_notes": "U1336 adds including the slogan in the design.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "Prepare the product evaluation procedure and presentation",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "MTD024ME"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "in half an hour",
+        "normalized_date": "2004-10-15",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U1012",
+          "speaker_id": "A",
+          "da_id": "TS3006c.A.dialog-act.dharshi.276"
+        },
+        {
+          "utterance_id": "U1026",
+          "speaker_id": "A",
+          "da_id": "TS3006c.A.dialog-act.dharshi.282"
+        },
+        {
+          "utterance_id": "U1030",
+          "speaker_id": "D",
+          "da_id": "TS3006c.D.dialog-act.dharshi.304"
+        },
+        {
+          "utterance_id": "U1034",
+          "speaker_id": "D",
+          "da_id": "TS3006c.D.dialog-act.dharshi.306"
+        },
+        {
+          "utterance_id": "U1343",
+          "speaker_id": "D",
+          "da_id": "TS3006c.D.dialog-act.dharshi.377"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A003",
+      "action_status": "NON_ACTION",
+      "task_text": "Use a scroll volume button instead of standard arrow buttons",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U1353",
+          "speaker_id": "B",
+          "da_id": "TS3006c.B.dialog-act.dharshi.274"
+        },
+        {
+          "utterance_id": "U1356",
+          "speaker_id": "C",
+          "da_id": "TS3006c.C.dialog-act.dharshi.387"
+        },
+        {
+          "utterance_id": "U1365",
+          "speaker_id": "C",
+          "da_id": "TS3006c.C.dialog-act.dharshi.393"
+        }
+      ],
+      "uncertainty_notes": "Hard negative: product design opinion/idea.",
+      "needs_review": false
+    }
+  ]
+}

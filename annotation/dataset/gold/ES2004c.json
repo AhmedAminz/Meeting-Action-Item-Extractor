@@ -1,0 +1,74 @@
+{
+  "meeting_id": "ES2004c",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "Fill out the meeting questionnaire",
+      "assignee": {
+        "participant_ids": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "global_ids": [
+          "MEO015",
+          "FEE013",
+          "MEE014",
+          "FEE016"
+        ],
+        "roles": [
+          "User Interface Designer",
+          "Project Manager",
+          "Industrial Designer",
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "INFERRED"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0957",
+          "speaker_id": "A",
+          "da_id": "ES2004c.A.dialog-act.dharshi.177"
+        }
+      ],
+      "uncertainty_notes": "AMI summary had 0 actions; inferred group questionnaire task.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A002",
+      "action_status": "NON_ACTION",
+      "task_text": "Cut down somewhere else if voice recognition is too expensive",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0943",
+          "speaker_id": "B",
+          "da_id": "ES2004c.B.dialog-act.dharshi.252"
+        }
+      ],
+      "uncertainty_notes": "Hard negative: conditional hypothetical during design discussion.",
+      "needs_review": false
+    }
+  ]
+}

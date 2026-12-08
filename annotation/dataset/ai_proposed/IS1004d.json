@@ -1,0 +1,32 @@
+{
+  "meeting_id": "IS1004d",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "NON_ACTION",
+      "task_text": "I think I sh I I could write the criteria in the on the whiteboard?",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0322",
+          "speaker_id": "D",
+          "da_id": "IS1004d.D.dialog-act.dharshi.68"
+        }
+      ],
+      "uncertainty_notes": "Hard negative silver candidate mined from unlinked sug/off turn.",
+      "needs_review": true
+    }
+  ]
+}

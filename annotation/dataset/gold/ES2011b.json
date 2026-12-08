@@ -1,0 +1,142 @@
+{
+  "meeting_id": "ES2011b",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "PROPOSED",
+      "task_text": "Explore adding a mode switch so the touchpad disc switches between TV channels and DVD tracks",
+      "assignee": {
+        "participant_ids": [
+          "B",
+          "C"
+        ],
+        "global_ids": [
+          "FEE042",
+          "FEE043"
+        ],
+        "roles": [
+          "Industrial Designer",
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "INFERRED"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0636",
+          "speaker_id": "C",
+          "da_id": "ES2011b.C.dialog-act.dharshi.189"
+        },
+        {
+          "utterance_id": "U0638",
+          "speaker_id": "C",
+          "da_id": "ES2011b.C.dialog-act.dharshi.191"
+        },
+        {
+          "utterance_id": "U0640",
+          "speaker_id": "A",
+          "da_id": "ES2011b.A.dialog-act.dharshi.169"
+        },
+        {
+          "utterance_id": "U0641",
+          "speaker_id": "B",
+          "da_id": "ES2011b.B.dialog-act.dharshi.117"
+        }
+      ],
+      "uncertainty_notes": "Borderline COMMITTED vs PROPOSED (\"let's think about it\", \"we can try that\").",
+      "needs_review": true
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "Finish filling out the questionnaire",
+      "assignee": {
+        "participant_ids": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "global_ids": [
+          "FEE041",
+          "FEE042",
+          "FEE043",
+          "FEE044"
+        ],
+        "roles": [
+          "Project Manager",
+          "Industrial Designer",
+          "User Interface Designer",
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0646",
+          "speaker_id": "A",
+          "da_id": "ES2011b.A.dialog-act.dharshi.172"
+        }
+      ],
+      "uncertainty_notes": "No verbal objection.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A003",
+      "action_status": "COMMITTED",
+      "task_text": "Do individual work and bring new ideas to the next meeting",
+      "assignee": {
+        "participant_ids": [
+          "B",
+          "C",
+          "D"
+        ],
+        "global_ids": [
+          "FEE042",
+          "FEE043",
+          "FEE044"
+        ],
+        "roles": [
+          "Industrial Designer",
+          "User Interface Designer",
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "INFERRED"
+      },
+      "deadline": {
+        "raw_text": "to our next meeting",
+        "normalized_date": "2005-02-18",
+        "status": "EXPLICIT"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0647",
+          "speaker_id": "A",
+          "da_id": "ES2011b.A.dialog-act.dharshi.173"
+        },
+        {
+          "utterance_id": "U0648",
+          "speaker_id": "A",
+          "da_id": "ES2011b.A.dialog-act.dharshi.174"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    }
+  ]
+}

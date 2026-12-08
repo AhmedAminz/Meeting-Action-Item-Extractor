@@ -1,0 +1,269 @@
+{
+  "meeting_id": "TS3006a",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "Produce a working design",
+      "assignee": {
+        "participant_ids": [
+          "C"
+        ],
+        "global_ids": [
+          "MTD022ID"
+        ],
+        "roles": [
+          "Industrial Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0374",
+          "speaker_id": "A",
+          "da_id": "TS3006a.A.dialog-act.vkaraisk.146"
+        },
+        {
+          "utterance_id": "U0376",
+          "speaker_id": "C",
+          "da_id": "TS3006a.C.dialog-act.vkaraisk.77"
+        },
+        {
+          "utterance_id": "U0523",
+          "speaker_id": "A",
+          "da_id": "TS3006a.A.dialog-act.vkaraisk.199"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "Specify the technical functions",
+      "assignee": {
+        "participant_ids": [
+          "B"
+        ],
+        "global_ids": [
+          "MTD023UID"
+        ],
+        "roles": [
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0378",
+          "speaker_id": "A",
+          "da_id": "TS3006a.A.dialog-act.vkaraisk.149"
+        },
+        {
+          "utterance_id": "U0380",
+          "speaker_id": "B",
+          "da_id": "TS3006a.B.dialog-act.vkaraisk.59"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A003",
+      "action_status": "COMMITTED",
+      "task_text": "Come up with user requirements by doing internet search",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "MTD024ME"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0381",
+          "speaker_id": "A",
+          "da_id": "TS3006a.A.dialog-act.vkaraisk.151"
+        },
+        {
+          "utterance_id": "U0382",
+          "speaker_id": "D",
+          "da_id": "TS3006a.D.dialog-act.vkaraisk.100"
+        },
+        {
+          "utterance_id": "U0456",
+          "speaker_id": "D",
+          "da_id": "TS3006a.D.dialog-act.vkaraisk.116"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A004",
+      "action_status": "COMMITTED",
+      "task_text": "Summarise the discussion and put it in the project folder",
+      "assignee": {
+        "participant_ids": [
+          "A"
+        ],
+        "global_ids": [
+          "MTD021PM"
+        ],
+        "roles": [
+          "Project Manager"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0521",
+          "speaker_id": "A",
+          "da_id": "TS3006a.A.dialog-act.vkaraisk.197"
+        },
+        {
+          "utterance_id": "U0522",
+          "speaker_id": "A",
+          "da_id": "TS3006a.A.dialog-act.vkaraisk.198"
+        }
+      ],
+      "uncertainty_notes": "Absent from AMI action summary.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A005",
+      "action_status": "COMMITTED",
+      "task_text": "Put button and design ideas into the shared notes for the next meeting",
+      "assignee": {
+        "participant_ids": [
+          "C"
+        ],
+        "global_ids": [
+          "MTD022ID"
+        ],
+        "roles": [
+          "Industrial Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "with the next meeting",
+        "normalized_date": "2004-10-15",
+        "status": "EXPLICIT"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0638",
+          "speaker_id": "C",
+          "da_id": "TS3006a.C.dialog-act.vkaraisk.135"
+        },
+        {
+          "utterance_id": "U0640",
+          "speaker_id": "C",
+          "da_id": "TS3006a.C.dialog-act.vkaraisk.136"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A006",
+      "action_status": "NON_ACTION",
+      "task_text": "Receive more information by email",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0524",
+          "speaker_id": "A",
+          "da_id": "TS3006a.A.dialog-act.vkaraisk.200"
+        }
+      ],
+      "uncertainty_notes": "Hard negative: passive notification from coach, not a participant task (present in AMI summary).",
+      "needs_review": false
+    },
+    {
+      "action_id": "A007",
+      "action_status": "NON_ACTION",
+      "task_text": "Start with TV and video only and keep the design extendible",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0644",
+          "speaker_id": "A",
+          "da_id": "TS3006a.A.dialog-act.vkaraisk.243"
+        },
+        {
+          "utterance_id": "U0645",
+          "speaker_id": "A",
+          "da_id": "TS3006a.A.dialog-act.vkaraisk.244"
+        },
+        {
+          "utterance_id": "U0650",
+          "speaker_id": "A",
+          "da_id": "TS3006a.A.dialog-act.vkaraisk.247"
+        }
+      ],
+      "uncertainty_notes": "Hard negative: design scope decision.",
+      "needs_review": false
+    }
+  ]
+}

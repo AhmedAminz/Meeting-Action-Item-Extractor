@@ -1,0 +1,70 @@
+{
+  "meeting_id": "ES2011b",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "All participants will fill out a questionnaire after the meeting",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0646",
+          "speaker_id": "A",
+          "da_id": "ES2011b.A.dialog-act.dharshi.172"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "The Designers and the Marketing Expert will work on their individual presentations",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "FEE044"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "after lunch",
+        "normalized_date": "2005-02-18",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0647",
+          "speaker_id": "A",
+          "da_id": "ES2011b.A.dialog-act.dharshi.173"
+        },
+        {
+          "utterance_id": "U0648",
+          "speaker_id": "A",
+          "da_id": "ES2011b.A.dialog-act.dharshi.174"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    }
+  ]
+}

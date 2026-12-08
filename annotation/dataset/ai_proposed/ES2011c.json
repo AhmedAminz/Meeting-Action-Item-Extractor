@@ -1,0 +1,113 @@
+{
+  "meeting_id": "ES2011c",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "The Project Manager instructed the User Interface Designer and the Industrial Designer to construct the prototype",
+      "assignee": {
+        "participant_ids": [
+          "B",
+          "C",
+          "A"
+        ],
+        "global_ids": [
+          "FEE042",
+          "FEE043",
+          "FEE041"
+        ],
+        "roles": [
+          "Industrial Designer",
+          "User Interface Designer",
+          "Project Manager"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0776",
+          "speaker_id": "A",
+          "da_id": "ES2011c.A.dialog-act.dharshi.218"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "The User Interface Designer will work on the interface and the Industrial Designer will work on the look and feel of the device",
+      "assignee": {
+        "participant_ids": [
+          "B",
+          "C"
+        ],
+        "global_ids": [
+          "FEE042",
+          "FEE043"
+        ],
+        "roles": [
+          "Industrial Designer",
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0778",
+          "speaker_id": "A",
+          "da_id": "ES2011c.A.dialog-act.dharshi.219"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A003",
+      "action_status": "COMMITTED",
+      "task_text": "The Marketing Expert will prepare a prototype evaluation",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "FEE044"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0779",
+          "speaker_id": "A",
+          "da_id": "ES2011c.A.dialog-act.dharshi.220"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    }
+  ]
+}

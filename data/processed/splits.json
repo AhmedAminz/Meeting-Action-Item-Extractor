@@ -1,0 +1,725 @@
+{
+  "strategy": "series_grouped_no_leakage",
+  "counts": {
+    "train": 98,
+    "val": 20,
+    "test": 21
+  },
+  "splits": {
+    "train": [
+      "ES2002a",
+      "ES2002b",
+      "ES2002c",
+      "ES2002d",
+      "ES2005a",
+      "ES2005b",
+      "ES2005c",
+      "ES2005d",
+      "ES2006a",
+      "ES2006b",
+      "ES2006c",
+      "ES2006d",
+      "ES2007a",
+      "ES2007b",
+      "ES2007c",
+      "ES2007d",
+      "ES2008a",
+      "ES2008b",
+      "ES2008c",
+      "ES2008d",
+      "ES2009a",
+      "ES2009b",
+      "ES2009c",
+      "ES2009d",
+      "ES2010a",
+      "ES2010b",
+      "ES2010c",
+      "ES2010d",
+      "ES2012a",
+      "ES2012b",
+      "ES2012c",
+      "ES2012d",
+      "ES2013a",
+      "ES2013b",
+      "ES2013c",
+      "ES2013d",
+      "ES2015a",
+      "ES2015b",
+      "ES2015c",
+      "ES2015d",
+      "ES2016a",
+      "ES2016b",
+      "ES2016c",
+      "ES2016d",
+      "IS1000a",
+      "IS1000b",
+      "IS1000c",
+      "IS1000d",
+      "IS1001a",
+      "IS1001b",
+      "IS1001c",
+      "IS1001d",
+      "IS1002b",
+      "IS1002c",
+      "IS1002d",
+      "IS1003a",
+      "IS1003b",
+      "IS1003c",
+      "IS1003d",
+      "IS1004a",
+      "IS1004b",
+      "IS1004c",
+      "IS1004d",
+      "IS1005a",
+      "IS1005b",
+      "IS1005c",
+      "IS1006a",
+      "IS1006b",
+      "IS1006c",
+      "IS1006d",
+      "IS1007a",
+      "IS1007b",
+      "IS1007c",
+      "IS1007d",
+      "TS3005a",
+      "TS3005b",
+      "TS3005c",
+      "TS3005d",
+      "TS3008a",
+      "TS3008b",
+      "TS3008c",
+      "TS3008d",
+      "TS3009a",
+      "TS3009b",
+      "TS3009c",
+      "TS3009d",
+      "TS3010a",
+      "TS3010b",
+      "TS3010c",
+      "TS3010d",
+      "TS3011a",
+      "TS3011b",
+      "TS3011c",
+      "TS3011d",
+      "TS3012a",
+      "TS3012b",
+      "TS3012c",
+      "TS3012d"
+    ],
+    "val": [
+      "ES2003a",
+      "ES2003b",
+      "ES2003c",
+      "ES2003d",
+      "ES2011a",
+      "ES2011b",
+      "ES2011c",
+      "ES2011d",
+      "IS1008a",
+      "IS1008b",
+      "IS1008c",
+      "IS1008d",
+      "TS3004a",
+      "TS3004b",
+      "TS3004c",
+      "TS3004d",
+      "TS3006a",
+      "TS3006b",
+      "TS3006c",
+      "TS3006d"
+    ],
+    "test": [
+      "ES2004a",
+      "ES2004b",
+      "ES2004c",
+      "ES2004d",
+      "ES2014a",
+      "ES2014b",
+      "ES2014c",
+      "ES2014d",
+      "IB4003",
+      "IS1009a",
+      "IS1009b",
+      "IS1009c",
+      "IS1009d",
+      "TS3003a",
+      "TS3003b",
+      "TS3003c",
+      "TS3003d",
+      "TS3007a",
+      "TS3007b",
+      "TS3007c",
+      "TS3007d"
+    ]
+  },
+  "meeting_to_split": {
+    "ES2002a": "train",
+    "ES2002b": "train",
+    "ES2002c": "train",
+    "ES2002d": "train",
+    "ES2003a": "val",
+    "ES2003b": "val",
+    "ES2003c": "val",
+    "ES2003d": "val",
+    "ES2004a": "test",
+    "ES2004b": "test",
+    "ES2004c": "test",
+    "ES2004d": "test",
+    "ES2005a": "train",
+    "ES2005b": "train",
+    "ES2005c": "train",
+    "ES2005d": "train",
+    "ES2006a": "train",
+    "ES2006b": "train",
+    "ES2006c": "train",
+    "ES2006d": "train",
+    "ES2007a": "train",
+    "ES2007b": "train",
+    "ES2007c": "train",
+    "ES2007d": "train",
+    "ES2008a": "train",
+    "ES2008b": "train",
+    "ES2008c": "train",
+    "ES2008d": "train",
+    "ES2009a": "train",
+    "ES2009b": "train",
+    "ES2009c": "train",
+    "ES2009d": "train",
+    "ES2010a": "train",
+    "ES2010b": "train",
+    "ES2010c": "train",
+    "ES2010d": "train",
+    "ES2011a": "val",
+    "ES2011b": "val",
+    "ES2011c": "val",
+    "ES2011d": "val",
+    "ES2012a": "train",
+    "ES2012b": "train",
+    "ES2012c": "train",
+    "ES2012d": "train",
+    "ES2013a": "train",
+    "ES2013b": "train",
+    "ES2013c": "train",
+    "ES2013d": "train",
+    "ES2014a": "test",
+    "ES2014b": "test",
+    "ES2014c": "test",
+    "ES2014d": "test",
+    "ES2015a": "train",
+    "ES2015b": "train",
+    "ES2015c": "train",
+    "ES2015d": "train",
+    "ES2016a": "train",
+    "ES2016b": "train",
+    "ES2016c": "train",
+    "ES2016d": "train",
+    "IB4003": "test",
+    "IS1000a": "train",
+    "IS1000b": "train",
+    "IS1000c": "train",
+    "IS1000d": "train",
+    "IS1001a": "train",
+    "IS1001b": "train",
+    "IS1001c": "train",
+    "IS1001d": "train",
+    "IS1002b": "train",
+    "IS1002c": "train",
+    "IS1002d": "train",
+    "IS1003a": "train",
+    "IS1003b": "train",
+    "IS1003c": "train",
+    "IS1003d": "train",
+    "IS1004a": "train",
+    "IS1004b": "train",
+    "IS1004c": "train",
+    "IS1004d": "train",
+    "IS1005a": "train",
+    "IS1005b": "train",
+    "IS1005c": "train",
+    "IS1006a": "train",
+    "IS1006b": "train",
+    "IS1006c": "train",
+    "IS1006d": "train",
+    "IS1007a": "train",
+    "IS1007b": "train",
+    "IS1007c": "train",
+    "IS1007d": "train",
+    "IS1008a": "val",
+    "IS1008b": "val",
+    "IS1008c": "val",
+    "IS1008d": "val",
+    "IS1009a": "test",
+    "IS1009b": "test",
+    "IS1009c": "test",
+    "IS1009d": "test",
+    "TS3003a": "test",
+    "TS3003b": "test",
+    "TS3003c": "test",
+    "TS3003d": "test",
+    "TS3004a": "val",
+    "TS3004b": "val",
+    "TS3004c": "val",
+    "TS3004d": "val",
+    "TS3005a": "train",
+    "TS3005b": "train",
+    "TS3005c": "train",
+    "TS3005d": "train",
+    "TS3006a": "val",
+    "TS3006b": "val",
+    "TS3006c": "val",
+    "TS3006d": "val",
+    "TS3007a": "test",
+    "TS3007b": "test",
+    "TS3007c": "test",
+    "TS3007d": "test",
+    "TS3008a": "train",
+    "TS3008b": "train",
+    "TS3008c": "train",
+    "TS3008d": "train",
+    "TS3009a": "train",
+    "TS3009b": "train",
+    "TS3009c": "train",
+    "TS3009d": "train",
+    "TS3010a": "train",
+    "TS3010b": "train",
+    "TS3010c": "train",
+    "TS3010d": "train",
+    "TS3011a": "train",
+    "TS3011b": "train",
+    "TS3011c": "train",
+    "TS3011d": "train",
+    "TS3012a": "train",
+    "TS3012b": "train",
+    "TS3012c": "train",
+    "TS3012d": "train"
+  },
+  "series": {
+    "ES2002": {
+      "split": "train",
+      "reason": "ami_seen_type:training",
+      "meetings": [
+        "ES2002a",
+        "ES2002b",
+        "ES2002c",
+        "ES2002d"
+      ],
+      "utterances": 3874,
+      "ami_action_sentences": 7
+    },
+    "ES2003": {
+      "split": "val",
+      "reason": "ami_seen_type:development",
+      "meetings": [
+        "ES2003a",
+        "ES2003b",
+        "ES2003c",
+        "ES2003d"
+      ],
+      "utterances": 2849,
+      "ami_action_sentences": 3
+    },
+    "ES2004": {
+      "split": "test",
+      "reason": "ami_seen_type:unassigned_heldout",
+      "meetings": [
+        "ES2004a",
+        "ES2004b",
+        "ES2004c",
+        "ES2004d"
+      ],
+      "utterances": 3511,
+      "ami_action_sentences": 4
+    },
+    "ES2005": {
+      "split": "train",
+      "reason": "ami_seen_type:training",
+      "meetings": [
+        "ES2005a",
+        "ES2005b",
+        "ES2005c",
+        "ES2005d"
+      ],
+      "utterances": 3107,
+      "ami_action_sentences": 5
+    },
+    "ES2006": {
+      "split": "train",
+      "reason": "ami_seen_type:training",
+      "meetings": [
+        "ES2006a",
+        "ES2006b",
+        "ES2006c",
+        "ES2006d"
+      ],
+      "utterances": 3595,
+      "ami_action_sentences": 14
+    },
+    "ES2007": {
+      "split": "train",
+      "reason": "ami_seen_type:training",
+      "meetings": [
+        "ES2007a",
+        "ES2007b",
+        "ES2007c",
+        "ES2007d"
+      ],
+      "utterances": 2575,
+      "ami_action_sentences": 5
+    },
+    "ES2008": {
+      "split": "train",
+      "reason": "ami_seen_type:training",
+      "meetings": [
+        "ES2008a",
+        "ES2008b",
+        "ES2008c",
+        "ES2008d"
+      ],
+      "utterances": 3791,
+      "ami_action_sentences": 16
+    },
+    "ES2009": {
+      "split": "train",
+      "reason": "ami_seen_type:training",
+      "meetings": [
+        "ES2009a",
+        "ES2009b",
+        "ES2009c",
+        "ES2009d"
+      ],
+      "utterances": 3671,
+      "ami_action_sentences": 10
+    },
+    "ES2010": {
+      "split": "train",
+      "reason": "ami_seen_type:training",
+      "meetings": [
+        "ES2010a",
+        "ES2010b",
+        "ES2010c",
+        "ES2010d"
+      ],
+      "utterances": 2362,
+      "ami_action_sentences": 9
+    },
+    "ES2011": {
+      "split": "val",
+      "reason": "ami_seen_type:development",
+      "meetings": [
+        "ES2011a",
+        "ES2011b",
+        "ES2011c",
+        "ES2011d"
+      ],
+      "utterances": 2759,
+      "ami_action_sentences": 9
+    },
+    "ES2012": {
+      "split": "train",
+      "reason": "ami_seen_type:training",
+      "meetings": [
+        "ES2012a",
+        "ES2012b",
+        "ES2012c",
+        "ES2012d"
+      ],
+      "utterances": 2719,
+      "ami_action_sentences": 5
+    },
+    "ES2013": {
+      "split": "train",
+      "reason": "ami_seen_type:training",
+      "meetings": [
+        "ES2013a",
+        "ES2013b",
+        "ES2013c",
+        "ES2013d"
+      ],
+      "utterances": 2638,
+      "ami_action_sentences": 13
+    },
+    "ES2014": {
+      "split": "test",
+      "reason": "ami_seen_type:unassigned_heldout",
+      "meetings": [
+        "ES2014a",
+        "ES2014b",
+        "ES2014c",
+        "ES2014d"
+      ],
+      "utterances": 3372,
+      "ami_action_sentences": 6
+    },
+    "ES2015": {
+      "split": "train",
+      "reason": "ami_seen_type:training",
+      "meetings": [
+        "ES2015a",
+        "ES2015b",
+        "ES2015c",
+        "ES2015d"
+      ],
+      "utterances": 3811,
+      "ami_action_sentences": 9
+    },
+    "ES2016": {
+      "split": "train",
+      "reason": "ami_seen_type:training",
+      "meetings": [
+        "ES2016a",
+        "ES2016b",
+        "ES2016c",
+        "ES2016d"
+      ],
+      "utterances": 2665,
+      "ami_action_sentences": 10
+    },
+    "IB4003": {
+      "split": "test",
+      "reason": "ami_seen_type:unassigned_heldout",
+      "meetings": [
+        "IB4003"
+      ],
+      "utterances": 866,
+      "ami_action_sentences": 8
+    },
+    "IS1000": {
+      "split": "train",
+      "reason": "ami_seen_type:training",
+      "meetings": [
+        "IS1000a",
+        "IS1000b",
+        "IS1000c",
+        "IS1000d"
+      ],
+      "utterances": 4021,
+      "ami_action_sentences": 11
+    },
+    "IS1001": {
+      "split": "train",
+      "reason": "ami_seen_type:training",
+      "meetings": [
+        "IS1001a",
+        "IS1001b",
+        "IS1001c",
+        "IS1001d"
+      ],
+      "utterances": 2217,
+      "ami_action_sentences": 5
+    },
+    "IS1002": {
+      "split": "train",
+      "reason": "ami_seen_type:training",
+      "meetings": [
+        "IS1002b",
+        "IS1002c",
+        "IS1002d"
+      ],
+      "utterances": 2243,
+      "ami_action_sentences": 1
+    },
+    "IS1003": {
+      "split": "train",
+      "reason": "ami_seen_type:training",
+      "meetings": [
+        "IS1003a",
+        "IS1003b",
+        "IS1003c",
+        "IS1003d"
+      ],
+      "utterances": 3276,
+      "ami_action_sentences": 5
+    },
+    "IS1004": {
+      "split": "train",
+      "reason": "ami_seen_type:training",
+      "meetings": [
+        "IS1004a",
+        "IS1004b",
+        "IS1004c",
+        "IS1004d"
+      ],
+      "utterances": 2865,
+      "ami_action_sentences": 7
+    },
+    "IS1005": {
+      "split": "train",
+      "reason": "ami_seen_type:training",
+      "meetings": [
+        "IS1005a",
+        "IS1005b",
+        "IS1005c"
+      ],
+      "utterances": 1675,
+      "ami_action_sentences": 7
+    },
+    "IS1006": {
+      "split": "train",
+      "reason": "ami_seen_type:training",
+      "meetings": [
+        "IS1006a",
+        "IS1006b",
+        "IS1006c",
+        "IS1006d"
+      ],
+      "utterances": 3639,
+      "ami_action_sentences": 8
+    },
+    "IS1007": {
+      "split": "train",
+      "reason": "ami_seen_type:training",
+      "meetings": [
+        "IS1007a",
+        "IS1007b",
+        "IS1007c",
+        "IS1007d"
+      ],
+      "utterances": 2496,
+      "ami_action_sentences": 5
+    },
+    "IS1008": {
+      "split": "val",
+      "reason": "ami_seen_type:development",
+      "meetings": [
+        "IS1008a",
+        "IS1008b",
+        "IS1008c",
+        "IS1008d"
+      ],
+      "utterances": 2076,
+      "ami_action_sentences": 14
+    },
+    "IS1009": {
+      "split": "test",
+      "reason": "ami_seen_type:unassigned_heldout",
+      "meetings": [
+        "IS1009a",
+        "IS1009b",
+        "IS1009c",
+        "IS1009d"
+      ],
+      "utterances": 2424,
+      "ami_action_sentences": 7
+    },
+    "TS3003": {
+      "split": "test",
+      "reason": "ami_seen_type:unassigned_heldout",
+      "meetings": [
+        "TS3003a",
+        "TS3003b",
+        "TS3003c",
+        "TS3003d"
+      ],
+      "utterances": 3122,
+      "ami_action_sentences": 7
+    },
+    "TS3004": {
+      "split": "val",
+      "reason": "ami_seen_type:development",
+      "meetings": [
+        "TS3004a",
+        "TS3004b",
+        "TS3004c",
+        "TS3004d"
+      ],
+      "utterances": 4613,
+      "ami_action_sentences": 5
+    },
+    "TS3005": {
+      "split": "train",
+      "reason": "ami_seen_type:training",
+      "meetings": [
+        "TS3005a",
+        "TS3005b",
+        "TS3005c",
+        "TS3005d"
+      ],
+      "utterances": 5577,
+      "ami_action_sentences": 6
+    },
+    "TS3006": {
+      "split": "val",
+      "reason": "ami_seen_type:development",
+      "meetings": [
+        "TS3006a",
+        "TS3006b",
+        "TS3006c",
+        "TS3006d"
+      ],
+      "utterances": 5104,
+      "ami_action_sentences": 10
+    },
+    "TS3007": {
+      "split": "test",
+      "reason": "ami_seen_type:unassigned_heldout",
+      "meetings": [
+        "TS3007a",
+        "TS3007b",
+        "TS3007c",
+        "TS3007d"
+      ],
+      "utterances": 4478,
+      "ami_action_sentences": 6
+    },
+    "TS3008": {
+      "split": "train",
+      "reason": "ami_seen_type:training",
+      "meetings": [
+        "TS3008a",
+        "TS3008b",
+        "TS3008c",
+        "TS3008d"
+      ],
+      "utterances": 3993,
+      "ami_action_sentences": 9
+    },
+    "TS3009": {
+      "split": "train",
+      "reason": "ami_seen_type:training",
+      "meetings": [
+        "TS3009a",
+        "TS3009b",
+        "TS3009c",
+        "TS3009d"
+      ],
+      "utterances": 4907,
+      "ami_action_sentences": 5
+    },
+    "TS3010": {
+      "split": "train",
+      "reason": "ami_seen_type:training",
+      "meetings": [
+        "TS3010a",
+        "TS3010b",
+        "TS3010c",
+        "TS3010d"
+      ],
+      "utterances": 2337,
+      "ami_action_sentences": 5
+    },
+    "TS3011": {
+      "split": "train",
+      "reason": "ami_seen_type:training",
+      "meetings": [
+        "TS3011a",
+        "TS3011b",
+        "TS3011c",
+        "TS3011d"
+      ],
+      "utterances": 3653,
+      "ami_action_sentences": 13
+    },
+    "TS3012": {
+      "split": "train",
+      "reason": "ami_seen_type:training",
+      "meetings": [
+        "TS3012a",
+        "TS3012b",
+        "TS3012c",
+        "TS3012d"
+      ],
+      "utterances": 5034,
+      "ami_action_sentences": 12
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "meeting_id": "TS3005c",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "The industrial designer and user interface designer will work together on a prototype drawing on a smart board",
+      "assignee": {
+        "participant_ids": [
+          "C",
+          "B"
+        ],
+        "global_ids": [
+          "MTD018ID",
+          "FTD019UID"
+        ],
+        "roles": [
+          "Industrial Designer",
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U1222",
+          "speaker_id": "A",
+          "da_id": "TS3005c.A.dialog-act.vkaraisk.181"
+        },
+        {
+          "utterance_id": "U1223",
+          "speaker_id": "B",
+          "da_id": "TS3005c.B.dialog-act.vkaraisk.336"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A002",
+      "action_status": "NON_ACTION",
+      "task_text": "Perhaps we could be more curvy the remote perhaps should,",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0249",
+          "speaker_id": "B",
+          "da_id": "TS3005c.B.dialog-act.vkaraisk.65"
+        }
+      ],
+      "uncertainty_notes": "Hard negative silver candidate mined from unlinked sug/off turn.",
+      "needs_review": true
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "meeting_id": "IS1003c",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "The Industrial Designer will work on the look and feel of the design, the ease of use of the design, the characteristics of being powerful and fancy, and the speech recognition aspect",
+      "assignee": {
+        "participant_ids": [
+          "B"
+        ],
+        "global_ids": [
+          "MIO005"
+        ],
+        "roles": [
+          "Industrial Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0892",
+          "speaker_id": "A",
+          "da_id": "IS1003c.A.dialog-act.vkaraisk.236"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "The User Interface Designer will work on adding a spongy quality to the buttons and the shape of the remote",
+      "assignee": {
+        "participant_ids": [
+          "C"
+        ],
+        "global_ids": [
+          "MIO035"
+        ],
+        "roles": [
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0897",
+          "speaker_id": "A",
+          "da_id": "IS1003c.A.dialog-act.vkaraisk.237"
+        },
+        {
+          "utterance_id": "U0901",
+          "speaker_id": "A",
+          "da_id": "IS1003c.A.dialog-act.vkaraisk.238"
+        },
+        {
+          "utterance_id": "U0902",
+          "speaker_id": "B",
+          "da_id": "IS1003c.B.dialog-act.vkaraisk.266"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A003",
+      "action_status": "COMMITTED",
+      "task_text": "Two members of the team will work on creating a prototype made of clay",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0915",
+          "speaker_id": "A",
+          "da_id": "IS1003c.A.dialog-act.vkaraisk.244"
+        },
+        {
+          "utterance_id": "U0917",
+          "speaker_id": "A",
+          "da_id": "IS1003c.A.dialog-act.vkaraisk.245"
+        },
+        {
+          "utterance_id": "U0918",
+          "speaker_id": "B",
+          "da_id": "IS1003c.B.dialog-act.vkaraisk.272"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    }
+  ]
+}

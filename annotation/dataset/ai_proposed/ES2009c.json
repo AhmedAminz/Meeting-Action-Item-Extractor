@@ -1,0 +1,158 @@
+{
+  "meeting_id": "ES2009c",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "The Industrial Designer, the User Interface Designer, and the Marketing Expert were instructed to work together on making the prototype of the remote control",
+      "assignee": {
+        "participant_ids": [
+          "B",
+          "C",
+          "D"
+        ],
+        "global_ids": [
+          "MEE034",
+          "MEE035",
+          "FEE036"
+        ],
+        "roles": [
+          "Industrial Designer",
+          "User Interface Designer",
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0888",
+          "speaker_id": "A",
+          "da_id": "ES2009c.A.dialog-act.vkaraisk.316"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "The Industrial Designer will build the look of the device using the new manufacturing constraints that were presented",
+      "assignee": {
+        "participant_ids": [
+          "B"
+        ],
+        "global_ids": [
+          "MEE034"
+        ],
+        "roles": [
+          "Industrial Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0880",
+          "speaker_id": "A",
+          "da_id": "ES2009c.A.dialog-act.vkaraisk.309"
+        },
+        {
+          "utterance_id": "U0882",
+          "speaker_id": "A",
+          "da_id": "ES2009c.A.dialog-act.vkaraisk.311"
+        },
+        {
+          "utterance_id": "U0883",
+          "speaker_id": "B",
+          "da_id": "ES2009c.B.dialog-act.vkaraisk.199"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A003",
+      "action_status": "COMMITTED",
+      "task_text": "The User Interface Designer was assigned the task of making the design layout of the device",
+      "assignee": {
+        "participant_ids": [
+          "C"
+        ],
+        "global_ids": [
+          "MEE035"
+        ],
+        "roles": [
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0884",
+          "speaker_id": "A",
+          "da_id": "ES2009c.A.dialog-act.vkaraisk.312"
+        },
+        {
+          "utterance_id": "U0885",
+          "speaker_id": "A",
+          "da_id": "ES2009c.A.dialog-act.vkaraisk.313"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A004",
+      "action_status": "COMMITTED",
+      "task_text": "The Marketing Expert was instructed to check the evaluations of the prototype",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "FEE036"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0887",
+          "speaker_id": "A",
+          "da_id": "ES2009c.A.dialog-act.vkaraisk.315"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "meeting_id": "IS1008c",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "Find out how much adding a display component costs",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "MIE085"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [
+          "Ed"
+        ],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "by next meeting",
+        "normalized_date": "2004-12-10",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0501",
+          "speaker_id": "C",
+          "da_id": "IS1008c.C.dialog-act.s9553330.173"
+        },
+        {
+          "utterance_id": "U0503",
+          "speaker_id": "D",
+          "da_id": "IS1008c.D.dialog-act.s9553330.117"
+        },
+        {
+          "utterance_id": "U0535",
+          "speaker_id": "A",
+          "da_id": "IS1008c.A.dialog-act.s9553330.101"
+        },
+        {
+          "utterance_id": "U0554",
+          "speaker_id": "A",
+          "da_id": "IS1008c.A.dialog-act.s9553330.114"
+        },
+        {
+          "utterance_id": "U0576",
+          "speaker_id": "A",
+          "da_id": "IS1008c.A.dialog-act.s9553330.122"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "Design and build the prototype of the remote control",
+      "assignee": {
+        "participant_ids": [
+          "C",
+          "B"
+        ],
+        "global_ids": [
+          "FIE073",
+          "FIE038"
+        ],
+        "roles": [
+          "Industrial Designer",
+          "User Interface Designer"
+        ],
+        "names": [
+          "Christine"
+        ],
+        "type": "GROUP",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "by next meeting",
+        "normalized_date": "2004-12-10",
+        "status": "EXPLICIT"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0538",
+          "speaker_id": "A",
+          "da_id": "IS1008c.A.dialog-act.s9553330.103"
+        },
+        {
+          "utterance_id": "U0539",
+          "speaker_id": "B",
+          "da_id": "IS1008c.B.dialog-act.s9553330.140"
+        },
+        {
+          "utterance_id": "U0541",
+          "speaker_id": "B",
+          "da_id": "IS1008c.B.dialog-act.s9553330.141"
+        },
+        {
+          "utterance_id": "U0549",
+          "speaker_id": "A",
+          "da_id": "IS1008c.A.dialog-act.s9553330.109"
+        },
+        {
+          "utterance_id": "U0576",
+          "speaker_id": "A",
+          "da_id": "IS1008c.A.dialog-act.s9553330.122"
+        },
+        {
+          "utterance_id": "U0578",
+          "speaker_id": "B",
+          "da_id": "IS1008c.B.dialog-act.s9553330.149"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A003",
+      "action_status": "COMMITTED",
+      "task_text": "Submit the prototype design to management",
+      "assignee": {
+        "participant_ids": [
+          "A"
+        ],
+        "global_ids": [
+          "MIO086"
+        ],
+        "roles": [
+          "Project Manager"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0552",
+          "speaker_id": "A",
+          "da_id": "IS1008c.A.dialog-act.s9553330.112"
+        }
+      ],
+      "uncertainty_notes": "Absent from AMI action summary.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A004",
+      "action_status": "COMMITTED",
+      "task_text": "Prepare the marketing strategy",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "MIE085"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [
+          "Ed"
+        ],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "by next meeting",
+        "normalized_date": "2004-12-10",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0556",
+          "speaker_id": "C",
+          "da_id": "IS1008c.C.dialog-act.s9553330.193"
+        },
+        {
+          "utterance_id": "U0557",
+          "speaker_id": "A",
+          "da_id": "IS1008c.A.dialog-act.s9553330.115"
+        },
+        {
+          "utterance_id": "U0558",
+          "speaker_id": "D",
+          "da_id": "IS1008c.D.dialog-act.s9553330.126"
+        },
+        {
+          "utterance_id": "U0576",
+          "speaker_id": "A",
+          "da_id": "IS1008c.A.dialog-act.s9553330.122"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A005",
+      "action_status": "NON_ACTION",
+      "task_text": "Stick with the simple wooden case design with rubber buttons",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0517",
+          "speaker_id": "C",
+          "da_id": "IS1008c.C.dialog-act.s9553330.182"
+        },
+        {
+          "utterance_id": "U0528",
+          "speaker_id": "C",
+          "da_id": "IS1008c.C.dialog-act.s9553330.186"
+        },
+        {
+          "utterance_id": "U0534",
+          "speaker_id": "A",
+          "da_id": "IS1008c.A.dialog-act.s9553330.100"
+        }
+      ],
+      "uncertainty_notes": "Hard negative: product design decision.",
+      "needs_review": false
+    }
+  ]
+}

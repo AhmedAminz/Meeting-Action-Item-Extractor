@@ -1,0 +1,110 @@
+{
+  "meeting_id": "TS3006d",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "Finish the final report",
+      "assignee": {
+        "participant_ids": [
+          "A"
+        ],
+        "global_ids": [
+          "MTD021PM"
+        ],
+        "roles": [
+          "Project Manager"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "ten minutes",
+        "normalized_date": "2004-10-15",
+        "status": "EXPLICIT"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U1605",
+          "speaker_id": "A",
+          "da_id": "TS3006d.A.dialog-act.dharshi.427"
+        },
+        {
+          "utterance_id": "U1609",
+          "speaker_id": "D",
+          "da_id": "TS3006d.D.dialog-act.dharshi.567"
+        },
+        {
+          "utterance_id": "U1611",
+          "speaker_id": "A",
+          "da_id": "TS3006d.A.dialog-act.dharshi.428"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "Fill out the final questionnaire",
+      "assignee": {
+        "participant_ids": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "global_ids": [
+          "MTD021PM",
+          "MTD023UID",
+          "MTD022ID",
+          "MTD024ME"
+        ],
+        "roles": [
+          "Project Manager",
+          "User Interface Designer",
+          "Industrial Designer",
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U1750",
+          "speaker_id": "D",
+          "da_id": "TS3006d.D.dialog-act.dharshi.613"
+        },
+        {
+          "utterance_id": "U1751",
+          "speaker_id": "A",
+          "da_id": "TS3006d.A.dialog-act.dharshi.469"
+        },
+        {
+          "utterance_id": "U1757",
+          "speaker_id": "C",
+          "da_id": "TS3006d.C.dialog-act.dharshi.393"
+        },
+        {
+          "utterance_id": "U1758",
+          "speaker_id": "D",
+          "da_id": "TS3006d.D.dialog-act.dharshi.615"
+        },
+        {
+          "utterance_id": "U1760",
+          "speaker_id": "B",
+          "da_id": "TS3006d.B.dialog-act.dharshi.305"
+        }
+      ],
+      "uncertainty_notes": "Absent from AMI action summary.",
+      "needs_review": false
+    }
+  ]
+}

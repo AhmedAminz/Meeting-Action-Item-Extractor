@@ -1,0 +1,32 @@
+{
+  "meeting_id": "TS3009b",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "Each member of the team will come for the next meeting with their views on function and design issues that they had not time to consolidate during this meeting",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": "for the next meeting",
+        "normalized_date": "2004-10-20",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U1289",
+          "speaker_id": "A",
+          "da_id": "TS3009b.A.dialog-act.s9553330.421"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    }
+  ]
+}

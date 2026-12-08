@@ -1,0 +1,119 @@
+{
+  "meeting_id": "ES2005a",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "The Marketing Expert will examine the features and design of competitors' remotes",
+      "assignee": {
+        "participant_ids": [
+          "B"
+        ],
+        "global_ids": [
+          "MEO020"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0107",
+          "speaker_id": "C",
+          "da_id": "ES2005a.C.dialog-act.vkaraisk.42"
+        },
+        {
+          "utterance_id": "U0108",
+          "speaker_id": "B",
+          "da_id": "ES2005a.B.dialog-act.vkaraisk.17"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "The User Interface Designer will research possible shapes and colors for the device",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "FEE019"
+        ],
+        "roles": [
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0115",
+          "speaker_id": "D",
+          "da_id": "ES2005a.D.dialog-act.vkaraisk.38"
+        },
+        {
+          "utterance_id": "U0116",
+          "speaker_id": "C",
+          "da_id": "ES2005a.C.dialog-act.vkaraisk.48"
+        },
+        {
+          "utterance_id": "U0117",
+          "speaker_id": "D",
+          "da_id": "ES2005a.D.dialog-act.vkaraisk.39"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A003",
+      "action_status": "COMMITTED",
+      "task_text": "The Industrial Designer will research possible materials and the necessary internal components of the device",
+      "assignee": {
+        "participant_ids": [
+          "A"
+        ],
+        "global_ids": [
+          "MEE018"
+        ],
+        "roles": [
+          "Industrial Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0110",
+          "speaker_id": "C",
+          "da_id": "ES2005a.C.dialog-act.vkaraisk.44"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    }
+  ]
+}

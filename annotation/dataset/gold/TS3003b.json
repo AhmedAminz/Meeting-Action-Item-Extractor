@@ -1,0 +1,194 @@
+{
+  "meeting_id": "TS3003b",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "PROPOSED",
+      "task_text": "Look further into targeting the 60-to-80 elderly demographic",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "MTD012ME"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0688",
+          "speaker_id": "A",
+          "da_id": "TS3003b.A.dialog-act.vkaraisk.263"
+        },
+        {
+          "utterance_id": "U0692",
+          "speaker_id": "D",
+          "da_id": "TS3003b.D.dialog-act.vkaraisk.222"
+        }
+      ],
+      "uncertainty_notes": "Self-noted follow-up during discussion (\"I'd have to look into that a little more\").",
+      "needs_review": true
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "Put the minutes in the project document folder",
+      "assignee": {
+        "participant_ids": [
+          "A"
+        ],
+        "global_ids": [
+          "MTD009PM"
+        ],
+        "roles": [
+          "Project Manager"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0731",
+          "speaker_id": "A",
+          "da_id": "TS3003b.A.dialog-act.vkaraisk.283"
+        }
+      ],
+      "uncertainty_notes": "Absent from AMI action summary.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A003",
+      "action_status": "COMMITTED",
+      "task_text": "Do the components concept for the next meeting",
+      "assignee": {
+        "participant_ids": [
+          "C"
+        ],
+        "global_ids": [
+          "MTD0010ID"
+        ],
+        "roles": [
+          "Industrial Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "for the next meeting",
+        "normalized_date": "2004-10-11",
+        "status": "EXPLICIT"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0732",
+          "speaker_id": "A",
+          "da_id": "TS3003b.A.dialog-act.vkaraisk.284"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A004",
+      "action_status": "COMMITTED",
+      "task_text": "Do the user interface concept and trend-watching for the next meeting",
+      "assignee": {
+        "participant_ids": [
+          "B"
+        ],
+        "global_ids": [
+          "MTD011UID"
+        ],
+        "roles": [
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "for the next meeting",
+        "normalized_date": "2004-10-11",
+        "status": "EXPLICIT"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0732",
+          "speaker_id": "A",
+          "da_id": "TS3003b.A.dialog-act.vkaraisk.284"
+        },
+        {
+          "utterance_id": "U0733",
+          "speaker_id": "A",
+          "da_id": "TS3003b.A.dialog-act.vkaraisk.285"
+        },
+        {
+          "utterance_id": "U0734",
+          "speaker_id": "A",
+          "da_id": "TS3003b.A.dialog-act.vkaraisk.286"
+        }
+      ],
+      "uncertainty_notes": "PM omitted Marketing Expert in U0734, attributing trend-watching right after UID.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A005",
+      "action_status": "NON_ACTION",
+      "task_text": "Specify the target group as 60-to-80 elderly without a language button",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0672",
+          "speaker_id": "A",
+          "da_id": "TS3003b.A.dialog-act.vkaraisk.254"
+        },
+        {
+          "utterance_id": "U0718",
+          "speaker_id": "A",
+          "da_id": "TS3003b.A.dialog-act.vkaraisk.276"
+        },
+        {
+          "utterance_id": "U0720",
+          "speaker_id": "A",
+          "da_id": "TS3003b.A.dialog-act.vkaraisk.277"
+        },
+        {
+          "utterance_id": "U0723",
+          "speaker_id": "A",
+          "da_id": "TS3003b.A.dialog-act.vkaraisk.278"
+        }
+      ],
+      "uncertainty_notes": "Hard negative: product target-market and feature decision.",
+      "needs_review": false
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "meeting_id": "IS1009b",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "PROPOSED",
+      "task_text": "Revisit optional subgroup features at the next meeting if budget permits",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": "at our next meeting",
+        "normalized_date": "2004-12-13",
+        "status": "EXPLICIT"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0679",
+          "speaker_id": "D",
+          "da_id": "IS1009b.D.dialog-act.dharshi.204"
+        },
+        {
+          "utterance_id": "U0680",
+          "speaker_id": "C",
+          "da_id": "IS1009b.C.dialog-act.dharshi.192"
+        },
+        {
+          "utterance_id": "U0684",
+          "speaker_id": "A",
+          "da_id": "IS1009b.A.dialog-act.dharshi.185"
+        },
+        {
+          "utterance_id": "U0692",
+          "speaker_id": "A",
+          "da_id": "IS1009b.A.dialog-act.dharshi.188"
+        }
+      ],
+      "uncertainty_notes": "AMI summary had 0 actions; conditional future discussion.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A002",
+      "action_status": "NON_ACTION",
+      "task_text": "Get the slide show up",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0165",
+          "speaker_id": "A",
+          "da_id": "IS1009b.A.dialog-act.dharshi.36"
+        }
+      ],
+      "uncertainty_notes": "Hard negative: immediate in-meeting presentation control.",
+      "needs_review": false
+    }
+  ]
+}

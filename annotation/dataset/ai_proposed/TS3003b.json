@@ -1,0 +1,76 @@
+{
+  "meeting_id": "TS3003b",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "The industrial designer will work on the components concept",
+      "assignee": {
+        "participant_ids": [
+          "C"
+        ],
+        "global_ids": [
+          "MTD0010ID"
+        ],
+        "roles": [
+          "Industrial Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "for the next meeting",
+        "normalized_date": "2004-10-11",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0732",
+          "speaker_id": "A",
+          "da_id": "TS3003b.A.dialog-act.vkaraisk.284"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "The user interface designer will work on the user interface concept and trend-watching",
+      "assignee": {
+        "participant_ids": [
+          "B"
+        ],
+        "global_ids": [
+          "MTD011UID"
+        ],
+        "roles": [
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0733",
+          "speaker_id": "A",
+          "da_id": "TS3003b.A.dialog-act.vkaraisk.285"
+        },
+        {
+          "utterance_id": "U0734",
+          "speaker_id": "A",
+          "da_id": "TS3003b.A.dialog-act.vkaraisk.286"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    }
+  ]
+}

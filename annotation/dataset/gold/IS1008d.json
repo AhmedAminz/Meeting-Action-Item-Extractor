@@ -1,0 +1,253 @@
+{
+  "meeting_id": "IS1008d",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "Negotiate with production vendors and speak to management to lower production costs",
+      "assignee": {
+        "participant_ids": [
+          "A"
+        ],
+        "global_ids": [
+          "MIO086"
+        ],
+        "roles": [
+          "Project Manager"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0243",
+          "speaker_id": "A",
+          "da_id": "IS1008d.A.dialog-act.s9553330.87"
+        },
+        {
+          "utterance_id": "U0245",
+          "speaker_id": "A",
+          "da_id": "IS1008d.A.dialog-act.s9553330.89"
+        },
+        {
+          "utterance_id": "U0246",
+          "speaker_id": "A",
+          "da_id": "IS1008d.A.dialog-act.s9553330.90"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "Evaluate the produced product units once production is ready",
+      "assignee": {
+        "participant_ids": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "global_ids": [
+          "MIO086",
+          "FIE073",
+          "FIE038",
+          "MIE085"
+        ],
+        "roles": [
+          "Project Manager",
+          "Industrial Designer",
+          "User Interface Designer",
+          "Marketing Expert"
+        ],
+        "names": [
+          "Christine",
+          "Ed"
+        ],
+        "type": "GROUP",
+        "status": "INFERRED"
+      },
+      "deadline": {
+        "raw_text": "in two weeks",
+        "normalized_date": "2004-12-24",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0394",
+          "speaker_id": "A",
+          "da_id": "IS1008d.A.dialog-act.s9553330.119"
+        },
+        {
+          "utterance_id": "U0401",
+          "speaker_id": "A",
+          "da_id": "IS1008d.A.dialog-act.s9553330.124"
+        },
+        {
+          "utterance_id": "U0402",
+          "speaker_id": "A",
+          "da_id": "IS1008d.A.dialog-act.s9553330.125"
+        },
+        {
+          "utterance_id": "U0403",
+          "speaker_id": "B",
+          "da_id": "IS1008d.B.dialog-act.s9553330.70"
+        },
+        {
+          "utterance_id": "U0404",
+          "speaker_id": "A",
+          "da_id": "IS1008d.A.dialog-act.s9553330.126"
+        },
+        {
+          "utterance_id": "U0566",
+          "speaker_id": "A",
+          "da_id": "IS1008d.A.dialog-act.s9553330.182"
+        }
+      ],
+      "uncertainty_notes": "Production turnaround stated as two weeks from 2004-12-10 (2004-12-24).",
+      "needs_review": true
+    },
+    {
+      "action_id": "A003",
+      "action_status": "COMMITTED",
+      "task_text": "Present the Sony Pictures co-promotion campaign idea to management",
+      "assignee": {
+        "participant_ids": [
+          "A"
+        ],
+        "global_ids": [
+          "MIO086"
+        ],
+        "roles": [
+          "Project Manager"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0520",
+          "speaker_id": "B",
+          "da_id": "IS1008d.B.dialog-act.s9553330.106"
+        },
+        {
+          "utterance_id": "U0522",
+          "speaker_id": "B",
+          "da_id": "IS1008d.B.dialog-act.s9553330.107"
+        },
+        {
+          "utterance_id": "U0524",
+          "speaker_id": "A",
+          "da_id": "IS1008d.A.dialog-act.s9553330.171"
+        },
+        {
+          "utterance_id": "U0525",
+          "speaker_id": "B",
+          "da_id": "IS1008d.B.dialog-act.s9553330.108"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A004",
+      "action_status": "COMMITTED",
+      "task_text": "Promote brand and product value once production is over",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "MIE085"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [
+          "Ed"
+        ],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "once production is over",
+        "normalized_date": null,
+        "status": "EXPLICIT"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0547",
+          "speaker_id": "A",
+          "da_id": "IS1008d.A.dialog-act.s9553330.175"
+        },
+        {
+          "utterance_id": "U0548",
+          "speaker_id": "A",
+          "da_id": "IS1008d.A.dialog-act.s9553330.176"
+        },
+        {
+          "utterance_id": "U0554",
+          "speaker_id": "D",
+          "da_id": "IS1008d.D.dialog-act.s9553330.114"
+        },
+        {
+          "utterance_id": "U0568",
+          "speaker_id": "A",
+          "da_id": "IS1008d.A.dialog-act.s9553330.184"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A005",
+      "action_status": "NON_ACTION",
+      "task_text": "Meet up this evening for drinks and celebrate",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0569",
+          "speaker_id": "A",
+          "da_id": "IS1008d.A.dialog-act.s9553330.185"
+        },
+        {
+          "utterance_id": "U0570",
+          "speaker_id": "A",
+          "da_id": "IS1008d.A.dialog-act.s9553330.186"
+        },
+        {
+          "utterance_id": "U0586",
+          "speaker_id": "A",
+          "da_id": "IS1008d.A.dialog-act.s9553330.190"
+        }
+      ],
+      "uncertainty_notes": "Hard negative: social gathering, not a work deliverable.",
+      "needs_review": false
+    }
+  ]
+}

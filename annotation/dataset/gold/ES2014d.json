@@ -1,0 +1,67 @@
+{
+  "meeting_id": "ES2014d",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "Complete the final questionnaires and meeting summary/report",
+      "assignee": {
+        "participant_ids": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "global_ids": [
+          "MEE053",
+          "MEE054",
+          "FEE055",
+          "MEE056"
+        ],
+        "roles": [
+          "Project Manager",
+          "Industrial Designer",
+          "User Interface Designer",
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U1199",
+          "speaker_id": "D",
+          "da_id": "ES2014d.D.dialog-act.s9553330.394"
+        },
+        {
+          "utterance_id": "U1207",
+          "speaker_id": "A",
+          "da_id": "ES2014d.A.dialog-act.s9553330.411"
+        },
+        {
+          "utterance_id": "U1213",
+          "speaker_id": "D",
+          "da_id": "ES2014d.D.dialog-act.s9553330.398"
+        },
+        {
+          "utterance_id": "U1214",
+          "speaker_id": "D",
+          "da_id": "ES2014d.D.dialog-act.s9553330.399"
+        },
+        {
+          "utterance_id": "U1215",
+          "speaker_id": "A",
+          "da_id": "ES2014d.A.dialog-act.s9553330.413"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    }
+  ]
+}

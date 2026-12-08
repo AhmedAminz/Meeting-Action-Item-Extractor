@@ -1,0 +1,155 @@
+{
+  "meeting_id": "ES2007c",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "The industrial designer will work on the look and feel of the design",
+      "assignee": {
+        "participant_ids": [
+          "B"
+        ],
+        "global_ids": [
+          "FEO026"
+        ],
+        "roles": [
+          "Industrial Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0750",
+          "speaker_id": "A",
+          "da_id": "ES2007c.A.dialog-act.dharshi.231"
+        },
+        {
+          "utterance_id": "U0751",
+          "speaker_id": "B",
+          "da_id": "ES2007c.B.dialog-act.dharshi.160"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "The interface specialist will work on the user interface design",
+      "assignee": {
+        "participant_ids": [
+          "C"
+        ],
+        "global_ids": [
+          "MEE027"
+        ],
+        "roles": [
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0752",
+          "speaker_id": "A",
+          "da_id": "ES2007c.A.dialog-act.dharshi.232"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A003",
+      "action_status": "COMMITTED",
+      "task_text": "The industrial designer and the interface specialist will work on a prototype",
+      "assignee": {
+        "participant_ids": [
+          "B",
+          "C"
+        ],
+        "global_ids": [
+          "FEO026",
+          "MEE027"
+        ],
+        "roles": [
+          "Industrial Designer",
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "for the next meeting",
+        "normalized_date": "2005-02-02",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0753",
+          "speaker_id": "A",
+          "da_id": "ES2007c.A.dialog-act.dharshi.233"
+        },
+        {
+          "utterance_id": "U0757",
+          "speaker_id": "A",
+          "da_id": "ES2007c.A.dialog-act.dharshi.235"
+        },
+        {
+          "utterance_id": "U0761",
+          "speaker_id": "A",
+          "da_id": "ES2007c.A.dialog-act.dharshi.237"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A004",
+      "action_status": "COMMITTED",
+      "task_text": "The marketing expert will work on the product evaluation",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "FEE028"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0770",
+          "speaker_id": "A",
+          "da_id": "ES2007c.A.dialog-act.dharshi.242"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    }
+  ]
+}

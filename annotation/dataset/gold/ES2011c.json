@@ -1,0 +1,158 @@
+{
+  "meeting_id": "ES2011c",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "PROPOSED",
+      "task_text": "Find the cost of a dynamo power source",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0739",
+          "speaker_id": "D",
+          "da_id": "ES2011c.D.dialog-act.dharshi.159"
+        },
+        {
+          "utterance_id": "U0740",
+          "speaker_id": "D",
+          "da_id": "ES2011c.D.dialog-act.dharshi.160"
+        },
+        {
+          "utterance_id": "U0741",
+          "speaker_id": "A",
+          "da_id": "ES2011c.A.dialog-act.dharshi.204"
+        },
+        {
+          "utterance_id": "U0742",
+          "speaker_id": "D",
+          "da_id": "ES2011c.D.dialog-act.dharshi.161"
+        }
+      ],
+      "uncertainty_notes": "Unassigned need raised during discussion; absent from AMI summary.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "Work together with play-dough on the look and feel and user interface design",
+      "assignee": {
+        "participant_ids": [
+          "B",
+          "C"
+        ],
+        "global_ids": [
+          "FEE042",
+          "FEE043"
+        ],
+        "roles": [
+          "Industrial Designer",
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0776",
+          "speaker_id": "A",
+          "da_id": "ES2011c.A.dialog-act.dharshi.218"
+        },
+        {
+          "utterance_id": "U0778",
+          "speaker_id": "A",
+          "da_id": "ES2011c.A.dialog-act.dharshi.219"
+        },
+        {
+          "utterance_id": "U0783",
+          "speaker_id": "C",
+          "da_id": "ES2011c.C.dialog-act.dharshi.252"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A003",
+      "action_status": "COMMITTED",
+      "task_text": "Work on the product evaluation",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "FEE044"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0779",
+          "speaker_id": "A",
+          "da_id": "ES2011c.A.dialog-act.dharshi.220"
+        },
+        {
+          "utterance_id": "U0781",
+          "speaker_id": "D",
+          "da_id": "ES2011c.D.dialog-act.dharshi.165"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A004",
+      "action_status": "NON_ACTION",
+      "task_text": "Receive more instructions from your personal coach",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0780",
+          "speaker_id": "A",
+          "da_id": "ES2011c.A.dialog-act.dharshi.221"
+        }
+      ],
+      "uncertainty_notes": "Hard negative: passive event, not a participant task.",
+      "needs_review": false
+    }
+  ]
+}

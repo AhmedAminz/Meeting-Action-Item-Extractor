@@ -1,0 +1,147 @@
+{
+  "meeting_id": "ES2004d",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "PROPOSED",
+      "task_text": "Suggest to management that speech recognition remain in the product design",
+      "assignee": {
+        "participant_ids": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "global_ids": [
+          "MEO015",
+          "FEE013",
+          "MEE014",
+          "FEE016"
+        ],
+        "roles": [
+          "User Interface Designer",
+          "Project Manager",
+          "Industrial Designer",
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "INFERRED"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0773",
+          "speaker_id": "D",
+          "da_id": "ES2004d.D.dialog-act.vkaraisk.238"
+        },
+        {
+          "utterance_id": "U1075",
+          "speaker_id": "B",
+          "da_id": "ES2004d.B.dialog-act.vkaraisk.295"
+        }
+      ],
+      "uncertainty_notes": "Derived from mid-meeting discussion.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "Fill out the final survey and questionnaire",
+      "assignee": {
+        "participant_ids": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "global_ids": [
+          "MEO015",
+          "FEE013",
+          "MEE014",
+          "FEE016"
+        ],
+        "roles": [
+          "User Interface Designer",
+          "Project Manager",
+          "Industrial Designer",
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "fifty minutes",
+        "normalized_date": "2005-01-19",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U1127",
+          "speaker_id": "B",
+          "da_id": "ES2004d.B.dialog-act.vkaraisk.313"
+        },
+        {
+          "utterance_id": "U1128",
+          "speaker_id": "A",
+          "da_id": "ES2004d.A.dialog-act.vkaraisk.194"
+        },
+        {
+          "utterance_id": "U1130",
+          "speaker_id": "B",
+          "da_id": "ES2004d.B.dialog-act.vkaraisk.315"
+        },
+        {
+          "utterance_id": "U1143",
+          "speaker_id": "D",
+          "da_id": "ES2004d.D.dialog-act.vkaraisk.326"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A003",
+      "action_status": "COMMITTED",
+      "task_text": "Catch up on minutes for two meetings and the final report",
+      "assignee": {
+        "participant_ids": [
+          "B"
+        ],
+        "global_ids": [
+          "FEE013"
+        ],
+        "roles": [
+          "Project Manager"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "fifty minutes",
+        "normalized_date": "2005-01-19",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U1130",
+          "speaker_id": "B",
+          "da_id": "ES2004d.B.dialog-act.vkaraisk.315"
+        },
+        {
+          "utterance_id": "U1148",
+          "speaker_id": "B",
+          "da_id": "ES2004d.B.dialog-act.vkaraisk.323"
+        }
+      ],
+      "uncertainty_notes": "Absent from AMI action summary.",
+      "needs_review": false
+    }
+  ]
+}

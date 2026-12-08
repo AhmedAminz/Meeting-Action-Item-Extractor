@@ -1,0 +1,207 @@
+{
+  "meeting_id": "TS3003c",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "PROPOSED",
+      "task_text": "Check the corporate website for corporate design image",
+      "assignee": {
+        "participant_ids": [
+          "B",
+          "C",
+          "D"
+        ],
+        "global_ids": [
+          "MTD011UID",
+          "MTD0010ID",
+          "MTD012ME"
+        ],
+        "roles": [
+          "User Interface Designer",
+          "Industrial Designer",
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "INFERRED"
+      },
+      "deadline": {
+        "raw_text": "for the next meeting",
+        "normalized_date": "2004-10-11",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0718",
+          "speaker_id": "A",
+          "da_id": "TS3003c.A.dialog-act.vkaraisk.255"
+        },
+        {
+          "utterance_id": "U0719",
+          "speaker_id": "A",
+          "da_id": "TS3003c.A.dialog-act.vkaraisk.256"
+        },
+        {
+          "utterance_id": "U0720",
+          "speaker_id": "A",
+          "da_id": "TS3003c.A.dialog-act.vkaraisk.257"
+        }
+      ],
+      "uncertainty_notes": "Suggested tentatively (\"check out the corporate website maybe\").",
+      "needs_review": true
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "Work together on the look-and-feel and user interface design",
+      "assignee": {
+        "participant_ids": [
+          "C",
+          "B"
+        ],
+        "global_ids": [
+          "MTD0010ID",
+          "MTD011UID"
+        ],
+        "roles": [
+          "Industrial Designer",
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "in thirty minutes",
+        "normalized_date": "2004-10-11",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0718",
+          "speaker_id": "A",
+          "da_id": "TS3003c.A.dialog-act.vkaraisk.255"
+        },
+        {
+          "utterance_id": "U0721",
+          "speaker_id": "A",
+          "da_id": "TS3003c.A.dialog-act.vkaraisk.258"
+        },
+        {
+          "utterance_id": "U0723",
+          "speaker_id": "A",
+          "da_id": "TS3003c.A.dialog-act.vkaraisk.260"
+        },
+        {
+          "utterance_id": "U0752",
+          "speaker_id": "A",
+          "da_id": "TS3003c.A.dialog-act.vkaraisk.280"
+        },
+        {
+          "utterance_id": "U0755",
+          "speaker_id": "C",
+          "da_id": "TS3003c.C.dialog-act.vkaraisk.95"
+        },
+        {
+          "utterance_id": "U0756",
+          "speaker_id": "B",
+          "da_id": "TS3003c.B.dialog-act.vkaraisk.224"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A003",
+      "action_status": "COMMITTED",
+      "task_text": "Put the meeting minutes and SMARTboard file in the project folder",
+      "assignee": {
+        "participant_ids": [
+          "A"
+        ],
+        "global_ids": [
+          "MTD009PM"
+        ],
+        "roles": [
+          "Project Manager"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0726",
+          "speaker_id": "A",
+          "da_id": "TS3003c.A.dialog-act.vkaraisk.263"
+        },
+        {
+          "utterance_id": "U0727",
+          "speaker_id": "C",
+          "da_id": "TS3003c.C.dialog-act.vkaraisk.93"
+        },
+        {
+          "utterance_id": "U0745",
+          "speaker_id": "A",
+          "da_id": "TS3003c.A.dialog-act.vkaraisk.275"
+        }
+      ],
+      "uncertainty_notes": "Absent from AMI action summary.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A004",
+      "action_status": "COMMITTED",
+      "task_text": "Fill in the questionnaires",
+      "assignee": {
+        "participant_ids": [
+          "B",
+          "C",
+          "D"
+        ],
+        "global_ids": [
+          "MTD011UID",
+          "MTD0010ID",
+          "MTD012ME"
+        ],
+        "roles": [
+          "User Interface Designer",
+          "Industrial Designer",
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0737",
+          "speaker_id": "A",
+          "da_id": "TS3003c.A.dialog-act.vkaraisk.270"
+        },
+        {
+          "utterance_id": "U0738",
+          "speaker_id": "B",
+          "da_id": "TS3003c.B.dialog-act.vkaraisk.221"
+        },
+        {
+          "utterance_id": "U0739",
+          "speaker_id": "D",
+          "da_id": "TS3003c.D.dialog-act.vkaraisk.159"
+        }
+      ],
+      "uncertainty_notes": "Absent from AMI action summary.",
+      "needs_review": false
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "meeting_id": "ES2010c",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "The User Interface Designer and the Industrial Designer were instructed to build the prototype; the User Interface Designer will decide which buttons will be included and the Industrial Designer will focus on the look and the materials",
+      "assignee": {
+        "participant_ids": [
+          "B",
+          "C"
+        ],
+        "global_ids": [
+          "FEE038",
+          "FEE039"
+        ],
+        "roles": [
+          "Industrial Designer",
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0771",
+          "speaker_id": "A",
+          "da_id": "ES2010c.A.dialog-act.dharshi.244"
+        },
+        {
+          "utterance_id": "U0772",
+          "speaker_id": "A",
+          "da_id": "ES2010c.A.dialog-act.dharshi.245"
+        },
+        {
+          "utterance_id": "U0773",
+          "speaker_id": "A",
+          "da_id": "ES2010c.A.dialog-act.dharshi.246"
+        },
+        {
+          "utterance_id": "U0780",
+          "speaker_id": "A",
+          "da_id": "ES2010c.A.dialog-act.dharshi.252"
+        },
+        {
+          "utterance_id": "U0781",
+          "speaker_id": "B",
+          "da_id": "ES2010c.B.dialog-act.dharshi.165"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "The Marketing Expert will prepare a prototype evaluation",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "FEE040"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0779",
+          "speaker_id": "A",
+          "da_id": "ES2010c.A.dialog-act.dharshi.251"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A003",
+      "action_status": "NON_ACTION",
+      "task_text": "Uh if you wanna start the next slide.",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0132",
+          "speaker_id": "C",
+          "da_id": "ES2010c.C.dialog-act.dharshi.22"
+        }
+      ],
+      "uncertainty_notes": "Hard negative silver candidate mined from unlinked sug/off turn.",
+      "needs_review": true
+    }
+  ]
+}

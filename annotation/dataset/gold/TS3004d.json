@@ -1,0 +1,105 @@
+{
+  "meeting_id": "TS3004d",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "Write the final report",
+      "assignee": {
+        "participant_ids": [
+          "A"
+        ],
+        "global_ids": [
+          "MTD013PM"
+        ],
+        "roles": [
+          "Project Manager"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U1035",
+          "speaker_id": "A",
+          "da_id": "TS3004d.A.dialog-act.dharshi.311"
+        },
+        {
+          "utterance_id": "U1036",
+          "speaker_id": "C",
+          "da_id": "TS3004d.C.dialog-act.dharshi.226"
+        }
+      ],
+      "uncertainty_notes": "Separate from questionnaire; AMI summary only listed the questionnaire.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "Fill in the final questionnaire",
+      "assignee": {
+        "participant_ids": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "global_ids": [
+          "MTD013PM",
+          "MTD015UID",
+          "MTD014ID",
+          "MTD016ME"
+        ],
+        "roles": [
+          "Project Manager",
+          "User Interface Designer",
+          "Industrial Designer",
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "INFERRED"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U1224",
+          "speaker_id": "C",
+          "da_id": "TS3004d.C.dialog-act.dharshi.258"
+        },
+        {
+          "utterance_id": "U1228",
+          "speaker_id": "A",
+          "da_id": "TS3004d.A.dialog-act.dharshi.320"
+        },
+        {
+          "utterance_id": "U1229",
+          "speaker_id": "C",
+          "da_id": "TS3004d.C.dialog-act.dharshi.260"
+        },
+        {
+          "utterance_id": "U1230",
+          "speaker_id": "B",
+          "da_id": "TS3004d.B.dialog-act.dharshi.367"
+        },
+        {
+          "utterance_id": "U1231",
+          "speaker_id": "D",
+          "da_id": "TS3004d.D.dialog-act.dharshi.318"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    }
+  ]
+}

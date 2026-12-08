@@ -1,0 +1,43 @@
+{
+  "meeting_id": "TS3004b",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "The Marketing Expert will prepare a report on trendwatching",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "MTD016ME"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U1219",
+          "speaker_id": "A",
+          "da_id": "TS3004b.A.dialog-act.vkaraisk.374"
+        },
+        {
+          "utterance_id": "U1223",
+          "speaker_id": "D",
+          "da_id": "TS3004b.D.dialog-act.vkaraisk.261"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    }
+  ]
+}

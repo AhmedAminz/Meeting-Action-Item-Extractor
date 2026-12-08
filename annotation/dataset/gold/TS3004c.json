@@ -1,0 +1,98 @@
+{
+  "meeting_id": "TS3004c",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "Work together on the prototype drawing on the smartboard for the next meeting",
+      "assignee": {
+        "participant_ids": [
+          "C",
+          "B"
+        ],
+        "global_ids": [
+          "MTD014ID",
+          "MTD015UID"
+        ],
+        "roles": [
+          "Industrial Designer",
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "the next meeting",
+        "normalized_date": "2004-10-12",
+        "status": "EXPLICIT"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0883",
+          "speaker_id": "B",
+          "da_id": "TS3004c.B.dialog-act.vkaraisk.279"
+        },
+        {
+          "utterance_id": "U0886",
+          "speaker_id": "A",
+          "da_id": "TS3004c.A.dialog-act.vkaraisk.211"
+        },
+        {
+          "utterance_id": "U0890",
+          "speaker_id": "A",
+          "da_id": "TS3004c.A.dialog-act.vkaraisk.213"
+        },
+        {
+          "utterance_id": "U0891",
+          "speaker_id": "C",
+          "da_id": "TS3004c.C.dialog-act.vkaraisk.262"
+        },
+        {
+          "utterance_id": "U0893",
+          "speaker_id": "B",
+          "da_id": "TS3004c.B.dialog-act.vkaraisk.281"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A002",
+      "action_status": "NON_ACTION",
+      "task_text": "Include speech recognition in the remote",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U1404",
+          "speaker_id": "A",
+          "da_id": "TS3004c.A.dialog-act.vkaraisk.372"
+        },
+        {
+          "utterance_id": "U1410",
+          "speaker_id": "A",
+          "da_id": "TS3004c.A.dialog-act.vkaraisk.374"
+        },
+        {
+          "utterance_id": "U1413",
+          "speaker_id": "B",
+          "da_id": "TS3004c.B.dialog-act.vkaraisk.456"
+        }
+      ],
+      "uncertainty_notes": "Hard negative: product feature decision (reversed from exclude to include).",
+      "needs_review": false
+    }
+  ]
+}

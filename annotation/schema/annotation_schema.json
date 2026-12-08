@@ -1,0 +1,252 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/AhmedAminz/Meeting-Action-Item-Extractor/annotation/schema/annotation_schema.json",
+  "title": "Meeting Action Item Annotation File",
+  "description": "Schema for human-verified and AI-proposed meeting-level action-item annotations derived from normalized meeting transcripts.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["meeting_id", "annotations"],
+  "properties": {
+    "meeting_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Unique meeting identifier (e.g., ES2002a, IS1003b, TS3005a)."
+    },
+    "annotations": {
+      "type": "array",
+      "description": "Ordered list of annotated action items and hard-negative NON_ACTION items for the meeting.",
+      "items": {
+        "$ref": "#/$defs/ActionAnnotation"
+      }
+    }
+  },
+  "$defs": {
+    "ActionStatus": {
+      "type": "string",
+      "enum": ["COMMITTED", "PROPOSED", "NON_ACTION"],
+      "description": "COMMITTED: established commitment; PROPOSED: unconfirmed suggestion/offer/conditional task; NON_ACTION: hard-negative non-task."
+    },
+    "AssigneeType": {
+      "type": "string",
+      "enum": ["INDIVIDUAL", "GROUP", "UNKNOWN"]
+    },
+    "FieldStatus": {
+      "type": "string",
+      "enum": ["EXPLICIT", "INFERRED", "UNKNOWN"]
+    },
+    "Assignee": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "participant_ids",
+        "global_ids",
+        "roles",
+        "names",
+        "type",
+        "status"
+      ],
+      "properties": {
+        "participant_ids": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 },
+          "uniqueItems": true,
+          "description": "Meeting-local speaker IDs (e.g., A, B, C, D)."
+        },
+        "global_ids": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 },
+          "uniqueItems": true,
+          "description": "Corpus-level participant IDs for cross-meeting tracking (e.g., MEE006)."
+        },
+        "roles": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 },
+          "description": "Human-readable role names corresponding to assignees."
+        },
+        "names": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 },
+          "description": "Spoken or known participant names when available; may be empty if unmentioned."
+        },
+        "type": {
+          "$ref": "#/$defs/AssigneeType"
+        },
+        "status": {
+          "$ref": "#/$defs/FieldStatus"
+        }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "type": { "const": "INDIVIDUAL" } } },
+          "then": {
+            "properties": {
+              "participant_ids": { "minItems": 1, "maxItems": 1 },
+              "status": { "enum": ["EXPLICIT", "INFERRED"] }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "type": { "const": "GROUP" } } },
+          "then": {
+            "properties": {
+              "participant_ids": { "minItems": 2 },
+              "status": { "enum": ["EXPLICIT", "INFERRED"] }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "type": { "const": "UNKNOWN" } } },
+          "then": {
+            "properties": {
+              "participant_ids": { "maxItems": 0 },
+              "global_ids": { "maxItems": 0 },
+              "roles": { "maxItems": 0 },
+              "names": { "maxItems": 0 },
+              "status": { "const": "UNKNOWN" }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "status": { "const": "UNKNOWN" } } },
+          "then": {
+            "properties": {
+              "type": { "const": "UNKNOWN" }
+            }
+          }
+        }
+      ]
+    },
+    "Deadline": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["raw_text", "normalized_date", "status"],
+      "properties": {
+        "raw_text": {
+          "type": ["string", "null"],
+          "minLength": 1,
+          "description": "Verbatim or minimally trimmed temporal phrase tied to the task; null if UNKNOWN."
+        },
+        "normalized_date": {
+          "type": ["string", "null"],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "description": "ISO 8601 calendar date (YYYY-MM-DD) when deterministically grounded by the meeting date; otherwise null."
+        },
+        "status": {
+          "$ref": "#/$defs/FieldStatus"
+        }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "status": { "const": "UNKNOWN" } } },
+          "then": {
+            "properties": {
+              "raw_text": { "type": "null" },
+              "normalized_date": { "type": "null" }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "status": { "enum": ["EXPLICIT", "INFERRED"] } } },
+          "then": {
+            "properties": {
+              "raw_text": { "type": "string", "minLength": 1 }
+            }
+          }
+        }
+      ]
+    },
+    "EvidenceItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["utterance_id", "speaker_id", "da_id"],
+      "properties": {
+        "utterance_id": {
+          "type": "string",
+          "pattern": "^U\\d{4,}$",
+          "description": "Time-sorted utterance identifier within the meeting transcript."
+        },
+        "speaker_id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Speaker identifier matching the utterance in transcripts/<meeting_id>.json."
+        },
+        "da_id": {
+          "type": ["string", "null"],
+          "minLength": 1,
+          "description": "Original AMI dialogue-act ID for traceability; null only for non-AMI transcripts."
+        }
+      }
+    },
+    "ActionAnnotation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "action_id",
+        "action_status",
+        "task_text",
+        "assignee",
+        "deadline",
+        "evidence",
+        "uncertainty_notes",
+        "needs_review"
+      ],
+      "properties": {
+        "action_id": {
+          "type": "string",
+          "pattern": "^A\\d{3,}$"
+        },
+        "action_status": {
+          "$ref": "#/$defs/ActionStatus"
+        },
+        "task_text": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Concise, cleaned description preserving original wording and scope without invented details."
+        },
+        "assignee": {
+          "$ref": "#/$defs/Assignee"
+        },
+        "deadline": {
+          "$ref": "#/$defs/Deadline"
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/EvidenceItem" }
+        },
+        "uncertainty_notes": {
+          "type": ["string", "null"],
+          "description": "Reviewer/annotator note documenting ambiguity, authority-rule usage, changed plans, or hard-negative reason."
+        },
+        "needs_review": {
+          "type": "boolean",
+          "description": "True when edge cases, conditional commitments, or ambiguous boundaries require adjudication."
+        }
+      },
+      "if": {
+        "properties": { "action_status": { "const": "NON_ACTION" } }
+      },
+      "then": {
+        "properties": {
+          "assignee": {
+            "properties": {
+              "participant_ids": { "maxItems": 0 },
+              "global_ids": { "maxItems": 0 },
+              "roles": { "maxItems": 0 },
+              "names": { "maxItems": 0 },
+              "type": { "const": "UNKNOWN" },
+              "status": { "const": "UNKNOWN" }
+            }
+          },
+          "deadline": {
+            "properties": {
+              "raw_text": { "type": "null" },
+              "normalized_date": { "type": "null" },
+              "status": { "const": "UNKNOWN" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

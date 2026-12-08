@@ -1,0 +1,85 @@
+{
+  "meeting_id": "TS3007d",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "Finish the end report and conclusion",
+      "assignee": {
+        "participant_ids": [
+          "A"
+        ],
+        "global_ids": [
+          "MTD025PM"
+        ],
+        "roles": [
+          "Project Manager"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U1568",
+          "speaker_id": "B",
+          "da_id": "TS3007d.B.dialog-act.dharshi.405"
+        },
+        {
+          "utterance_id": "U1571",
+          "speaker_id": "A",
+          "da_id": "TS3007d.A.dialog-act.dharshi.494"
+        },
+        {
+          "utterance_id": "U1616",
+          "speaker_id": "A",
+          "da_id": "TS3007d.A.dialog-act.dharshi.507"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A002",
+      "action_status": "NON_ACTION",
+      "task_text": "Export the SMARTboard files as JPEG without saving unwanted changes",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U1591",
+          "speaker_id": "B",
+          "da_id": "TS3007d.B.dialog-act.dharshi.414"
+        },
+        {
+          "utterance_id": "U1595",
+          "speaker_id": "B",
+          "da_id": "TS3007d.B.dialog-act.dharshi.416"
+        },
+        {
+          "utterance_id": "U1609",
+          "speaker_id": "B",
+          "da_id": "TS3007d.B.dialog-act.dharshi.422"
+        }
+      ],
+      "uncertainty_notes": "Hard negative: immediate in-meeting file management.",
+      "needs_review": false
+    }
+  ]
+}

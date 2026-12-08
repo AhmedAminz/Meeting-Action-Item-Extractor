@@ -1,0 +1,412 @@
+{
+  "meeting_id": "ES2007c",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "PROPOSED",
+      "task_text": "Speak with the button department about a lock button",
+      "assignee": {
+        "participant_ids": [
+          "C"
+        ],
+        "global_ids": [
+          "MEE027"
+        ],
+        "roles": [
+          "User Interface Designer"
+        ],
+        "names": [
+          "Gabriel"
+        ],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0462",
+          "speaker_id": "C",
+          "da_id": "ES2007c.C.dialog-act.dharshi.121"
+        },
+        {
+          "utterance_id": "U0463",
+          "speaker_id": "C",
+          "da_id": "ES2007c.C.dialog-act.dharshi.122"
+        }
+      ],
+      "uncertainty_notes": "Unaccepted offer made in passing during lock-button discussion.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A002",
+      "action_status": "PROPOSED",
+      "task_text": "Do market research to find out which colours are more popular",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0740",
+          "speaker_id": "A",
+          "da_id": "ES2007c.A.dialog-act.dharshi.225"
+        },
+        {
+          "utterance_id": "U0742",
+          "speaker_id": "A",
+          "da_id": "ES2007c.A.dialog-act.dharshi.226"
+        },
+        {
+          "utterance_id": "U0744",
+          "speaker_id": "B",
+          "da_id": "ES2007c.B.dialog-act.dharshi.158"
+        }
+      ],
+      "uncertainty_notes": "Suggested possibility without anyone taking ownership.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A003",
+      "action_status": "COMMITTED",
+      "task_text": "Work on the look and feel design",
+      "assignee": {
+        "participant_ids": [
+          "B"
+        ],
+        "global_ids": [
+          "FEO026"
+        ],
+        "roles": [
+          "Industrial Designer"
+        ],
+        "names": [
+          "Catherine"
+        ],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "by the next meeting",
+        "normalized_date": "2005-02-02",
+        "status": "EXPLICIT"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0748",
+          "speaker_id": "A",
+          "da_id": "ES2007c.A.dialog-act.dharshi.229"
+        },
+        {
+          "utterance_id": "U0750",
+          "speaker_id": "A",
+          "da_id": "ES2007c.A.dialog-act.dharshi.231"
+        },
+        {
+          "utterance_id": "U0751",
+          "speaker_id": "B",
+          "da_id": "ES2007c.B.dialog-act.dharshi.160"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A004",
+      "action_status": "COMMITTED",
+      "task_text": "Come up with the user interface design",
+      "assignee": {
+        "participant_ids": [
+          "C"
+        ],
+        "global_ids": [
+          "MEE027"
+        ],
+        "roles": [
+          "User Interface Designer"
+        ],
+        "names": [
+          "Gabriel"
+        ],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "by the next meeting",
+        "normalized_date": "2005-02-02",
+        "status": "EXPLICIT"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0748",
+          "speaker_id": "A",
+          "da_id": "ES2007c.A.dialog-act.dharshi.229"
+        },
+        {
+          "utterance_id": "U0752",
+          "speaker_id": "A",
+          "da_id": "ES2007c.A.dialog-act.dharshi.232"
+        },
+        {
+          "utterance_id": "U0756",
+          "speaker_id": "C",
+          "da_id": "ES2007c.C.dialog-act.dharshi.176"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A005",
+      "action_status": "COMMITTED",
+      "task_text": "Work together on a physical clay prototype for the next meeting",
+      "assignee": {
+        "participant_ids": [
+          "B",
+          "C"
+        ],
+        "global_ids": [
+          "FEO026",
+          "MEE027"
+        ],
+        "roles": [
+          "Industrial Designer",
+          "User Interface Designer"
+        ],
+        "names": [
+          "Catherine",
+          "Gabriel"
+        ],
+        "type": "GROUP",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "for the next meeting",
+        "normalized_date": "2005-02-02",
+        "status": "EXPLICIT"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0753",
+          "speaker_id": "A",
+          "da_id": "ES2007c.A.dialog-act.dharshi.233"
+        },
+        {
+          "utterance_id": "U0755",
+          "speaker_id": "B",
+          "da_id": "ES2007c.B.dialog-act.dharshi.161"
+        },
+        {
+          "utterance_id": "U0756",
+          "speaker_id": "C",
+          "da_id": "ES2007c.C.dialog-act.dharshi.176"
+        },
+        {
+          "utterance_id": "U0757",
+          "speaker_id": "A",
+          "da_id": "ES2007c.A.dialog-act.dharshi.235"
+        },
+        {
+          "utterance_id": "U0761",
+          "speaker_id": "A",
+          "da_id": "ES2007c.A.dialog-act.dharshi.237"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A006",
+      "action_status": "COMMITTED",
+      "task_text": "Work on the product evaluation",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "FEE028"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "by the next meeting",
+        "normalized_date": "2005-02-02",
+        "status": "EXPLICIT"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0748",
+          "speaker_id": "A",
+          "da_id": "ES2007c.A.dialog-act.dharshi.229"
+        },
+        {
+          "utterance_id": "U0770",
+          "speaker_id": "A",
+          "da_id": "ES2007c.A.dialog-act.dharshi.242"
+        },
+        {
+          "utterance_id": "U0771",
+          "speaker_id": "D",
+          "da_id": "ES2007c.D.dialog-act.dharshi.196"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A007",
+      "action_status": "PROPOSED",
+      "task_text": "Look into the lock key facility",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0800",
+          "speaker_id": "A",
+          "da_id": "ES2007c.A.dialog-act.dharshi.264"
+        },
+        {
+          "utterance_id": "U0802",
+          "speaker_id": "A",
+          "da_id": "ES2007c.A.dialog-act.dharshi.265"
+        },
+        {
+          "utterance_id": "U0803",
+          "speaker_id": "A",
+          "da_id": "ES2007c.A.dialog-act.dharshi.266"
+        },
+        {
+          "utterance_id": "U0804",
+          "speaker_id": "A",
+          "da_id": "ES2007c.A.dialog-act.dharshi.267"
+        }
+      ],
+      "uncertainty_notes": "Open 'something to look into' without explicit assignee or commitment.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A008",
+      "action_status": "NON_ACTION",
+      "task_text": "Write that down",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0711",
+          "speaker_id": "B",
+          "da_id": "ES2007c.B.dialog-act.dharshi.153"
+        }
+      ],
+      "uncertainty_notes": "Hard negative: immediate in-meeting note-taking.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A009",
+      "action_status": "NON_ACTION",
+      "task_text": "Use simple buttons and rubber casing instead of expensive chip-on-print",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0786",
+          "speaker_id": "A",
+          "da_id": "ES2007c.A.dialog-act.dharshi.253"
+        },
+        {
+          "utterance_id": "U0789",
+          "speaker_id": "A",
+          "da_id": "ES2007c.A.dialog-act.dharshi.255"
+        },
+        {
+          "utterance_id": "U0790",
+          "speaker_id": "A",
+          "da_id": "ES2007c.A.dialog-act.dharshi.256"
+        },
+        {
+          "utterance_id": "U0791",
+          "speaker_id": "A",
+          "da_id": "ES2007c.A.dialog-act.dharshi.257"
+        }
+      ],
+      "uncertainty_notes": "Hard negative: summary of design decisions already settled.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A010",
+      "action_status": "NON_ACTION",
+      "task_text": "Stay in the meeting room",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0826",
+          "speaker_id": "C",
+          "da_id": "ES2007c.C.dialog-act.dharshi.189"
+        }
+      ],
+      "uncertainty_notes": "Hard negative: immediate meeting logistics.",
+      "needs_review": false
+    }
+  ]
+}

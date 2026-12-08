@@ -1,0 +1,302 @@
+{
+  "meeting_id": "IS1003b",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "PROPOSED",
+      "task_text": "Research or ask people whether they would like something wireless",
+      "assignee": {
+        "participant_ids": [
+          "A"
+        ],
+        "global_ids": [
+          "MIO023"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [
+          "Florent"
+        ],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0307",
+          "speaker_id": "C",
+          "da_id": "IS1003b.C.dialog-act.vkaraisk.86"
+        },
+        {
+          "utterance_id": "U0308",
+          "speaker_id": "C",
+          "da_id": "IS1003b.C.dialog-act.vkaraisk.87"
+        },
+        {
+          "utterance_id": "U0309",
+          "speaker_id": "C",
+          "da_id": "IS1003b.C.dialog-act.vkaraisk.88"
+        },
+        {
+          "utterance_id": "U0312",
+          "speaker_id": "A",
+          "da_id": "IS1003b.A.dialog-act.vkaraisk.46"
+        }
+      ],
+      "uncertainty_notes": "PM frames it tentatively ('maybe you have just to kind of research'); ME says 'that's my job'. Borderline COMMITTED vs PROPOSED.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "Conduct further work on components",
+      "assignee": {
+        "participant_ids": [
+          "B"
+        ],
+        "global_ids": [
+          "MIO005"
+        ],
+        "roles": [
+          "Industrial Designer"
+        ],
+        "names": [
+          "David Jordan"
+        ],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "in thirty minutes",
+        "normalized_date": "2004-11-19",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0673",
+          "speaker_id": "C",
+          "da_id": "IS1003b.C.dialog-act.vkaraisk.219"
+        },
+        {
+          "utterance_id": "U0675",
+          "speaker_id": "C",
+          "da_id": "IS1003b.C.dialog-act.vkaraisk.221"
+        },
+        {
+          "utterance_id": "U0676",
+          "speaker_id": "B",
+          "da_id": "IS1003b.B.dialog-act.vkaraisk.169"
+        },
+        {
+          "utterance_id": "U0678",
+          "speaker_id": "B",
+          "da_id": "IS1003b.B.dialog-act.vkaraisk.170"
+        }
+      ],
+      "uncertainty_notes": "Deadline inferred from U0673.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A003",
+      "action_status": "COMMITTED",
+      "task_text": "Work on the user interface concept",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "MIO035"
+        ],
+        "roles": [
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "in thirty minutes",
+        "normalized_date": "2004-11-19",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0673",
+          "speaker_id": "C",
+          "da_id": "IS1003b.C.dialog-act.vkaraisk.219"
+        },
+        {
+          "utterance_id": "U0680",
+          "speaker_id": "C",
+          "da_id": "IS1003b.C.dialog-act.vkaraisk.222"
+        },
+        {
+          "utterance_id": "U0681",
+          "speaker_id": "D",
+          "da_id": "IS1003b.D.dialog-act.vkaraisk.142"
+        }
+      ],
+      "uncertainty_notes": "Deadline inferred from U0673.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A004",
+      "action_status": "COMMITTED",
+      "task_text": "Work on the marketing subject",
+      "assignee": {
+        "participant_ids": [
+          "A"
+        ],
+        "global_ids": [
+          "MIO023"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [
+          "Florent"
+        ],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "in thirty minutes",
+        "normalized_date": "2004-11-19",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0673",
+          "speaker_id": "C",
+          "da_id": "IS1003b.C.dialog-act.vkaraisk.219"
+        },
+        {
+          "utterance_id": "U0682",
+          "speaker_id": "C",
+          "da_id": "IS1003b.C.dialog-act.vkaraisk.224"
+        },
+        {
+          "utterance_id": "U0683",
+          "speaker_id": "A",
+          "da_id": "IS1003b.A.dialog-act.vkaraisk.156"
+        }
+      ],
+      "uncertainty_notes": "Absent from the AMI action summary. Deadline inferred from U0673.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A005",
+      "action_status": "COMMITTED",
+      "task_text": "Record presentations in your own folder instead of the Project Manager folder",
+      "assignee": {
+        "participant_ids": [
+          "B"
+        ],
+        "global_ids": [
+          "MIO005"
+        ],
+        "roles": [
+          "Industrial Designer"
+        ],
+        "names": [
+          "David Jordan"
+        ],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0690",
+          "speaker_id": "C",
+          "da_id": "IS1003b.C.dialog-act.vkaraisk.228"
+        },
+        {
+          "utterance_id": "U0691",
+          "speaker_id": "B",
+          "da_id": "IS1003b.B.dialog-act.vkaraisk.172"
+        }
+      ],
+      "uncertainty_notes": "Absent from AMI action summary; standing procedural instruction vs. one-off task.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A006",
+      "action_status": "NON_ACTION",
+      "task_text": "Use yellow as the colour of the remote control",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0631",
+          "speaker_id": "C",
+          "da_id": "IS1003b.C.dialog-act.vkaraisk.198"
+        },
+        {
+          "utterance_id": "U0637",
+          "speaker_id": "C",
+          "da_id": "IS1003b.C.dialog-act.vkaraisk.200"
+        },
+        {
+          "utterance_id": "U0646",
+          "speaker_id": "B",
+          "da_id": "IS1003b.B.dialog-act.vkaraisk.164"
+        }
+      ],
+      "uncertainty_notes": "Hard negative: design opinion/discussion, not a post-meeting action.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A007",
+      "action_status": "NON_ACTION",
+      "task_text": "Restrict the remote control to television without extra recorder or garage door buttons",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0550",
+          "speaker_id": "C",
+          "da_id": "IS1003b.C.dialog-act.vkaraisk.167"
+        },
+        {
+          "utterance_id": "U0553",
+          "speaker_id": "C",
+          "da_id": "IS1003b.C.dialog-act.vkaraisk.170"
+        }
+      ],
+      "uncertainty_notes": "Hard negative: product scope/design decision.",
+      "needs_review": false
+    }
+  ]
+}

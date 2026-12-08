@@ -1,0 +1,206 @@
+{
+  "meeting_id": "ES2002d",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "Specify the final design in the final report",
+      "assignee": {
+        "participant_ids": [
+          "B"
+        ],
+        "global_ids": [
+          "FEE005"
+        ],
+        "roles": [
+          "Project Manager"
+        ],
+        "names": [
+          "Laura"
+        ],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0007",
+          "speaker_id": "B",
+          "da_id": "ES2002d.B.dialog-act.dharshi.7"
+        },
+        {
+          "utterance_id": "U0459",
+          "speaker_id": "A",
+          "da_id": "ES2002d.A.dialog-act.dharshi.133"
+        },
+        {
+          "utterance_id": "U0461",
+          "speaker_id": "B",
+          "da_id": "ES2002d.B.dialog-act.dharshi.192"
+        },
+        {
+          "utterance_id": "U1236",
+          "speaker_id": "B",
+          "da_id": "ES2002d.B.dialog-act.dharshi.456"
+        }
+      ],
+      "uncertainty_notes": "U0459-U0461 add length, width and height to the same report. Absent from the AMI action summary.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "Submit the evaluation criteria",
+      "assignee": {
+        "participant_ids": [
+          "C"
+        ],
+        "global_ids": [
+          "MEE008"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [
+          "Andrew"
+        ],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0788",
+          "speaker_id": "B",
+          "da_id": "ES2002d.B.dialog-act.dharshi.292"
+        },
+        {
+          "utterance_id": "U0790",
+          "speaker_id": "C",
+          "da_id": "ES2002d.C.dialog-act.dharshi.251"
+        },
+        {
+          "utterance_id": "U0796",
+          "speaker_id": "C",
+          "da_id": "ES2002d.C.dialog-act.dharshi.253"
+        },
+        {
+          "utterance_id": "U0797",
+          "speaker_id": "B",
+          "da_id": "ES2002d.B.dialog-act.dharshi.298"
+        }
+      ],
+      "uncertainty_notes": "U0790: not yet asked to submit, but accepts at U0796. Absent from the AMI action summary.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A003",
+      "action_status": "NON_ACTION",
+      "task_text": "Include the evaluation in the minutes",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0793",
+          "speaker_id": "B",
+          "da_id": "ES2002d.B.dialog-act.dharshi.296"
+        },
+        {
+          "utterance_id": "U0795",
+          "speaker_id": "B",
+          "da_id": "ES2002d.B.dialog-act.dharshi.297"
+        },
+        {
+          "utterance_id": "U0796",
+          "speaker_id": "C",
+          "da_id": "ES2002d.C.dialog-act.dharshi.253"
+        }
+      ],
+      "uncertainty_notes": "Hard negative: dropped because the Marketing Expert will submit it.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A004",
+      "action_status": "NON_ACTION",
+      "task_text": "Redraw the design",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0436",
+          "speaker_id": "B",
+          "da_id": "ES2002d.B.dialog-act.dharshi.186"
+        },
+        {
+          "utterance_id": "U0437",
+          "speaker_id": "B",
+          "da_id": "ES2002d.B.dialog-act.dharshi.187"
+        }
+      ],
+      "uncertainty_notes": "Hard negative: done during the meeting.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A005",
+      "action_status": "NON_ACTION",
+      "task_text": "Incorporate the logo into the Play-Doh model",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0802",
+          "speaker_id": "A",
+          "da_id": "ES2002d.A.dialog-act.dharshi.188"
+        },
+        {
+          "utterance_id": "U0803",
+          "speaker_id": "A",
+          "da_id": "ES2002d.A.dialog-act.dharshi.189"
+        }
+      ],
+      "uncertainty_notes": "Hard negative: in-meeting activity already under way.",
+      "needs_review": false
+    }
+  ]
+}

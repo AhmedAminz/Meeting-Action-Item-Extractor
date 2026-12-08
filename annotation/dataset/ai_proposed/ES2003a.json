@@ -1,0 +1,37 @@
+{
+  "meeting_id": "ES2003a",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "The team will decide how the user interface will work",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0255",
+          "speaker_id": "B",
+          "da_id": "ES2003a.B.dialog-act.vkaraisk.117"
+        },
+        {
+          "utterance_id": "U0256",
+          "speaker_id": "B",
+          "da_id": "ES2003a.B.dialog-act.vkaraisk.118"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    }
+  ]
+}

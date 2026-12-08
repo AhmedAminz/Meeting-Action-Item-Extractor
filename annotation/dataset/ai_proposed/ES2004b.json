@@ -1,0 +1,43 @@
+{
+  "meeting_id": "ES2004b",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "The Marketing Expert will research consumers' opinions on instruction manuals",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "FEE016"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0857",
+          "speaker_id": "B",
+          "da_id": "ES2004b.B.dialog-act.s9553330.255"
+        },
+        {
+          "utterance_id": "U0865",
+          "speaker_id": "D",
+          "da_id": "ES2004b.D.dialog-act.s9553330.261"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    }
+  ]
+}

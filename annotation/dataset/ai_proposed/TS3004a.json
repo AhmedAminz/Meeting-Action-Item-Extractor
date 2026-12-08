@@ -1,0 +1,53 @@
+{
+  "meeting_id": "TS3004a",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "The Marketing Expert will present the user requirement specification and will research which devices the remote will control",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "MTD016ME"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0641",
+          "speaker_id": "D",
+          "da_id": "TS3004a.D.dialog-act.vkaraisk.150"
+        },
+        {
+          "utterance_id": "U0646",
+          "speaker_id": "A",
+          "da_id": "TS3004a.A.dialog-act.vkaraisk.283"
+        },
+        {
+          "utterance_id": "U0661",
+          "speaker_id": "A",
+          "da_id": "TS3004a.A.dialog-act.vkaraisk.291"
+        },
+        {
+          "utterance_id": "U0663",
+          "speaker_id": "A",
+          "da_id": "TS3004a.A.dialog-act.vkaraisk.293"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    }
+  ]
+}

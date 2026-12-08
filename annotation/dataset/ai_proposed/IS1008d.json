@@ -1,0 +1,145 @@
+{
+  "meeting_id": "IS1008d",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "The Project Manager will negotiate with production companies and with management to decrease the cost of production",
+      "assignee": {
+        "participant_ids": [
+          "A"
+        ],
+        "global_ids": [
+          "MIO086"
+        ],
+        "roles": [
+          "Project Manager"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0243",
+          "speaker_id": "A",
+          "da_id": "IS1008d.A.dialog-act.s9553330.87"
+        },
+        {
+          "utterance_id": "U0246",
+          "speaker_id": "A",
+          "da_id": "IS1008d.A.dialog-act.s9553330.90"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "He will also present the new promotion plan to management",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0524",
+          "speaker_id": "A",
+          "da_id": "IS1008d.A.dialog-act.s9553330.171"
+        },
+        {
+          "utterance_id": "U0525",
+          "speaker_id": "B",
+          "da_id": "IS1008d.B.dialog-act.s9553330.108"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A003",
+      "action_status": "COMMITTED",
+      "task_text": "The Marketing Expert will begin his marketing plan after production has begun",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "MIE085"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0568",
+          "speaker_id": "A",
+          "da_id": "IS1008d.A.dialog-act.s9553330.184"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A004",
+      "action_status": "COMMITTED",
+      "task_text": "The group will evaluate the product after real units have been produced",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0394",
+          "speaker_id": "A",
+          "da_id": "IS1008d.A.dialog-act.s9553330.119"
+        },
+        {
+          "utterance_id": "U0548",
+          "speaker_id": "A",
+          "da_id": "IS1008d.A.dialog-act.s9553330.176"
+        },
+        {
+          "utterance_id": "U0549",
+          "speaker_id": "B",
+          "da_id": "IS1008d.B.dialog-act.s9553330.119"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    }
+  ]
+}

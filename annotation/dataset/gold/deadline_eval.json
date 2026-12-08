@@ -1,0 +1,229 @@
+{
+  "dataset_name": "deadline_evaluation_benchmark",
+  "version": "1.0",
+  "description": "Curated synthetic evaluation examples addressing AMI's lack of calendar DATE/TIME deadlines in action items.",
+  "cases": [
+    {
+      "meeting_id": "DL0001",
+      "meeting_date": "2025-03-03",
+      "category": "explicit_weekday_relative",
+      "utterances": [
+        {"utterance_id": "U0001", "speaker": "A", "role": "PM", "text": "Sara, can you send the updated budget sheet by Thursday?"},
+        {"utterance_id": "U0002", "speaker": "B", "role": "ME", "text": "Yes, I will send it before noon on Thursday."}
+      ],
+      "annotations": [
+        {
+          "action_id": "A001",
+          "action_status": "COMMITTED",
+          "task_text": "Send the updated budget sheet",
+          "assignee": {"participant_ids": ["B"], "global_ids": ["B"], "roles": ["Marketing Expert"], "names": ["Sara"], "type": "INDIVIDUAL", "status": "EXPLICIT"},
+          "deadline": {"raw_text": "by Thursday", "normalized_date": "2025-03-06", "status": "EXPLICIT"},
+          "evidence": [
+            {"utterance_id": "U0001", "speaker_id": "A", "da_id": null},
+            {"utterance_id": "U0002", "speaker_id": "B", "da_id": null}
+          ],
+          "uncertainty_notes": "2025-03-03 is Monday; Thursday of the same week is 2025-03-06.",
+          "needs_review": false
+        }
+      ]
+    },
+    {
+      "meeting_id": "DL0002",
+      "meeting_date": "2025-03-03",
+      "category": "explicit_calendar_date",
+      "utterances": [
+        {"utterance_id": "U0001", "speaker": "A", "role": "PM", "text": "We need the vendor shortlist finalized before March 14."},
+        {"utterance_id": "U0002", "speaker": "C", "role": "ID", "text": "Got it, I'll own the shortlist."}
+      ],
+      "annotations": [
+        {
+          "action_id": "A001",
+          "action_status": "COMMITTED",
+          "task_text": "Finalize the vendor shortlist",
+          "assignee": {"participant_ids": ["C"], "global_ids": ["C"], "roles": ["Industrial Designer"], "names": [], "type": "INDIVIDUAL", "status": "EXPLICIT"},
+          "deadline": {"raw_text": "before March 14", "normalized_date": "2025-03-14", "status": "EXPLICIT"},
+          "evidence": [
+            {"utterance_id": "U0001", "speaker_id": "A", "da_id": null},
+            {"utterance_id": "U0002", "speaker_id": "C", "da_id": null}
+          ],
+          "uncertainty_notes": null,
+          "needs_review": false
+        }
+      ]
+    },
+    {
+      "meeting_id": "DL0003",
+      "meeting_date": "2025-03-03",
+      "category": "explicit_relative_tomorrow",
+      "utterances": [
+        {"utterance_id": "U0001", "speaker": "B", "role": "UI", "text": "I'll push the Figma prototype link tomorrow morning."}
+      ],
+      "annotations": [
+        {
+          "action_id": "A001",
+          "action_status": "COMMITTED",
+          "task_text": "Push the Figma prototype link",
+          "assignee": {"participant_ids": ["B"], "global_ids": ["B"], "roles": ["User Interface Designer"], "names": [], "type": "INDIVIDUAL", "status": "EXPLICIT"},
+          "deadline": {"raw_text": "tomorrow morning", "normalized_date": "2025-03-04", "status": "EXPLICIT"},
+          "evidence": [{"utterance_id": "U0001", "speaker_id": "B", "da_id": null}],
+          "uncertainty_notes": null,
+          "needs_review": false
+        }
+      ]
+    },
+    {
+      "meeting_id": "DL0004",
+      "meeting_date": "2025-03-03",
+      "category": "explicit_relative_weeks",
+      "utterances": [
+        {"utterance_id": "U0001", "speaker": "A", "role": "PM", "text": "Omar, please run the usability test in two weeks."},
+        {"utterance_id": "U0002", "speaker": "D", "role": "UI", "text": "Sure, I'll schedule it."}
+      ],
+      "annotations": [
+        {
+          "action_id": "A001",
+          "action_status": "COMMITTED",
+          "task_text": "Run the usability test",
+          "assignee": {"participant_ids": ["D"], "global_ids": ["D"], "roles": ["User Interface Designer"], "names": ["Omar"], "type": "INDIVIDUAL", "status": "EXPLICIT"},
+          "deadline": {"raw_text": "in two weeks", "normalized_date": "2025-03-17", "status": "EXPLICIT"},
+          "evidence": [
+            {"utterance_id": "U0001", "speaker_id": "A", "da_id": null},
+            {"utterance_id": "U0002", "speaker_id": "D", "da_id": null}
+          ],
+          "uncertainty_notes": null,
+          "needs_review": false
+        }
+      ]
+    },
+    {
+      "meeting_id": "DL0005",
+      "meeting_date": "2025-03-03",
+      "category": "inferred_from_earlier_turn",
+      "utterances": [
+        {"utterance_id": "U0001", "speaker": "A", "role": "PM", "text": "Our client review is locked for March 10."},
+        {"utterance_id": "U0002", "speaker": "A", "role": "PM", "text": "Nadia, prepare the slide deck so we're ready for that."},
+        {"utterance_id": "U0003", "speaker": "B", "role": "ME", "text": "Will do."}
+      ],
+      "annotations": [
+        {
+          "action_id": "A001",
+          "action_status": "COMMITTED",
+          "task_text": "Prepare the slide deck for the client review",
+          "assignee": {"participant_ids": ["B"], "global_ids": ["B"], "roles": ["Marketing Expert"], "names": ["Nadia"], "type": "INDIVIDUAL", "status": "EXPLICIT"},
+          "deadline": {"raw_text": "March 10", "normalized_date": "2025-03-10", "status": "INFERRED"},
+          "evidence": [
+            {"utterance_id": "U0001", "speaker_id": "A", "da_id": null},
+            {"utterance_id": "U0002", "speaker_id": "A", "da_id": null},
+            {"utterance_id": "U0003", "speaker_id": "B", "da_id": null}
+          ],
+          "uncertainty_notes": "Deadline inherited from U0001 via 'ready for that'.",
+          "needs_review": false
+        }
+      ]
+    },
+    {
+      "meeting_id": "DL0006",
+      "meeting_date": "2025-03-03",
+      "category": "open_ended_unnormalizable",
+      "utterances": [
+        {"utterance_id": "U0001", "speaker": "C", "role": "ID", "text": "I'll order the replacement battery samples as soon as possible."}
+      ],
+      "annotations": [
+        {
+          "action_id": "A001",
+          "action_status": "COMMITTED",
+          "task_text": "Order the replacement battery samples",
+          "assignee": {"participant_ids": ["C"], "global_ids": ["C"], "roles": ["Industrial Designer"], "names": [], "type": "INDIVIDUAL", "status": "EXPLICIT"},
+          "deadline": {"raw_text": "as soon as possible", "normalized_date": null, "status": "EXPLICIT"},
+          "evidence": [{"utterance_id": "U0001", "speaker_id": "C", "da_id": null}],
+          "uncertainty_notes": "Vague urgency phrase; normalized_date must stay null.",
+          "needs_review": false
+        }
+      ]
+    },
+    {
+      "meeting_id": "DL0007",
+      "meeting_date": "2025-03-03",
+      "category": "ambiguous_month_range",
+      "utterances": [
+        {"utterance_id": "U0001", "speaker": "A", "role": "PM", "text": "Maybe we could revisit the packaging colors sometime next month."}
+      ],
+      "annotations": [
+        {
+          "action_id": "A001",
+          "action_status": "PROPOSED",
+          "task_text": "Revisit the packaging colors",
+          "assignee": {"participant_ids": [], "global_ids": [], "roles": [], "names": [], "type": "UNKNOWN", "status": "UNKNOWN"},
+          "deadline": {"raw_text": "sometime next month", "normalized_date": null, "status": "EXPLICIT"},
+          "evidence": [{"utterance_id": "U0001", "speaker_id": "A", "da_id": null}],
+          "uncertainty_notes": "Unanchored month range without a specific day; normalized_date stays null.",
+          "needs_review": false
+        }
+      ]
+    },
+    {
+      "meeting_id": "DL0008",
+      "meeting_date": "2025-03-03",
+      "category": "decoy_past_date",
+      "utterances": [
+        {"utterance_id": "U0001", "speaker": "B", "role": "ME", "text": "I'll check the numbers from the February 18 sales report."}
+      ],
+      "annotations": [
+        {
+          "action_id": "A001",
+          "action_status": "COMMITTED",
+          "task_text": "Check the numbers from the February 18 sales report",
+          "assignee": {"participant_ids": ["B"], "global_ids": ["B"], "roles": ["Marketing Expert"], "names": [], "type": "INDIVIDUAL", "status": "EXPLICIT"},
+          "deadline": {"raw_text": null, "normalized_date": null, "status": "UNKNOWN"},
+          "evidence": [{"utterance_id": "U0001", "speaker_id": "B", "da_id": null}],
+          "uncertainty_notes": "February 18 modifies the report date, not a task deadline.",
+          "needs_review": false
+        }
+      ]
+    },
+    {
+      "meeting_id": "DL0009",
+      "meeting_date": null,
+      "category": "missing_meeting_date",
+      "utterances": [
+        {"utterance_id": "U0001", "speaker": "A", "role": "PM", "text": "Tariq, send me the CAD file by Friday."}
+        ,{"utterance_id": "U0002", "speaker": "C", "role": "ID", "text": "Okay, Friday works."}
+      ],
+      "annotations": [
+        {
+          "action_id": "A001",
+          "action_status": "COMMITTED",
+          "task_text": "Send the CAD file to the Project Manager",
+          "assignee": {"participant_ids": ["C"], "global_ids": ["C"], "roles": ["Industrial Designer"], "names": ["Tariq"], "type": "INDIVIDUAL", "status": "EXPLICIT"},
+          "deadline": {"raw_text": "by Friday", "normalized_date": null, "status": "EXPLICIT"},
+          "evidence": [
+            {"utterance_id": "U0001", "speaker_id": "A", "da_id": null},
+            {"utterance_id": "U0002", "speaker_id": "C", "da_id": null}
+          ],
+          "uncertainty_notes": "Meeting date is unknown, so 'by Friday' cannot be normalized.",
+          "needs_review": false
+        }
+      ]
+    },
+    {
+      "meeting_id": "DL0010",
+      "meeting_date": "2025-03-03",
+      "category": "non_action_decoy_date",
+      "utterances": [
+        {"utterance_id": "U0001", "speaker": "A", "role": "PM", "text": "Last Tuesday we agreed to drop the solar panel option."}
+      ],
+      "annotations": [
+        {
+          "action_id": "A001",
+          "action_status": "NON_ACTION",
+          "task_text": "Drop the solar panel option",
+          "assignee": {"participant_ids": [], "global_ids": [], "roles": [], "names": [], "type": "UNKNOWN", "status": "UNKNOWN"},
+          "deadline": {"raw_text": null, "normalized_date": null, "status": "UNKNOWN"},
+          "evidence": [{"utterance_id": "U0001", "speaker_id": "A", "da_id": null}],
+          "uncertainty_notes": "Hard negative: past design decision, not a future task.",
+          "needs_review": false
+        }
+      ]
+    }
+  ]
+}

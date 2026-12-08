@@ -1,0 +1,221 @@
+{
+  "meeting_id": "ES2011a",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "Look into the working design (structure, physical features, and screen)",
+      "assignee": {
+        "participant_ids": [
+          "B"
+        ],
+        "global_ids": [
+          "FEE042"
+        ],
+        "roles": [
+          "Industrial Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "in another thirty minutes",
+        "normalized_date": "2005-02-18",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0378",
+          "speaker_id": "A",
+          "da_id": "ES2011a.A.dialog-act.dharshi.141"
+        },
+        {
+          "utterance_id": "U0379",
+          "speaker_id": "A",
+          "da_id": "ES2011a.A.dialog-act.dharshi.142"
+        },
+        {
+          "utterance_id": "U0386",
+          "speaker_id": "A",
+          "da_id": "ES2011a.A.dialog-act.dharshi.148"
+        },
+        {
+          "utterance_id": "U0387",
+          "speaker_id": "A",
+          "da_id": "ES2011a.A.dialog-act.dharshi.149"
+        },
+        {
+          "utterance_id": "U0400",
+          "speaker_id": "B",
+          "da_id": "ES2011a.B.dialog-act.dharshi.42"
+        },
+        {
+          "utterance_id": "U0411",
+          "speaker_id": "B",
+          "da_id": "ES2011a.B.dialog-act.dharshi.46"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "Find out and research the technical functions design",
+      "assignee": {
+        "participant_ids": [
+          "C"
+        ],
+        "global_ids": [
+          "FEE043"
+        ],
+        "roles": [
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "in another thirty minutes",
+        "normalized_date": "2005-02-18",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0378",
+          "speaker_id": "A",
+          "da_id": "ES2011a.A.dialog-act.dharshi.141"
+        },
+        {
+          "utterance_id": "U0379",
+          "speaker_id": "A",
+          "da_id": "ES2011a.A.dialog-act.dharshi.142"
+        },
+        {
+          "utterance_id": "U0395",
+          "speaker_id": "A",
+          "da_id": "ES2011a.A.dialog-act.dharshi.154"
+        },
+        {
+          "utterance_id": "U0399",
+          "speaker_id": "C",
+          "da_id": "ES2011a.C.dialog-act.dharshi.110"
+        },
+        {
+          "utterance_id": "U0404",
+          "speaker_id": "A",
+          "da_id": "ES2011a.A.dialog-act.dharshi.159"
+        },
+        {
+          "utterance_id": "U0427",
+          "speaker_id": "C",
+          "da_id": "ES2011a.C.dialog-act.dharshi.123"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A003",
+      "action_status": "COMMITTED",
+      "task_text": "Work on the user requirements",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "FEE044"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "in another thirty minutes",
+        "normalized_date": "2005-02-18",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0378",
+          "speaker_id": "A",
+          "da_id": "ES2011a.A.dialog-act.dharshi.141"
+        },
+        {
+          "utterance_id": "U0379",
+          "speaker_id": "A",
+          "da_id": "ES2011a.A.dialog-act.dharshi.142"
+        },
+        {
+          "utterance_id": "U0430",
+          "speaker_id": "A",
+          "da_id": "ES2011a.A.dialog-act.dharshi.162"
+        },
+        {
+          "utterance_id": "U0431",
+          "speaker_id": "D",
+          "da_id": "ES2011a.D.dialog-act.dharshi.109"
+        },
+        {
+          "utterance_id": "U0432",
+          "speaker_id": "A",
+          "da_id": "ES2011a.A.dialog-act.dharshi.163"
+        },
+        {
+          "utterance_id": "U0434",
+          "speaker_id": "D",
+          "da_id": "ES2011a.D.dialog-act.dharshi.110"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A004",
+      "action_status": "NON_ACTION",
+      "task_text": "Make the remote ergonomic and biomorphic in form",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0282",
+          "speaker_id": "D",
+          "da_id": "ES2011a.D.dialog-act.dharshi.69"
+        },
+        {
+          "utterance_id": "U0283",
+          "speaker_id": "A",
+          "da_id": "ES2011a.A.dialog-act.dharshi.109"
+        },
+        {
+          "utterance_id": "U0290",
+          "speaker_id": "D",
+          "da_id": "ES2011a.D.dialog-act.dharshi.70"
+        },
+        {
+          "utterance_id": "U0293",
+          "speaker_id": "C",
+          "da_id": "ES2011a.C.dialog-act.dharshi.83"
+        }
+      ],
+      "uncertainty_notes": "Hard negative: product design opinion/suggestion.",
+      "needs_review": false
+    }
+  ]
+}

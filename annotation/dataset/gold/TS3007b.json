@@ -1,0 +1,136 @@
+{
+  "meeting_id": "TS3007b",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "Fill out the post-meeting questionnaire after lunch",
+      "assignee": {
+        "participant_ids": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "global_ids": [
+          "MTD025PM",
+          "MTD027ID",
+          "MTD026UID",
+          "MTD028ME"
+        ],
+        "roles": [
+          "Project Manager",
+          "User Interface Designer",
+          "Industrial Designer",
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "after lunch",
+        "normalized_date": "2004-10-18",
+        "status": "EXPLICIT"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0957",
+          "speaker_id": "A",
+          "da_id": "TS3007b.A.dialog-act.vkaraisk.181"
+        },
+        {
+          "utterance_id": "U0983",
+          "speaker_id": "A",
+          "da_id": "TS3007b.A.dialog-act.vkaraisk.193"
+        },
+        {
+          "utterance_id": "U0985",
+          "speaker_id": "B",
+          "da_id": "TS3007b.B.dialog-act.vkaraisk.264"
+        },
+        {
+          "utterance_id": "U0988",
+          "speaker_id": "A",
+          "da_id": "TS3007b.A.dialog-act.vkaraisk.195"
+        },
+        {
+          "utterance_id": "U0989",
+          "speaker_id": "B",
+          "da_id": "TS3007b.B.dialog-act.vkaraisk.265"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A002",
+      "action_status": "NON_ACTION",
+      "task_text": "Receive specific instructions for the next meeting by email",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0896",
+          "speaker_id": "A",
+          "da_id": "TS3007b.A.dialog-act.vkaraisk.158"
+        },
+        {
+          "utterance_id": "U0898",
+          "speaker_id": "A",
+          "da_id": "TS3007b.A.dialog-act.vkaraisk.160"
+        }
+      ],
+      "uncertainty_notes": "Hard negative: passive notification from coach (present in AMI summary).",
+      "needs_review": false
+    },
+    {
+      "action_id": "A003",
+      "action_status": "NON_ACTION",
+      "task_text": "Save and export the SMARTboard file as JPEG images",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0935",
+          "speaker_id": "B",
+          "da_id": "TS3007b.B.dialog-act.vkaraisk.249"
+        },
+        {
+          "utterance_id": "U0948",
+          "speaker_id": "B",
+          "da_id": "TS3007b.B.dialog-act.vkaraisk.253"
+        },
+        {
+          "utterance_id": "U0965",
+          "speaker_id": "C",
+          "da_id": "TS3007b.C.dialog-act.vkaraisk.268"
+        }
+      ],
+      "uncertainty_notes": "Hard negative: immediate in-meeting file saving.",
+      "needs_review": false
+    }
+  ]
+}

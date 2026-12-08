@@ -1,0 +1,72 @@
+{
+  "meeting_id": "ES2011d",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "Write the final reports",
+      "assignee": {
+        "participant_ids": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "global_ids": [
+          "FEE041",
+          "FEE042",
+          "FEE043",
+          "FEE044"
+        ],
+        "roles": [
+          "Project Manager",
+          "Industrial Designer",
+          "User Interface Designer",
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "INFERRED"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0843",
+          "speaker_id": "D",
+          "da_id": "ES2011d.D.dialog-act.dharshi.208"
+        },
+        {
+          "utterance_id": "U0862",
+          "speaker_id": "D",
+          "da_id": "ES2011d.D.dialog-act.dharshi.215"
+        },
+        {
+          "utterance_id": "U0875",
+          "speaker_id": "A",
+          "da_id": "ES2011d.A.dialog-act.dharshi.288"
+        },
+        {
+          "utterance_id": "U0877",
+          "speaker_id": "B",
+          "da_id": "ES2011d.B.dialog-act.dharshi.195"
+        },
+        {
+          "utterance_id": "U0878",
+          "speaker_id": "A",
+          "da_id": "ES2011d.A.dialog-act.dharshi.290"
+        },
+        {
+          "utterance_id": "U0883",
+          "speaker_id": "A",
+          "da_id": "ES2011d.A.dialog-act.dharshi.291"
+        }
+      ],
+      "uncertainty_notes": "Ambiguous whether final reports are for everyone (\"All of us? I don't know... Or is that just me?\").",
+      "needs_review": true
+    }
+  ]
+}

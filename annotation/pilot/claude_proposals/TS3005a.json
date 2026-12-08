@@ -1,0 +1,233 @@
+{
+  "meeting_id": "TS3005a",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "Take a look at the user requirement specification",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "MTD020ME"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "in thirty minutes",
+        "normalized_date": "2004-10-13",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0550",
+          "speaker_id": "A",
+          "da_id": "TS3005a.A.dialog-act.vkaraisk.216"
+        },
+        {
+          "utterance_id": "U0553",
+          "speaker_id": "A",
+          "da_id": "TS3005a.A.dialog-act.vkaraisk.217"
+        },
+        {
+          "utterance_id": "U0567",
+          "speaker_id": "A",
+          "da_id": "TS3005a.A.dialog-act.vkaraisk.225"
+        }
+      ],
+      "uncertainty_notes": "Assigned by the PM with no verbal reply from the assignee and no objection. Deadline inferred from U0550/U0553.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "Work out the technical functions design",
+      "assignee": {
+        "participant_ids": [
+          "B"
+        ],
+        "global_ids": [
+          "FTD019UID"
+        ],
+        "roles": [
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "in thirty minutes",
+        "normalized_date": "2004-10-13",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0550",
+          "speaker_id": "A",
+          "da_id": "TS3005a.A.dialog-act.vkaraisk.216"
+        },
+        {
+          "utterance_id": "U0553",
+          "speaker_id": "A",
+          "da_id": "TS3005a.A.dialog-act.vkaraisk.217"
+        },
+        {
+          "utterance_id": "U0568",
+          "speaker_id": "A",
+          "da_id": "TS3005a.A.dialog-act.vkaraisk.226"
+        },
+        {
+          "utterance_id": "U0595",
+          "speaker_id": "B",
+          "da_id": "TS3005a.B.dialog-act.vkaraisk.139"
+        },
+        {
+          "utterance_id": "U0598",
+          "speaker_id": "B",
+          "da_id": "TS3005a.B.dialog-act.vkaraisk.141"
+        }
+      ],
+      "uncertainty_notes": "Deadline inferred from U0550/U0553.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A003",
+      "action_status": "COMMITTED",
+      "task_text": "Take a look at the working design",
+      "assignee": {
+        "participant_ids": [
+          "C"
+        ],
+        "global_ids": [
+          "MTD018ID"
+        ],
+        "roles": [
+          "Industrial Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "in thirty minutes",
+        "normalized_date": "2004-10-13",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0550",
+          "speaker_id": "A",
+          "da_id": "TS3005a.A.dialog-act.vkaraisk.216"
+        },
+        {
+          "utterance_id": "U0553",
+          "speaker_id": "A",
+          "da_id": "TS3005a.A.dialog-act.vkaraisk.217"
+        },
+        {
+          "utterance_id": "U0578",
+          "speaker_id": "A",
+          "da_id": "TS3005a.A.dialog-act.vkaraisk.229"
+        },
+        {
+          "utterance_id": "U0580",
+          "speaker_id": "A",
+          "da_id": "TS3005a.A.dialog-act.vkaraisk.232"
+        },
+        {
+          "utterance_id": "U0582",
+          "speaker_id": "C",
+          "da_id": "TS3005a.C.dialog-act.vkaraisk.129"
+        },
+        {
+          "utterance_id": "U0588",
+          "speaker_id": "A",
+          "da_id": "TS3005a.A.dialog-act.vkaraisk.233"
+        },
+        {
+          "utterance_id": "U0589",
+          "speaker_id": "C",
+          "da_id": "TS3005a.C.dialog-act.vkaraisk.131"
+        }
+      ],
+      "uncertainty_notes": "Changed/corrected assignment: PM initially said Interface Designer (U0578), then C corrected to Industrial Designer (U0582) and PM confirmed (U0588).",
+      "needs_review": false
+    },
+    {
+      "action_id": "A004",
+      "action_status": "NON_ACTION",
+      "task_text": "Draw your favourite animal on a blank whiteboard sheet",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0139",
+          "speaker_id": "A",
+          "da_id": "TS3005a.A.dialog-act.vkaraisk.121"
+        },
+        {
+          "utterance_id": "U0143",
+          "speaker_id": "A",
+          "da_id": "TS3005a.A.dialog-act.vkaraisk.123"
+        },
+        {
+          "utterance_id": "U0145",
+          "speaker_id": "A",
+          "da_id": "TS3005a.A.dialog-act.vkaraisk.124"
+        },
+        {
+          "utterance_id": "U0153",
+          "speaker_id": "A",
+          "da_id": "TS3005a.A.dialog-act.vkaraisk.133"
+        }
+      ],
+      "uncertainty_notes": "Hard negative: in-meeting icebreaker exercise carried out immediately.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A005",
+      "action_status": "NON_ACTION",
+      "task_text": "Put buttons behind some kind of protection",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0394",
+          "speaker_id": "C",
+          "da_id": "TS3005a.C.dialog-act.vkaraisk.72"
+        }
+      ],
+      "uncertainty_notes": "Hard negative: product design opinion/idea, not a post-meeting task.",
+      "needs_review": false
+    }
+  ]
+}

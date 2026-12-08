@@ -1,0 +1,99 @@
+{
+  "meeting_id": "TS3006c",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "The industrial designer and user interface designer will work together on the prototype design",
+      "assignee": {
+        "participant_ids": [
+          "C",
+          "B"
+        ],
+        "global_ids": [
+          "MTD022ID",
+          "MTD023UID"
+        ],
+        "roles": [
+          "Industrial Designer",
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U1007",
+          "speaker_id": "A",
+          "da_id": "TS3006c.A.dialog-act.dharshi.273"
+        },
+        {
+          "utterance_id": "U1008",
+          "speaker_id": "A",
+          "da_id": "TS3006c.A.dialog-act.dharshi.274"
+        },
+        {
+          "utterance_id": "U1037",
+          "speaker_id": "C",
+          "da_id": "TS3006c.C.dialog-act.dharshi.281"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "The marketing expert will prepare the prototype evaluation",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "MTD024ME"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U1012",
+          "speaker_id": "A",
+          "da_id": "TS3006c.A.dialog-act.dharshi.276"
+        },
+        {
+          "utterance_id": "U1021",
+          "speaker_id": "A",
+          "da_id": "TS3006c.A.dialog-act.dharshi.280"
+        },
+        {
+          "utterance_id": "U1026",
+          "speaker_id": "A",
+          "da_id": "TS3006c.A.dialog-act.dharshi.282"
+        },
+        {
+          "utterance_id": "U1027",
+          "speaker_id": "D",
+          "da_id": "TS3006c.D.dialog-act.dharshi.303"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    }
+  ]
+}

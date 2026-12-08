@@ -1,0 +1,104 @@
+{
+  "meeting_id": "TS3007c",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "Work together on a prototype by drawing it on the SMARTboard",
+      "assignee": {
+        "participant_ids": [
+          "C",
+          "B"
+        ],
+        "global_ids": [
+          "MTD026UID",
+          "MTD027ID"
+        ],
+        "roles": [
+          "Industrial Designer",
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "in a half hour",
+        "normalized_date": "2004-10-18",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U1047",
+          "speaker_id": "A",
+          "da_id": "TS3007c.A.dialog-act.dharshi.256"
+        },
+        {
+          "utterance_id": "U1050",
+          "speaker_id": "A",
+          "da_id": "TS3007c.A.dialog-act.dharshi.257"
+        },
+        {
+          "utterance_id": "U1087",
+          "speaker_id": "A",
+          "da_id": "TS3007c.A.dialog-act.dharshi.271"
+        },
+        {
+          "utterance_id": "U1092",
+          "speaker_id": "A",
+          "da_id": "TS3007c.A.dialog-act.dharshi.273"
+        },
+        {
+          "utterance_id": "U1093",
+          "speaker_id": "B",
+          "da_id": "TS3007c.B.dialog-act.dharshi.243"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "Work on the product evaluation",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "MTD028ME"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "in a half hour",
+        "normalized_date": "2004-10-18",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U1053",
+          "speaker_id": "A",
+          "da_id": "TS3007c.A.dialog-act.dharshi.259"
+        },
+        {
+          "utterance_id": "U1080",
+          "speaker_id": "D",
+          "da_id": "TS3007c.D.dialog-act.dharshi.300"
+        },
+        {
+          "utterance_id": "U1087",
+          "speaker_id": "A",
+          "da_id": "TS3007c.A.dialog-act.dharshi.271"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    }
+  ]
+}

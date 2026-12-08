@@ -1,0 +1,99 @@
+{
+  "meeting_id": "IS1008c",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "The Industrial Designer and the User Interface Designer will design the prototype of the remote control",
+      "assignee": {
+        "participant_ids": [
+          "C",
+          "B"
+        ],
+        "global_ids": [
+          "FIE073",
+          "FIE038"
+        ],
+        "roles": [
+          "Industrial Designer",
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0538",
+          "speaker_id": "A",
+          "da_id": "IS1008c.A.dialog-act.s9553330.103"
+        },
+        {
+          "utterance_id": "U0576",
+          "speaker_id": "A",
+          "da_id": "IS1008c.A.dialog-act.s9553330.122"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "The Marketing Expert will find out how much the display component costs and will present his marketing strategy at the next meeting",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "MIE085"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0501",
+          "speaker_id": "C",
+          "da_id": "IS1008c.C.dialog-act.s9553330.173"
+        },
+        {
+          "utterance_id": "U0511",
+          "speaker_id": "D",
+          "da_id": "IS1008c.D.dialog-act.s9553330.121"
+        },
+        {
+          "utterance_id": "U0554",
+          "speaker_id": "A",
+          "da_id": "IS1008c.A.dialog-act.s9553330.114"
+        },
+        {
+          "utterance_id": "U0557",
+          "speaker_id": "A",
+          "da_id": "IS1008c.A.dialog-act.s9553330.115"
+        },
+        {
+          "utterance_id": "U0558",
+          "speaker_id": "D",
+          "da_id": "IS1008c.D.dialog-act.s9553330.126"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    }
+  ]
+}

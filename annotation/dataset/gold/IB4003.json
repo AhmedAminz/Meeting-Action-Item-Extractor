@@ -1,0 +1,260 @@
+{
+  "meeting_id": "IB4003",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "Find out whether offices can be split with room separations/walls and doors",
+      "assignee": {
+        "participant_ids": [
+          "A"
+        ],
+        "global_ids": [
+          "MIO036"
+        ],
+        "roles": [],
+        "names": [
+          "Andre"
+        ],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "for the next time",
+        "normalized_date": "2004-11-09",
+        "status": "EXPLICIT"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0297",
+          "speaker_id": "A",
+          "da_id": "IB4003.A.dialog-act.s9553330.174"
+        },
+        {
+          "utterance_id": "U0302",
+          "speaker_id": "A",
+          "da_id": "IB4003.A.dialog-act.s9553330.178"
+        },
+        {
+          "utterance_id": "U0432",
+          "speaker_id": "A",
+          "da_id": "IB4003.A.dialog-act.s9553330.226"
+        },
+        {
+          "utterance_id": "U0443",
+          "speaker_id": "A",
+          "da_id": "IB4003.A.dialog-act.s9553330.232"
+        },
+        {
+          "utterance_id": "U0597",
+          "speaker_id": "A",
+          "da_id": "IB4003.A.dialog-act.s9553330.281"
+        }
+      ],
+      "uncertainty_notes": "Non-scenario meeting without formal role labels; next meeting set for 2004-11-09.",
+      "needs_review": false
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "Ask colleagues around you about space preferences and prepare a sketch or slides",
+      "assignee": {
+        "participant_ids": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "global_ids": [
+          "MIO036",
+          "MIO094",
+          "FIE037",
+          "MIO039"
+        ],
+        "roles": [],
+        "names": [],
+        "type": "GROUP",
+        "status": "INFERRED"
+      },
+      "deadline": {
+        "raw_text": "next Tuesday",
+        "normalized_date": "2004-11-09",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0755",
+          "speaker_id": "A",
+          "da_id": "IB4003.A.dialog-act.s9553330.349"
+        },
+        {
+          "utterance_id": "U0756",
+          "speaker_id": "D",
+          "da_id": "IB4003.D.dialog-act.s9553330.250"
+        },
+        {
+          "utterance_id": "U0757",
+          "speaker_id": "A",
+          "da_id": "IB4003.A.dialog-act.s9553330.350"
+        },
+        {
+          "utterance_id": "U0758",
+          "speaker_id": "A",
+          "da_id": "IB4003.A.dialog-act.s9553330.351"
+        },
+        {
+          "utterance_id": "U0857",
+          "speaker_id": "A",
+          "da_id": "IB4003.A.dialog-act.s9553330.386"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A003",
+      "action_status": "COMMITTED",
+      "task_text": "Build one coherent space-arrangement proposal and merge it with the other team when available",
+      "assignee": {
+        "participant_ids": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "global_ids": [
+          "MIO036",
+          "MIO094",
+          "FIE037",
+          "MIO039"
+        ],
+        "roles": [],
+        "names": [],
+        "type": "GROUP",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0760",
+          "speaker_id": "A",
+          "da_id": "IB4003.A.dialog-act.s9553330.353"
+        },
+        {
+          "utterance_id": "U0761",
+          "speaker_id": "A",
+          "da_id": "IB4003.A.dialog-act.s9553330.354"
+        },
+        {
+          "utterance_id": "U0762",
+          "speaker_id": "D",
+          "da_id": "IB4003.D.dialog-act.s9553330.251"
+        },
+        {
+          "utterance_id": "U0763",
+          "speaker_id": "C",
+          "da_id": "IB4003.C.dialog-act.s9553330.120"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A004",
+      "action_status": "COMMITTED",
+      "task_text": "Ask Maggie and Pierrette whether they have any office arrangement preferences",
+      "assignee": {
+        "participant_ids": [
+          "C"
+        ],
+        "global_ids": [
+          "FIE037"
+        ],
+        "roles": [],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "next Tuesday",
+        "normalized_date": "2004-11-09",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0764",
+          "speaker_id": "C",
+          "da_id": "IB4003.C.dialog-act.s9553330.121"
+        },
+        {
+          "utterance_id": "U0766",
+          "speaker_id": "D",
+          "da_id": "IB4003.D.dialog-act.s9553330.252"
+        },
+        {
+          "utterance_id": "U0767",
+          "speaker_id": "A",
+          "da_id": "IB4003.A.dialog-act.s9553330.356"
+        },
+        {
+          "utterance_id": "U0774",
+          "speaker_id": "C",
+          "da_id": "IB4003.C.dialog-act.s9553330.124"
+        },
+        {
+          "utterance_id": "U0857",
+          "speaker_id": "A",
+          "da_id": "IB4003.A.dialog-act.s9553330.386"
+        }
+      ],
+      "uncertainty_notes": null,
+      "needs_review": false
+    },
+    {
+      "action_id": "A005",
+      "action_status": "NON_ACTION",
+      "task_text": "Meet next Tuesday at two o'clock after lunch",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0820",
+          "speaker_id": "A",
+          "da_id": "IB4003.A.dialog-act.s9553330.376"
+        },
+        {
+          "utterance_id": "U0848",
+          "speaker_id": "C",
+          "da_id": "IB4003.C.dialog-act.s9553330.143"
+        },
+        {
+          "utterance_id": "U0857",
+          "speaker_id": "A",
+          "da_id": "IB4003.A.dialog-act.s9553330.386"
+        },
+        {
+          "utterance_id": "U0860",
+          "speaker_id": "D",
+          "da_id": "IB4003.D.dialog-act.s9553330.276"
+        }
+      ],
+      "uncertainty_notes": "Hard negative: meeting scheduling logistics (present in AMI summary).",
+      "needs_review": true
+    }
+  ]
+}

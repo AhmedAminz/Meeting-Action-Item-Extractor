@@ -1,0 +1,204 @@
+{
+  "meeting_id": "TS3012b",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "The ID will present the components concept",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0638",
+          "speaker_id": "A",
+          "da_id": "TS3012b.A.dialog-act.vkaraisk.283"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A002",
+      "action_status": "COMMITTED",
+      "task_text": "He will also check into the importance and possibility of using rechargeable batteries and a charger",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0980",
+          "speaker_id": "A",
+          "da_id": "TS3012b.A.dialog-act.vkaraisk.460"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A003",
+      "action_status": "COMMITTED",
+      "task_text": "He will also draw some ideas for the shape of the remote",
+      "assignee": {
+        "participant_ids": [
+          "B"
+        ],
+        "global_ids": [
+          "MTD047UID"
+        ],
+        "roles": [
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "INFERRED"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0776",
+          "speaker_id": "B",
+          "da_id": "TS3012b.B.dialog-act.vkaraisk.119"
+        },
+        {
+          "utterance_id": "U1177",
+          "speaker_id": "A",
+          "da_id": "TS3012b.A.dialog-act.vkaraisk.546"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A004",
+      "action_status": "COMMITTED",
+      "task_text": "The marketing expert will need to find information on current trends and see into the financial issues concerning the integration of a charger",
+      "assignee": {
+        "participant_ids": [
+          "D"
+        ],
+        "global_ids": [
+          "MTD048ME"
+        ],
+        "roles": [
+          "Marketing Expert"
+        ],
+        "names": [],
+        "type": "INDIVIDUAL",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0641",
+          "speaker_id": "A",
+          "da_id": "TS3012b.A.dialog-act.vkaraisk.286"
+        },
+        {
+          "utterance_id": "U1119",
+          "speaker_id": "B",
+          "da_id": "TS3012b.B.dialog-act.vkaraisk.168"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A005",
+      "action_status": "COMMITTED",
+      "task_text": "The team will also examine whether they can use an LCD and/or speech recognition",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0466",
+          "speaker_id": "C",
+          "da_id": "TS3012b.C.dialog-act.vkaraisk.73"
+        },
+        {
+          "utterance_id": "U1302",
+          "speaker_id": "A",
+          "da_id": "TS3012b.A.dialog-act.vkaraisk.596"
+        },
+        {
+          "utterance_id": "U1542",
+          "speaker_id": "A",
+          "da_id": "TS3012b.A.dialog-act.vkaraisk.710"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A006",
+      "action_status": "COMMITTED",
+      "task_text": "Finally, they will try to think of a name for their product",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U1548",
+          "speaker_id": "C",
+          "da_id": "TS3012b.C.dialog-act.vkaraisk.307"
+        },
+        {
+          "utterance_id": "U1555",
+          "speaker_id": "A",
+          "da_id": "TS3012b.A.dialog-act.vkaraisk.712"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    }
+  ]
+}

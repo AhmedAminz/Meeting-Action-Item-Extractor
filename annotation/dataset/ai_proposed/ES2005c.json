@@ -1,0 +1,95 @@
+{
+  "meeting_id": "ES2005c",
+  "annotations": [
+    {
+      "action_id": "A001",
+      "action_status": "COMMITTED",
+      "task_text": "The User Interface Designer and the Industrial Designer will build a prototype out of clay for the next meeting",
+      "assignee": {
+        "participant_ids": [
+          "A",
+          "D"
+        ],
+        "global_ids": [
+          "MEE018",
+          "FEE019"
+        ],
+        "roles": [
+          "Industrial Designer",
+          "User Interface Designer"
+        ],
+        "names": [],
+        "type": "GROUP",
+        "status": "EXPLICIT"
+      },
+      "deadline": {
+        "raw_text": "for the next meeting",
+        "normalized_date": "2005-01-26",
+        "status": "INFERRED"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U1053",
+          "speaker_id": "C",
+          "da_id": "ES2005c.C.dialog-act.dharshi.303"
+        }
+      ],
+      "uncertainty_notes": "Silver proposal derived from AMI <actions> + summlink; requires human review.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A002",
+      "action_status": "NON_ACTION",
+      "task_text": "And I'm gonna use the whiteboard,",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0422",
+          "speaker_id": "A",
+          "da_id": "ES2005c.A.dialog-act.dharshi.47"
+        }
+      ],
+      "uncertainty_notes": "Hard negative silver candidate mined from unlinked sug/off turn.",
+      "needs_review": true
+    },
+    {
+      "action_id": "A003",
+      "action_status": "NON_ACTION",
+      "task_text": "So let's not use the whiteboard any more.",
+      "assignee": {
+        "participant_ids": [],
+        "global_ids": [],
+        "roles": [],
+        "names": [],
+        "type": "UNKNOWN",
+        "status": "UNKNOWN"
+      },
+      "deadline": {
+        "raw_text": null,
+        "normalized_date": null,
+        "status": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "utterance_id": "U0724",
+          "speaker_id": "D",
+          "da_id": "ES2005c.D.dialog-act.dharshi.286"
+        }
+      ],
+      "uncertainty_notes": "Hard negative silver candidate mined from unlinked sug/off turn.",
+      "needs_review": true
+    }
+  ]
+}
