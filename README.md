@@ -54,12 +54,14 @@ Meeting-Action-Item-Extractor/
 │   ├── validate_annotations.py          # Pydantic schema + transcript cross-check validator
 │   ├── prepare_led_dataset.py           # Exports LED-ready train/val/test JSONL splits
 │   ├── evaluate.py                      # Evaluates predictions against curated gold splits
-│   └── run_baseline_b0.py               # Runs and evaluates rule baseline B0
+│   ├── run_baseline_b0.py               # Runs and evaluates rule baseline B0
+│   └── run_baseline_b1.py               # Trains and evaluates TF-IDF + LogReg/LinearSVM (B1)
 ├── src/
-│   ├── baselines/                       # Baseline detectors (B0 rule, ...)
+│   ├── baselines/                       # Baseline detectors (B0 rule, B1 classical ML)
 │   ├── eval/                            # Matching and component/end-to-end metric modules
 │   └── extractors/                      # Deterministic slot and temporal normalizers
 ├── tests/
+│   ├── test_classical_ml.py             # Unit tests for Baseline B1
 │   ├── test_date_normalizer.py          # Unit tests for date normalization and B0
 │   └── test_eval_harness.py             # Unit tests for evaluation harness
 ├── pyproject.toml

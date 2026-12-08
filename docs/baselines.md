@@ -29,3 +29,32 @@ All baselines are evaluated using the shared evaluation harness (`scripts/evalua
 
 ### Key Takeaway
 The deterministic date normalizer is accurate when given clean temporal utterances (`1.0000` on `deadline_eval.json`), whereas surface keyword/modal rules produce `193` false positives across full AMI transcripts (`F1=0.1203`), establishing a clear need for supervised context-aware models.
+
+---
+
+## B1 — Classical ML (Utterance-Window TF-IDF + Logistic Regression / Linear SVM)
+
+### Implementation
+- **`src/baselines/classical_ml.py`** (`ClassicalActionDetector`, `extract_training_examples`):
+  - Trained on **`77,581` utterances across `98` `train` meetings** (`7` curated gold + `91` silver AMI), skipping trivial 1-word backchannels inside multi-utterance evidence.
+  - **Features:** `TfidfVectorizer(ngram_range=(1, 2), max_features=20000)` on the target utterance + `TfidfVectorizer(ngram_range=(1, 1), max_features=10000)` on a `[-2, +2]` utterance context window + 4 structural features (`rel_pos`, `word_len`, `is_pm`, `has_q`).
+  - **Classifiers:** `LogisticRegression(class_weight="balanced")` at default threshold (`logreg_default`), tuned threshold `0.75` (`logreg_thr075`), and `LinearSVC(C=0.5, class_weight="balanced")` (`linear_svm`), paired with `src/extractors/slot_extractor.py` and `<= 4`-turn deduplication.
+- **`scripts/run_baseline_b1.py`**: Trains all 3 B1 configurations, saves `.pkl` checkpoints and predictions to `outputs/b1/`, and evaluates on `val` and `deadline_eval.json`.
+
+### Results Comparison (`val`, 20 Gold Meetings, 57 Actions)
+
+| Model | Binary P / R / F1 | 3-Class Macro F1 | COMMITTED F1 | PROPOSED F1 | Task Token F1 | Assignee Micro F1 / Set EM | Deadline Det F1 / NormEM (dated) | Errors (`miss / fp / dup`) |
+|---|---|---:|---:|---:|---:|---|---|---|
+| **AMI Silver (`ai_proposed`)** | `0.9500 / 0.6667 / 0.7835` | `0.4625` | `0.8222` | `0.0000` | `0.4554` | `0.7660 / 0.7632` | `0.1000 / 0.0556` | `19 / 2 / 1` |
+| **B0 (Rule Heuristic)** | `0.0766 / 0.2807 / 0.1203` | `0.2945` | `0.4776` | `0.0000` | `0.4045` | `0.6286 / 0.6250` | `0.3333 / 0.2000` | `41 / 193 / 2` |
+| **B1 (`logreg_default`)** | `0.2975 / 0.6316 / 0.4045` | `0.4381` | `0.7727` | `0.0000` | `0.4238` | `0.4731 / 0.2500` | `0.4211 / 0.2500` | `21 / 85 / 11` |
+| **B1 (`logreg_thr075`)** | `0.4127 / 0.4561 / 0.4333` | `0.3513` | `0.6329` | `0.0000` | `0.3843` | `0.3636 / 0.3462` | `0.3333 / 0.2222` | `31 / 37 / 5` |
+| **B1 (`linear_svm`)** | `0.5455 / 0.2105 / 0.3038` | `0.2549` | `0.3810` | `0.0000` | `0.4763` | `0.4000 / 0.3333` | `0.0000 / 0.0000` | `45 / 10 / 1` |
+
+**`deadline_eval.json` (`10` cases):** All three B1 models scored `0.0000` (explained below).
+
+### Key Takeaways & Error Analysis
+1. **Supervised TF-IDF beats B0 by >3.5× on Binary F1 (`0.4333` vs `0.1203`):** `logreg_thr075` cuts false positives from `193` (B0) down to `37`, while `logreg_default` achieves `0.6316` recall (`0.7727` `COMMITTED` F1).
+2. **`PROPOSED` remains `0.0000` across all B1 models:** Only `7` of `98` `train` meetings carry `PROPOSED` labels (`91` silver meetings have `0`), leaving sparse lexical models unable to separate `PROPOSED` from `COMMITTED`/`NON_ACTION`.
+3. **Why B1 scored `0.0000` on `deadline_eval.json`:** `deadline_eval.json` consists of `1–3` utterance out-of-domain snippets (`rel_pos = 0.0`), whereas AMI `train` commitments cluster near `rel_pos > 0.8`—causing the TF-IDF + `rel_pos` classifier to reject every short snippet.
+4. **End-to-End Relaxed F1 is `0.0000`:** Utterance-level classifiers + rule slot extraction (`Task Token F1 <= 0.4763`, `Assignee Set EM <= 0.3462`) cannot synthesize multi-turn tasks or cross-utterance coreference, motivating contextualized encoders (B2) and seq2seq (`LED`).
