@@ -55,7 +55,8 @@ Meeting-Action-Item-Extractor/
 │   ├── prepare_led_dataset.py           # Exports LED-ready train/val/test JSONL splits
 │   ├── evaluate.py                      # Evaluates predictions against curated gold splits
 │   ├── run_baseline_b0.py               # Runs and evaluates rule baseline B0
-│   └── run_baseline_b1.py               # Trains and evaluates TF-IDF + LogReg/LinearSVM (B1)
+│   ├── run_baseline_b1.py               # Trains and evaluates TF-IDF + LogReg/LinearSVM (B1)
+│   └── check_longformer_vram.py         # P2000 VRAM smoke test for longformer-base-4096
 ├── src/
 │   ├── baselines/                       # Baseline detectors (B0 rule, B1 classical ML)
 │   ├── eval/                            # Matching and component/end-to-end metric modules

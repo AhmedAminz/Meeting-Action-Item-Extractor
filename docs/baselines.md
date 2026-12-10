@@ -58,3 +58,22 @@ The deterministic date normalizer is accurate when given clean temporal utteranc
 2. **`PROPOSED` remains `0.0000` across all B1 models:** Only `7` of `98` `train` meetings carry `PROPOSED` labels (`91` silver meetings have `0`), leaving sparse lexical models unable to separate `PROPOSED` from `COMMITTED`/`NON_ACTION`.
 3. **Why B1 scored `0.0000` on `deadline_eval.json`:** `deadline_eval.json` consists of `1–3` utterance out-of-domain snippets (`rel_pos = 0.0`), whereas AMI `train` commitments cluster near `rel_pos > 0.8`—causing the TF-IDF + `rel_pos` classifier to reject every short snippet.
 4. **End-to-End Relaxed F1 is `0.0000`:** Utterance-level classifiers + rule slot extraction (`Task Token F1 <= 0.4763`, `Assignee Set EM <= 0.3462`) cannot synthesize multi-turn tasks or cross-utterance coreference, motivating contextualized encoders (B2) and seq2seq (`LED`).
+
+---
+
+## B2 — Step 1: `allenai/longformer-base-4096` P2000 VRAM Feasibility
+
+Tested on **NVIDIA Quadro P2000 (`3.93 GiB` VRAM)** using [`scripts/check_longformer_vram.py`](../scripts/check_longformer_vram.py) (1 forward + backward + AdamW step, `batch_size=1`, `gradient_checkpointing=True`):
+
+| `seq_len` | Mode | `grad_ckpt` | Status | Peak VRAM (GiB) | Trainable Params |
+|---:|---|---|---|---:|---:|
+| `1024` | `full_fp32` | `True` | `OOM` | `2.563` | `~149M` |
+| `2048` | `full_fp32` | `True` | `OOM` | `2.544` | `~149M` |
+| `4096` | `full_fp32` | `True` | `OOM` | `2.530` | `~149M` |
+| **`1024`** | **`lora` (`r=8`, `q/k/v`)** | **`True`** | **`OK`** | **`2.048`** | **`444,675`** |
+| `2048` | `lora` (`r=8`, `q/k/v`) | `True` | `OOM` | `2.542` | `444,675` |
+| `4096` | `lora` (`r=8`, `q/k/v`) | `True` | `OOM` | `2.487` | `444,675` |
+
+### Verified Configuration for B2 Training
+- **Feasible setting:** `allenai/longformer-base-4096` + **LoRA (`r=8`, `q/k/v`)** + `gradient_checkpointing=True` + **`max_length=1024`** (`batch_size=1`, `2.048 GiB` peak VRAM).
+- Full FP32 fine-tuning and `seq_len >= 2048` exceed the Quadro P2000's available memory.
