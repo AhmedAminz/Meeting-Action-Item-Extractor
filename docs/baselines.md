@@ -88,3 +88,29 @@ Implemented [`src/baselines/longformer_data.py`](../src/baselines/longformer_dat
 |---|---|---:|---:|---|---:|---|
 | **Local P2000** | [`scripts/prepare_b2_local_p2000.py`](../scripts/prepare_b2_local_p2000.py) | `1024` | `4` | `1,152 -> 318` | `21,955` (`317 / 25`) | `240` / `17,356` |
 | **Colab GPU** | [`scripts/prepare_b2_colab.py`](../scripts/prepare_b2_colab.py) | `4096` | `8` | `310 -> 279` | `71,064` (`307 / 25`) | `67` / `16,852` |
+
+---
+
+## B2 — Step 3: Longformer Classifier Training & Evaluation
+
+### Implementation
+- **`src/baselines/longformer_classifier.py`**: `LongformerUtteranceClassifier` (`allenai/longformer-base-4096` + linear `hidden_size -> 3` head on `[UTT]` token positions, optional LoRA + `gradient_checkpointing`, class-weighted `CrossEntropyLoss`, FP16 `autocast` support, chunk-overlap probability averaging, `<= 4`-turn deduplication, and `slot_extractor.py` assembly).
+- **Local P2000 script:** [`scripts/train_b2_local_p2000.py`](../scripts/train_b2_local_p2000.py) (`max_length=1024`, LoRA `r=8`, FP32, `grad_ckpt=True`, `epochs=3`, `lr=1e-4`, `grad_accum=8`).
+- **Colab script:** [`scripts/train_b2_colab.py`](../scripts/train_b2_colab.py) (`max_length=4096`, FP16, `grad_ckpt=True`, full fine-tuning by default or `--lora`, `epochs=5`, `lr=2e-5`, `grad_accum=4`).
+
+### Local Quadro P2000 Results (`max_length=1024`, LoRA, 3 Epochs)
+- **Training curve:** Epoch 1 `loss=0.7367` → Epoch 2 `loss=0.2943` → Epoch 3 `loss=0.2862` (`val_bin_F1=0.0000` at `argmax`).
+- **Threshold sweep on `val` (`20` Gold Meetings, `57` Actions):**
+  - `argmax` / `thr >= 0.25`: `0` matched actions (`P=0.0000`, `R=0.0000`, `F1=0.0000`)
+  - `thr=0.20`: `58` predicted, `2` matched (`P=0.0345`, `R=0.0351`, `F1=0.0348`, `Task TokenF1=0.1360`, `Assignee SetEM=0.5000`)
+- **`deadline_eval.json` (`10` cases):**
+  - `argmax`: `DetF1=0.8889`, `NormEM(all/dated)=0.8333 / 0.6667`
+  - `thr_050`: `DetF1=0.9333`, `NormEM(all/dated)=0.8889 / 0.8000`
+  - **`thr_065`:** **`DetF1=1.0000`**, **`NormEM(all/dated)=1.0000 / 1.0000`**
+
+### Diagnosis & Post-Run Improvements
+1. **Why `deadline_eval.json` jumped from `0.0000` (B1) to `1.0000` (B2 `thr_065`):** Removing `rel_pos` eliminated the end-of-meeting shortcut so short out-of-domain snippets are no longer rejected.
+2. **Why `B2 Local (1024, LoRA)` underfit `val`:**
+   - Under LoRA, the newly added `[UTT]` embedding remained frozen while `grad_accum=8` on `318` chunks produced only `39` optimizer steps/epoch (`117` total).
+   - `best_f1` tie-breaking (`>`) kept Epoch 1 weights instead of Epoch 3 (`loss=0.2862`), and `sqrt` class weights (`max_weight=12.0`) left `NON_ACTION` (`98.4%`) dominating `COMMITTED` (`1.4%`).
+   - Updated `longformer_classifier.py` (`>=` checkpoint update, stronger `(N / 3c)^0.80` class weights up to `30.0`, wider `[0.25..0.75]` sweep) and `train_b2_colab.py` (`epochs=5`, `grad_accum=4`, full fine-tuning where `[UTT]` embeddings are trainable) for the Colab run.
