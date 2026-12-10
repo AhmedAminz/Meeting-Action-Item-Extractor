@@ -114,3 +114,14 @@ Implemented [`src/baselines/longformer_data.py`](../src/baselines/longformer_dat
    - Under LoRA, the newly added `[UTT]` embedding remained frozen while `grad_accum=8` on `318` chunks produced only `39` optimizer steps/epoch (`117` total).
    - `best_f1` tie-breaking (`>`) kept Epoch 1 weights instead of Epoch 3 (`loss=0.2862`), and `sqrt` class weights (`max_weight=12.0`) left `NON_ACTION` (`98.4%`) dominating `COMMITTED` (`1.4%`).
    - Updated `longformer_classifier.py` (`>=` checkpoint update, stronger `(N / 3c)^0.80` class weights up to `30.0`, wider `[0.25..0.75]` sweep) and `train_b2_colab.py` (`epochs=5`, `grad_accum=4`, full fine-tuning where `[UTT]` embeddings are trainable) for the Colab run.
+
+### Colab GPU Results (`max_length=4096`, Full FT, FP16, 5 Epochs)
+- **Training curve:** Epoch 1 `loss=0.5120` → Epoch 2 `loss=0.3725` → Epoch 3 `loss=0.3431` → Epoch 4 `loss=0.3262` → Epoch 5 `loss=0.3083`.
+- **`val` Binary F1 (`argmax` by epoch):** `0.0000 → 0.1707 → 0.2430 → 0.1488 → 0.2414` (best checkpoint saved at Epoch 3).
+- **Best `val` operating point (`argmax`):** `Binary P/R/F1 = 0.2600 / 0.2281 / 0.2430` (`13/57` matched, `44` missed, `37` false detections, `4` duplicates), `3-Class Macro F1 = 0.2257` (`COMMITTED=0.3582`, `PROPOSED=0.0000`), `Task Token F1 = 0.3737`, `Assignee Micro F1 = 0.4848`.
+- **`deadline_eval.json` (`10` cases):** `argmax` scored `DetF1=0.8571`, `NormEM(dated)=0.7500`; `thr_050` scored **`DetF1=0.9333`**, **`NormEM(dated)=0.8000`**.
+
+### B2 Comparison (`b2_local` vs. `b2_colab` vs. `B1`)
+1. **`b2_colab` outperformed `b2_local` by ~7× on `val` (`0.2430` vs. `0.0348`):** Full fine-tuning at `4096` tokens (with trainable `[UTT]` embeddings and stronger class weighting) learned real action discrimination on AMI, whereas `b2_local` collapsed under frozen `[UTT]` + LoRA.
+2. **Generalization on `deadline_eval.json`:** Both `B2` models (`0.8571–1.0000`) beat `B1` (`0.0000`) because removing `rel_pos` forced Longformer to rely on linguistic cues rather than meeting position.
+3. **Why `b2_colab` (`0.2430`) still trails `B1` (`0.4333`) on AMI `val`:** `B1` used `rel_pos` (AMI commitments cluster near the end of meetings), whereas `b2_colab` processed `71,064` utterances across `279` chunks (`~70` steps/epoch) where `99.5%` of `[UTT]` tokens are `NON_ACTION`, motivating sequence-to-sequence generation (`allenai/led-large-16384`) in Phase 4.
