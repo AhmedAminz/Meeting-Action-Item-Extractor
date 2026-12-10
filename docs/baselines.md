@@ -77,3 +77,14 @@ Tested on **NVIDIA Quadro P2000 (`3.93 GiB` VRAM)** using [`scripts/check_longfo
 ### Verified Configuration for B2 Training
 - **Feasible setting:** `allenai/longformer-base-4096` + **LoRA (`r=8`, `q/k/v`)** + `gradient_checkpointing=True` + **`max_length=1024`** (`batch_size=1`, `2.048 GiB` peak VRAM).
 - Full FP32 fine-tuning and `seq_len >= 2048` exceed the Quadro P2000's available memory.
+
+---
+
+## B2 — Step 2: Chunked Longformer Dataset Construction
+
+Implemented [`src/baselines/longformer_data.py`](../src/baselines/longformer_data.py) and two scenario preparation scripts (`[UTT]` marker per turn, `global_attention_mask=1` on `[CLS]` and `[UTT]`, no `rel_pos` feature, `neg_chunk_ratio=2.0` on `train`, full chunks on `val`):
+
+| Scenario | Script | `max_length` | `stride_utts` | `train` Chunks (`raw -> kept`) | `train` Utterances (`COMM / PROP`) | `val` Chunks / Utterances |
+|---|---|---:|---:|---|---:|---|
+| **Local P2000** | [`scripts/prepare_b2_local_p2000.py`](../scripts/prepare_b2_local_p2000.py) | `1024` | `4` | `1,152 -> 318` | `21,955` (`317 / 25`) | `240` / `17,356` |
+| **Colab GPU** | [`scripts/prepare_b2_colab.py`](../scripts/prepare_b2_colab.py) | `4096` | `8` | `310 -> 279` | `71,064` (`307 / 25`) | `67` / `16,852` |

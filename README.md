@@ -56,15 +56,18 @@ Meeting-Action-Item-Extractor/
 │   ├── evaluate.py                      # Evaluates predictions against curated gold splits
 │   ├── run_baseline_b0.py               # Runs and evaluates rule baseline B0
 │   ├── run_baseline_b1.py               # Trains and evaluates TF-IDF + LogReg/LinearSVM (B1)
-│   └── check_longformer_vram.py         # P2000 VRAM smoke test for longformer-base-4096
+│   ├── check_longformer_vram.py         # P2000 VRAM smoke test for longformer-base-4096
+│   ├── prepare_b2_local_p2000.py        # Builds 1024-token Longformer chunks for local P2000
+│   └── prepare_b2_colab.py              # Builds 4096-token Longformer chunks for Colab GPU
 ├── src/
-│   ├── baselines/                       # Baseline detectors (B0 rule, B1 classical ML)
+│   ├── baselines/                       # Baseline detectors (B0 rule, B1 classical ML, B2 Longformer data)
 │   ├── eval/                            # Matching and component/end-to-end metric modules
 │   └── extractors/                      # Deterministic slot and temporal normalizers
 ├── tests/
 │   ├── test_classical_ml.py             # Unit tests for Baseline B1
 │   ├── test_date_normalizer.py          # Unit tests for date normalization and B0
-│   └── test_eval_harness.py             # Unit tests for evaluation harness
+│   ├── test_eval_harness.py             # Unit tests for evaluation harness
+│   └── test_longformer_data.py          # Unit tests for B2 Longformer chunking
 ├── pyproject.toml
 └── README.md
 ```

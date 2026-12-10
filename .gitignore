@@ -38,6 +38,7 @@ data/raw/*
 data/processed/transcripts/
 data/processed/candidates/
 data/processed/led_dataset/
+data/processed/b2_longformer_*/
 
 # Model weights, logs, and training outputs
 models/
