@@ -1,0 +1,35 @@
+[
+ {
+  "summary": "The project manager will investigate whether the team is to create a remote that is to be sued solely with televisions.",
+  "linked_utterances": [
+   "U0296"
+  ]
+ },
+ {
+  "summary": "The industrial designer will work on the working design.",
+  "linked_utterances": [
+   "U0334"
+  ]
+ },
+ {
+  "summary": "The user interface designer will work on technical functions.",
+  "linked_utterances": [
+   "U0336"
+  ]
+ },
+ {
+  "summary": "The project manager will type up the minutes of the current meeting and e-mail those to the team members.",
+  "linked_utterances": [
+   "U0337"
+  ]
+ },
+ {
+  "summary": "The project manager will e-mail her slides to the team members",
+  "linked_utterances": [
+   "U0367",
+   "U0369",
+   "U0372",
+   "U0365"
+  ]
+ }
+]

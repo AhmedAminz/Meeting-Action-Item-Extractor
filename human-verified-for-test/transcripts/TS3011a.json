@@ -1,0 +1,5437 @@
+{
+ "meeting_id": "TS3011a",
+ "date": "25-10-2004",
+ "type": "scenario",
+ "utterances": [
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.1",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 10.63,
+   "da": "be.pos",
+   "text": "Good morning, Flores.",
+   "utterance_id": "U0001"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.1",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 10.76,
+   "da": "be.pos",
+   "text": "G good morning.",
+   "utterance_id": "U0002"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.7",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 15.08,
+   "da": "oth",
+   "text": "Marketing Expert.",
+   "utterance_id": "U0003"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.8",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 16.71,
+   "da": "ass",
+   "text": "Oh yeah.",
+   "utterance_id": "U0004"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.8",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 23.03,
+   "da": "stl",
+   "text": "Right.",
+   "utterance_id": "U0005"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.9",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 24.03,
+   "da": "el.inf",
+   "text": "Are you ready?",
+   "utterance_id": "U0006"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.10",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 25.06,
+   "da": "inf",
+   "text": "You should put the laptop uh right into the square.",
+   "utterance_id": "U0007"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.5",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 25.457,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0008"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.9",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 29.0,
+   "da": "el.inf",
+   "text": "For the cameras",
+   "utterance_id": "U0009"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.11",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 29.35,
+   "da": "inf",
+   "text": "For i for the cameras, yes.",
+   "utterance_id": "U0010"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.10",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 30.76,
+   "da": "ass",
+   "text": "Alright.",
+   "utterance_id": "U0011"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.3",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 32.23,
+   "da": "be.pos",
+   "text": "Good morning, Sebastian.",
+   "utterance_id": "U0012"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.1",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 33.64,
+   "da": "be.pos",
+   "text": "Good morning, Mister P_M_.",
+   "utterance_id": "U0013"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.2",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 34.704,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0014"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.12",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 37.343,
+   "da": "be.pos",
+   "text": "I'm fine.",
+   "utterance_id": "U0015"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.2",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 37.4,
+   "da": "be.pos",
+   "text": "How are you today?",
+   "utterance_id": "U0016"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.3",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 39.25,
+   "da": "be.pos",
+   "text": "How was your business trip to Boston?",
+   "utterance_id": "U0017"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.4",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 40.734,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0018"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.4",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 40.95,
+   "da": "inf",
+   "text": "Um well, actually I didn't go, didn't feel like it.",
+   "utterance_id": "U0019"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.11",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 42.512,
+   "da": "oth",
+   "text": "Geez.",
+   "utterance_id": "U0020"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.5",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 44.94,
+   "da": "stl",
+   "text": "So",
+   "utterance_id": "U0021"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.7",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 46.9,
+   "da": "sug",
+   "text": "Do you want to open it as read-only.",
+   "utterance_id": "U0022"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.3",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 48.067,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0023"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.6",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 49.76,
+   "da": "off",
+   "text": "Um I guess I should close it here.",
+   "utterance_id": "U0024"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.12",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 54.63,
+   "da": "inf",
+   "text": "You have the same message of uh Windows cannot um",
+   "utterance_id": "U0025"
+  },
+  {
+   "da_id": "TS3011a.D.dialog-act.dharshi.1",
+   "speaker": "D",
+   "participant": "MTD044ME",
+   "role": "ME",
+   "start": 56.288,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0026"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.13",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 59.14,
+   "da": "und",
+   "text": "sen oh stand-by.",
+   "utterance_id": "U0027"
+  },
+  {
+   "da_id": "TS3011a.D.dialog-act.dharshi.3",
+   "speaker": "D",
+   "participant": "MTD044ME",
+   "role": "ME",
+   "start": 60.315,
+   "da": "ass",
+   "text": "Okay.",
+   "utterance_id": "U0028"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.14",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 60.33,
+   "da": "sug",
+   "text": "Close the the window.",
+   "utterance_id": "U0029"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.13",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 61.89,
+   "da": "inf",
+   "text": "Okay, the waiting is for our Marketing Expert, Ruud.",
+   "utterance_id": "U0030"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.16",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 62.45,
+   "da": "fra",
+   "text": "So",
+   "utterance_id": "U0031"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.15",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 64.97,
+   "da": "ass",
+   "text": "That's right. Ruud.",
+   "utterance_id": "U0032"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.14",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 67.46,
+   "da": "oth",
+   "text": "Um project kick-off.",
+   "utterance_id": "U0033"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.4",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 71.67,
+   "da": "el.inf",
+   "text": "Is there a schedule for this meeting?",
+   "utterance_id": "U0034"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.15",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 73.82,
+   "da": "inf",
+   "text": "Yes, there is actually.",
+   "utterance_id": "U0035"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.16",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 76.23,
+   "da": "off",
+   "text": "Um I will li list the agenda for today.",
+   "utterance_id": "U0036"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.17",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 80.53,
+   "da": "inf",
+   "text": "For this meeting.",
+   "utterance_id": "U0037"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.2",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 84.79,
+   "da": "be.pos",
+   "text": "Good morning, Ruud.",
+   "utterance_id": "U0038"
+  },
+  {
+   "da_id": "TS3011a.D.dialog-act.dharshi.2",
+   "speaker": "D",
+   "participant": "MTD044ME",
+   "role": "ME",
+   "start": 87.05,
+   "da": "be.pos",
+   "text": "Good morning.",
+   "utterance_id": "U0039"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.6",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 88.5,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0040"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.18",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 89.616,
+   "da": "stl",
+   "text": "Uh it's important um",
+   "utterance_id": "U0041"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.5",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 91.56,
+   "da": "off",
+   "text": "I shall close the door.",
+   "utterance_id": "U0042"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.19",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 92.52,
+   "da": "ass",
+   "text": "yeah, great.",
+   "utterance_id": "U0043"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.20",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 94.34,
+   "da": "inf",
+   "text": "It's important that the laptops are um exactly on the square, um for the cameras.",
+   "utterance_id": "U0044"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.21",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 105.22,
+   "da": "stl",
+   "text": "Okay.",
+   "utterance_id": "U0045"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.22",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 116.73,
+   "da": "stl",
+   "text": "Okay.",
+   "utterance_id": "U0046"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.17",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 117.699,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0047"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.23",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 117.89,
+   "da": "inf",
+   "text": "Um we're here to develop uh a new product.",
+   "utterance_id": "U0048"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.24",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 121.66,
+   "da": "inf",
+   "text": "Um I'm sure you've had a mail from our account manager about it.",
+   "utterance_id": "U0049"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.19",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 125.27,
+   "da": "bck",
+   "text": "Mm-hmm.",
+   "utterance_id": "U0050"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.25",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 126.45,
+   "da": "stl",
+   "text": "Um and um",
+   "utterance_id": "U0051"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.26",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 128.75,
+   "da": "inf",
+   "text": "this is the first meeting to to generate some uh uh some ideas about it.",
+   "utterance_id": "U0052"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.27",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 133.63,
+   "da": "inf",
+   "text": "Um you are here in a specific role.",
+   "utterance_id": "U0053"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.28",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 136.99,
+   "da": "inf",
+   "text": "Uh Ruud is here as the Marketing Expert,",
+   "utterance_id": "U0054"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.29",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 140.69,
+   "da": "inf",
+   "text": "Roo is here as the User Interface Designer",
+   "utterance_id": "U0055"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.30",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 143.29,
+   "da": "inf",
+   "text": "and Sebastian is here uh in the role of Industrial Designer.",
+   "utterance_id": "U0056"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.31",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 148.29,
+   "da": "el.inf",
+   "text": "Is that correct?",
+   "utterance_id": "U0057"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.6",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 149.05,
+   "da": "inf",
+   "text": "That's correct.",
+   "utterance_id": "U0058"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.20",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 149.44,
+   "da": "inf",
+   "text": "Mm-hmm.",
+   "utterance_id": "U0059"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.32",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 149.78,
+   "da": "ass",
+   "text": "Okay.",
+   "utterance_id": "U0060"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.33",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 150.9,
+   "da": "stl",
+   "text": "Um",
+   "utterance_id": "U0061"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.34",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 152.82,
+   "da": "sug",
+   "text": "we're going to do um uh uh a little tool training uh for the tools we are going to use uh during uh the meetings we are going to have here.",
+   "utterance_id": "U0062"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.35",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 163.32,
+   "da": "off",
+   "text": "Um then I will tell you a little bit about my idea of the project plan,",
+   "utterance_id": "U0063"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.36",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 168.71,
+   "da": "sug",
+   "text": "uh and we will have a discussion.",
+   "utterance_id": "U0064"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.37",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 170.86,
+   "da": "inf",
+   "text": "Uh this meeting should take no more than twenty five minutes,",
+   "utterance_id": "U0065"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.38",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 174.85,
+   "da": "inf",
+   "text": "so we should keep that in mind.",
+   "utterance_id": "U0066"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.21",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 175.46,
+   "da": "bck",
+   "text": "Alright.",
+   "utterance_id": "U0067"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.7",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 175.6,
+   "da": "bck",
+   "text": "Okay.",
+   "utterance_id": "U0068"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.8",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 177.3,
+   "da": "el.ass",
+   "text": "Um is there any room for a little presentation?",
+   "utterance_id": "U0069"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.9",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 180.29,
+   "da": "sug",
+   "text": "Uh maybe during the discussion uh section?",
+   "utterance_id": "U0070"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.39",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 182.71,
+   "da": "ass",
+   "text": "There is? Yeah, there is.",
+   "utterance_id": "U0071"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.10",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 184.48,
+   "da": "ass",
+   "text": "Okay.",
+   "utterance_id": "U0072"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.40",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 185.264,
+   "da": "ass",
+   "text": "No problem.",
+   "utterance_id": "U0073"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.18",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 185.458,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0074"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.41",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 187.36,
+   "da": "stl",
+   "text": "Um okay,",
+   "utterance_id": "U0075"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.42",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 188.26,
+   "da": "inf",
+   "text": "this new product we are are g are going to develop, um",
+   "utterance_id": "U0076"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.43",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 193.35,
+   "da": "inf",
+   "text": "it's a remote control,",
+   "utterance_id": "U0077"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.44",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 194.58,
+   "da": "inf",
+   "text": "a television remote control.",
+   "utterance_id": "U0078"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.45",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 196.6,
+   "da": "inf",
+   "text": "Um and first of all it should be original, it should be trendy and user-friendly.",
+   "utterance_id": "U0079"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.46",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 201.6,
+   "da": "ass",
+   "text": "Those are kind of easy um uh uh goals,",
+   "utterance_id": "U0080"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.47",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 207.38,
+   "da": "sug",
+   "text": "um and I'm sure we can find more goals for the for the product we are going to develop.",
+   "utterance_id": "U0081"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.48",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 213.0,
+   "da": "sug",
+   "text": "Um we will discuss uh later on more ideas about uh how the remote should look and how it sh it should function and all those kind of things.",
+   "utterance_id": "U0082"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.22",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 221.35,
+   "da": "bck",
+   "text": "Okay.",
+   "utterance_id": "U0083"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.49",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 223.39,
+   "da": "sug",
+   "text": "The market, we should have a look at the market.",
+   "utterance_id": "U0084"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.50",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 226.6,
+   "da": "inf",
+   "text": "Um we are going to use a a pred a project method uh during uh this development,",
+   "utterance_id": "U0085"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.51",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 234.14,
+   "da": "inf",
+   "text": "um which consists of three different design stages.",
+   "utterance_id": "U0086"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.52",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 238.76,
+   "da": "inf",
+   "text": "Uh the functional design, the conceptual design and the detailed design,",
+   "utterance_id": "U0087"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.53",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 243.69,
+   "da": "inf",
+   "text": "um all of these stages um um mean that we do some individual work, prepare, and then uh meet to discuss our uh uh the",
+   "utterance_id": "U0088"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.54",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 258.49,
+   "da": "ass",
+   "text": "the the progressions, yes.",
+   "utterance_id": "U0089"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.23",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 259.96,
+   "da": "inf",
+   "text": "Progressions.",
+   "utterance_id": "U0090"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.55",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 262.54,
+   "da": "inf",
+   "text": "Um the first stage, the functional design um we are going to search for the user requirements,",
+   "utterance_id": "U0091"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.56",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 270.18,
+   "da": "inf",
+   "text": "and we will um make a specific uh specification of that.",
+   "utterance_id": "U0092"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.57",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 276.49,
+   "da": "inf",
+   "text": "Um the second is the technical functional design,",
+   "utterance_id": "U0093"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.58",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 281.07,
+   "da": "inf",
+   "text": "um what effect should the remote have?",
+   "utterance_id": "U0094"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.59",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 285.22,
+   "da": "inf",
+   "text": "Well in this case control t the the television I think.",
+   "utterance_id": "U0095"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.24",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 288.3,
+   "da": "ass",
+   "text": "It's for the vision. Yeah.",
+   "utterance_id": "U0096"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.60",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 289.97,
+   "da": "inf",
+   "text": "Um and the last one is the working design.",
+   "utterance_id": "U0097"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.61",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 293.39,
+   "da": "inf",
+   "text": "How exactly does it work in the technical sense.",
+   "utterance_id": "U0098"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.62",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 297.73,
+   "da": "sug",
+   "text": "Um the other design stages, uh we will discuss that later.",
+   "utterance_id": "U0099"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.63",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 302.44,
+   "da": "sug",
+   "text": "So we'll kop it keep it with the functional design.",
+   "utterance_id": "U0100"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.64",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 305.89,
+   "da": "sug",
+   "text": "Okay, um before we think about remote control we will um work with some of the tools we have uh here.",
+   "utterance_id": "U0101"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.65",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 313.07,
+   "da": "inf",
+   "text": "Um as you see now I can give a presentation.",
+   "utterance_id": "U0102"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.66",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 317.88,
+   "da": "inf",
+   "text": "Um it's also possible to use this one as well.",
+   "utterance_id": "U0103"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.67",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 321.61,
+   "da": "inf",
+   "text": "You can uh uh display pr uh two presentations if you want to.",
+   "utterance_id": "U0104"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.68",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 326.21,
+   "da": "stl",
+   "text": "Um",
+   "utterance_id": "U0105"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.69",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 328.512,
+   "da": "inf",
+   "text": "to um presentate, to show us uh a file you'll need to uh place it in your project documents folder,",
+   "utterance_id": "U0106"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.70",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 337.97,
+   "da": "inf",
+   "text": "which is on your desktop,",
+   "utterance_id": "U0107"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.71",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 339.27,
+   "da": "inf",
+   "text": "at least it should be.",
+   "utterance_id": "U0108"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.72",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 340.91,
+   "da": "inf",
+   "text": "Um then we have this electronic white-board system.",
+   "utterance_id": "U0109"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.73",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 345.34,
+   "da": "stl",
+   "text": "Um",
+   "utterance_id": "U0110"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.74",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 348.66,
+   "da": "off",
+   "text": "yeah, I will show that now.",
+   "utterance_id": "U0111"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.75",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 350.22,
+   "da": "stl",
+   "text": "Um",
+   "utterance_id": "U0112"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.76",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 352.53,
+   "da": "inf",
+   "text": "you can draw on the board using this pen.",
+   "utterance_id": "U0113"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.77",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 355.91,
+   "da": "inf",
+   "text": "There are little um uh",
+   "utterance_id": "U0114"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.25",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 357.45,
+   "da": "inf",
+   "text": "Sensors.",
+   "utterance_id": "U0115"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.78",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 358.09,
+   "da": "ass",
+   "text": "sensors,",
+   "utterance_id": "U0116"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.79",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 358.79,
+   "da": "sug",
+   "text": "so do not grab it here,",
+   "utterance_id": "U0117"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.80",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 361.46,
+   "da": "sug",
+   "text": "but a lit more a little bit more to the uh to the end.",
+   "utterance_id": "U0118"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.81",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 364.68,
+   "da": "stl",
+   "text": "Um",
+   "utterance_id": "U0119"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.82",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 366.69,
+   "da": "stl",
+   "text": "well, it",
+   "utterance_id": "U0120"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.83",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 367.32,
+   "da": "inf",
+   "text": "it's on the um eraser now,",
+   "utterance_id": "U0121"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.84",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 369.14,
+   "da": "inf",
+   "text": "so we click the pen button.",
+   "utterance_id": "U0122"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.85",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 380.26,
+   "da": "inf",
+   "text": "Okay, so not too fast writing.",
+   "utterance_id": "U0123"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.86",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 383.68,
+   "da": "stl",
+   "text": "Um",
+   "utterance_id": "U0124"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.87",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 385.76,
+   "da": "inf",
+   "text": "you can insert a new um slide or or white-board uh uh file um by either using the insert function or by clicking the next button or the blank button.",
+   "utterance_id": "U0125"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.88",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 399.22,
+   "da": "inf",
+   "text": "It's quite the same.",
+   "utterance_id": "U0126"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.89",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 400.85,
+   "da": "sug",
+   "text": "Um all our um whi um uh SMARTboard um notes should be kept in the same file.",
+   "utterance_id": "U0127"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.90",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 410.39,
+   "da": "sug",
+   "text": "So do not m make a new file.",
+   "utterance_id": "U0128"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.91",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 412.85,
+   "da": "sug",
+   "text": "Just use this one uh during the day.",
+   "utterance_id": "U0129"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.92",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 416.34,
+   "da": "inf",
+   "text": "Um you can use the eraser to make something go away.",
+   "utterance_id": "U0130"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.26",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 421.52,
+   "da": "el.inf",
+   "text": "But we all use the same white-board file",
+   "utterance_id": "U0131"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.93",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 424.84,
+   "da": "inf",
+   "text": "Yes.",
+   "utterance_id": "U0132"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.27",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 425.83,
+   "da": "el.inf",
+   "text": "So we can work together on it while we're",
+   "utterance_id": "U0133"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.28",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 428.69,
+   "da": "el.inf",
+   "text": "or should we only use it in the in the meetings?",
+   "utterance_id": "U0134"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.94",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 428.71,
+   "da": "inf",
+   "text": "Yeah.",
+   "utterance_id": "U0135"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.95",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 432.04,
+   "da": "inf",
+   "text": "Yeah, in the meetings, only in the meetings.",
+   "utterance_id": "U0136"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.29",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 433.21,
+   "da": "ass",
+   "text": "Yeah, okay.",
+   "utterance_id": "U0137"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.96",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 434.04,
+   "da": "inf",
+   "text": "It's really like like a regu regular whiteboard.",
+   "utterance_id": "U0138"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.30",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 435.57,
+   "da": "ass",
+   "text": "Yeah, alright. Yep.",
+   "utterance_id": "U0139"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.97",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 437.76,
+   "da": "inf",
+   "text": "Um you can choose the format,",
+   "utterance_id": "U0140"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.98",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 440.67,
+   "da": "stl",
+   "text": "um",
+   "utterance_id": "U0141"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.99",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 441.11,
+   "da": "be.pos",
+   "text": "sorry.",
+   "utterance_id": "U0142"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.100",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 441.87,
+   "da": "stl",
+   "text": "Uh",
+   "utterance_id": "U0143"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.101",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 444.18,
+   "da": "oth",
+   "text": "Let me see.",
+   "utterance_id": "U0144"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.102",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 446.35,
+   "da": "stl",
+   "text": "Um",
+   "utterance_id": "U0145"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.103",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 453.92,
+   "da": "stl",
+   "text": "Well",
+   "utterance_id": "U0146"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.104",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 457.38,
+   "da": "inf",
+   "text": "I guess it's maybe because I'm not s uh pen selected.",
+   "utterance_id": "U0147"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.106",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 461.96,
+   "da": "ass",
+   "text": "Yep.",
+   "utterance_id": "U0148"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.107",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 462.68,
+   "da": "inf",
+   "text": "Current colour, you can choose another colour.",
+   "utterance_id": "U0149"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.108",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 465.58,
+   "da": "inf",
+   "text": "And um for example black,",
+   "utterance_id": "U0150"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.109",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 471.15,
+   "da": "inf",
+   "text": "and you c I can choose the line width.",
+   "utterance_id": "U0151"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.110",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 474.88,
+   "da": "inf",
+   "text": "Um so now I d have a different line width and uh colour.",
+   "utterance_id": "U0152"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.111",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 480.24,
+   "da": "stl",
+   "text": "Okay.",
+   "utterance_id": "U0153"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.112",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 480.76,
+   "da": "ass",
+   "text": "Quite easy,",
+   "utterance_id": "U0154"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.113",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 481.34,
+   "da": "el.und",
+   "text": "if you uh do have any questions, just c ask me.",
+   "utterance_id": "U0155"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.114",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 485.03,
+   "da": "stl",
+   "text": "Um to um oh well, I'm",
+   "utterance_id": "U0156"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.115",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 488.56,
+   "da": "inf",
+   "text": "I wrote down the documents uh should be in the project documents folder",
+   "utterance_id": "U0157"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.116",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 491.67,
+   "da": "inf",
+   "text": "if you want to uh discuss it with us.",
+   "utterance_id": "U0158"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.117",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 494.59,
+   "da": "sug",
+   "text": "Um as a little training um I will ask Ruud first to draw uh uh your own animal on a new slide uh with uh a different colour and a different line width than the one uh now selected.",
+   "utterance_id": "U0159"
+  },
+  {
+   "da_id": "TS3011a.D.dialog-act.dharshi.6",
+   "speaker": "D",
+   "participant": "MTD044ME",
+   "role": "ME",
+   "start": 514.35,
+   "da": "off",
+   "text": "Okay.",
+   "utterance_id": "U0160"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.105",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 514.672,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0161"
+  },
+  {
+   "da_id": "TS3011a.D.dialog-act.dharshi.7",
+   "speaker": "D",
+   "participant": "MTD044ME",
+   "role": "ME",
+   "start": 528.18,
+   "da": "oth",
+   "text": "Um green.",
+   "utterance_id": "U0162"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.31",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 537.52,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0163"
+  },
+  {
+   "da_id": "TS3011a.D.dialog-act.dharshi.8",
+   "speaker": "D",
+   "participant": "MTD044ME",
+   "role": "ME",
+   "start": 537.67,
+   "da": "stl",
+   "text": "An animal. Okay. Um",
+   "utterance_id": "U0164"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.11",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 538.59,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0165"
+  },
+  {
+   "da_id": "TS3011a.D.dialog-act.dharshi.9",
+   "speaker": "D",
+   "participant": "MTD044ME",
+   "role": "ME",
+   "start": 552.61,
+   "da": "inf",
+   "text": "Uh a wee rabbit.",
+   "utterance_id": "U0166"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.32",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 553.13,
+   "da": "inf",
+   "text": "It's a bunny.",
+   "utterance_id": "U0167"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.12",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 554.032,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0168"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.118",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 554.86,
+   "da": "inf",
+   "text": "A rabbit.",
+   "utterance_id": "U0169"
+  },
+  {
+   "da_id": "TS3011a.D.dialog-act.dharshi.4",
+   "speaker": "D",
+   "participant": "MTD044ME",
+   "role": "ME",
+   "start": 555.678,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0170"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.13",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 556.02,
+   "da": "ass",
+   "text": "Alright.",
+   "utterance_id": "U0171"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.119",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 556.1,
+   "da": "ass",
+   "text": "Okay, well great.",
+   "utterance_id": "U0172"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.120",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 558.57,
+   "da": "sug",
+   "text": "Um Roo, could you do the same please?",
+   "utterance_id": "U0173"
+  },
+  {
+   "da_id": "TS3011a.D.dialog-act.dharshi.5",
+   "speaker": "D",
+   "participant": "MTD044ME",
+   "role": "ME",
+   "start": 561.52,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0174"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.33",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 561.71,
+   "da": "off",
+   "text": "But of course, Flores.",
+   "utterance_id": "U0175"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.121",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 562.2,
+   "da": "sug",
+   "text": "But a different animal with a different colour and a different line width.",
+   "utterance_id": "U0176"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.34",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 568.68,
+   "da": "oth",
+   "text": "Blank.",
+   "utterance_id": "U0177"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.123",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 569.44,
+   "da": "el.inf",
+   "text": "Sebastian is thinking about the animal.",
+   "utterance_id": "U0178"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.14",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 571.45,
+   "da": "inf",
+   "text": "I'm just uh guessing what should be my favourite animal.",
+   "utterance_id": "U0179"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.124",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 574.34,
+   "da": "ass",
+   "text": "Okay.",
+   "utterance_id": "U0180"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.37",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 574.53,
+   "da": "inf",
+   "text": "Yeah, I'm think about it too.",
+   "utterance_id": "U0181"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.38",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 577.47,
+   "da": "oth",
+   "text": "Format.",
+   "utterance_id": "U0182"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.39",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 603.87,
+   "da": "ass",
+   "text": "Well, it looked more than a bunny than a cat, but it works,",
+   "utterance_id": "U0183"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.15",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 606.341,
+   "da": "off",
+   "text": "Well, I'll give it a try.",
+   "utterance_id": "U0184"
+  },
+  {
+   "da_id": "TS3011a.D.dialog-act.dharshi.10",
+   "speaker": "D",
+   "participant": "MTD044ME",
+   "role": "ME",
+   "start": 606.928,
+   "da": "ass",
+   "text": "Yeah.",
+   "utterance_id": "U0185"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.40",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 607.63,
+   "da": "el.ass",
+   "text": "right?",
+   "utterance_id": "U0186"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.125",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 607.7,
+   "da": "ass",
+   "text": "It it should be a cat.",
+   "utterance_id": "U0187"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.126",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 609.45,
+   "da": "ass",
+   "text": "Okay?",
+   "utterance_id": "U0188"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.35",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 609.904,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0189"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.16",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 629.635,
+   "da": "oth",
+   "text": "Mm.",
+   "utterance_id": "U0190"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.122",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 643.392,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0191"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.127",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 645.64,
+   "da": "inf",
+   "text": "I'm guessing a horse.",
+   "utterance_id": "U0192"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.36",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 647.819,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0193"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.17",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 648.1,
+   "da": "ass",
+   "text": "Very good.",
+   "utterance_id": "U0194"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.41",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 655.2,
+   "da": "be.pos",
+   "text": "With a very small legs.",
+   "utterance_id": "U0195"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.18",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 657.424,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0196"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.128",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 657.696,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0197"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.19",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 661.19,
+   "da": "be.pos",
+   "text": "I was very good in drawing.",
+   "utterance_id": "U0198"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.42",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 662.88,
+   "da": "be.pos",
+   "text": "You should feed that uh that animal.",
+   "utterance_id": "U0199"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.20",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 664.8,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0200"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.129",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 664.941,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0201"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.21",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 674.39,
+   "da": "inf",
+   "text": "Well, I guess you uh get the idea.",
+   "utterance_id": "U0202"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.130",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 678.47,
+   "da": "ass",
+   "text": "Yes, okay.",
+   "utterance_id": "U0203"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.22",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 681.33,
+   "da": "be.pos",
+   "text": "Beautiful.",
+   "utterance_id": "U0204"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.131",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 681.696,
+   "da": "be.pos",
+   "text": "Beautiful.",
+   "utterance_id": "U0205"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.43",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 683.456,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0206"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.132",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 684.81,
+   "da": "inf",
+   "text": "Okay, so um you can use this at any time during the presentation if you want to.",
+   "utterance_id": "U0207"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.133",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 691.09,
+   "da": "el.und",
+   "text": "Um any questions well, just just let me know.",
+   "utterance_id": "U0208"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.136",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 695.24,
+   "da": "stl",
+   "text": "Um okay,",
+   "utterance_id": "U0209"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.134",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 696.06,
+   "da": "inf",
+   "text": "back to our project.",
+   "utterance_id": "U0210"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.135",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 697.74,
+   "da": "stl",
+   "text": "Um",
+   "utterance_id": "U0211"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.137",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 699.35,
+   "da": "inf",
+   "text": "the remote control we are going to develop um will have a selling price of about twenty five Euros.",
+   "utterance_id": "U0212"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.138",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 707.06,
+   "da": "inf",
+   "text": "Uh the profit we are looking for for this product is fifty million Euros,",
+   "utterance_id": "U0213"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.139",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 715.97,
+   "da": "inf",
+   "text": "which is quite a number.",
+   "utterance_id": "U0214"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.23",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 716.845,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0215"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.44",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 717.186,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0216"
+  },
+  {
+   "da_id": "TS3011a.D.dialog-act.dharshi.11",
+   "speaker": "D",
+   "participant": "MTD044ME",
+   "role": "ME",
+   "start": 717.674,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0217"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.140",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 717.68,
+   "da": "stl",
+   "text": "Um",
+   "utterance_id": "U0218"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.141",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 719.02,
+   "da": "inf",
+   "text": "we uh we will focus this internationally,",
+   "utterance_id": "U0219"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.142",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 721.19,
+   "da": "inf",
+   "text": "so the product will be sold um, if there is market uh interest, uh in in more than one country.",
+   "utterance_id": "U0220"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.143",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 729.48,
+   "da": "inf",
+   "text": "And um the production costs should not be more than uh twelve Euro fifty,",
+   "utterance_id": "U0221"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.144",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 734.78,
+   "da": "sug",
+   "text": "so we should keep that in mind by uh w w during the development,",
+   "utterance_id": "U0222"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.145",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 739.97,
+   "da": "stl",
+   "text": "um",
+   "utterance_id": "U0223"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.146",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 740.79,
+   "da": "ass",
+   "text": "because uh, well, those are important numbers.",
+   "utterance_id": "U0224"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.147",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 744.75,
+   "da": "inf",
+   "text": "Um then the discussion,",
+   "utterance_id": "U0225"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.148",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 748.1,
+   "da": "sug",
+   "text": "maybe the time for Sebastian to show his presentation.",
+   "utterance_id": "U0226"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.24",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 750.8,
+   "da": "off",
+   "text": "Yes, um I have some technical uh issues which I would like to present to you uh before we start the discussion,",
+   "utterance_id": "U0227"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.25",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 758.51,
+   "da": "inf",
+   "text": "because uh there might be some uh",
+   "utterance_id": "U0228"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.149",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 761.12,
+   "da": "inf",
+   "text": "Limitations.",
+   "utterance_id": "U0229"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.27",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 761.36,
+   "da": "inf",
+   "text": "influations influences.",
+   "utterance_id": "U0230"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.150",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 763.06,
+   "da": "ass",
+   "text": "Okay.",
+   "utterance_id": "U0231"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.45",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 763.82,
+   "da": "ass",
+   "text": "Okay.",
+   "utterance_id": "U0232"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.26",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 764.11,
+   "da": "el.ass",
+   "text": "Okay?",
+   "utterance_id": "U0233"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.151",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 764.56,
+   "da": "ass",
+   "text": "Okay, great.",
+   "utterance_id": "U0234"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.28",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 787.648,
+   "da": "stl",
+   "text": "Okay.",
+   "utterance_id": "U0235"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.29",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 790.3,
+   "da": "inf",
+   "text": "Um first about my role, role of the Industrial Designer.",
+   "utterance_id": "U0236"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.30",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 794.85,
+   "da": "inf",
+   "text": "I would like to think about uh the implementation of uh of things,",
+   "utterance_id": "U0237"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.31",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 800.79,
+   "da": "inf",
+   "text": "and the technical possibilities and impossibilities.",
+   "utterance_id": "U0238"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.32",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 803.72,
+   "da": "off",
+   "text": "So if someone of you comes up with uh ideas, uh I'll try to translate them in technical functions,",
+   "utterance_id": "U0239"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.33",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 812.03,
+   "da": "inf",
+   "text": "but uh there might be some impossibilities.",
+   "utterance_id": "U0240"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.34",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 815.01,
+   "da": "inf",
+   "text": "So that's one.",
+   "utterance_id": "U0241"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.35",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 816.51,
+   "da": "off",
+   "text": "Uh I also will propose some uh um uh some implementations for that,",
+   "utterance_id": "U0242"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.36",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 824.35,
+   "da": "inf",
+   "text": "but well, these are quite the same.",
+   "utterance_id": "U0243"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.37",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 827.51,
+   "da": "be.pos",
+   "text": "Sorry about that.",
+   "utterance_id": "U0244"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.38",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 829.36,
+   "da": "off",
+   "text": "Um and I also will remind people of some new technical possibilities which are available",
+   "utterance_id": "U0245"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.39",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 835.55,
+   "da": "inf",
+   "text": "and which might be interesting to implement in our product.",
+   "utterance_id": "U0246"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.46",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 838.58,
+   "da": "bck",
+   "text": "Okay.",
+   "utterance_id": "U0247"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.40",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 839.94,
+   "da": "off",
+   "text": "I have some uh initial ideas about some things",
+   "utterance_id": "U0248"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.41",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 843.59,
+   "da": "ass",
+   "text": "um which are maybe nice to take with you in the upcoming uh discussion.",
+   "utterance_id": "U0249"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.42",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 850.49,
+   "da": "inf",
+   "text": "One thing about uh interopera operability.",
+   "utterance_id": "U0250"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.43",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 853.88,
+   "da": "inf",
+   "text": "Um I think a modern uh remote control should uh control a device diverse subset of equipment.",
+   "utterance_id": "U0251"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.44",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 864.5,
+   "da": "inf",
+   "text": "Uh for instance, uh D_V_D_ players, cell phones, video and audio equipment.",
+   "utterance_id": "U0252"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.45",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 869.28,
+   "da": "inf",
+   "text": "So one re uh one remote control for all your equipment.",
+   "utterance_id": "U0253"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.47",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 873.62,
+   "da": "el.inf",
+   "text": "And for a cell phone?",
+   "utterance_id": "U0254"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.46",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 875.41,
+   "da": "inf",
+   "text": "Well, there should be some interoperabi interoperability between them.",
+   "utterance_id": "U0255"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.48",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 878.37,
+   "da": "ass",
+   "text": "Yeah, okay.",
+   "utterance_id": "U0256"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.49",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 880.93,
+   "da": "ass",
+   "text": "Yeah.",
+   "utterance_id": "U0257"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.47",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 881.11,
+   "da": "ass",
+   "text": "I think it could come in handy.",
+   "utterance_id": "U0258"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.48",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 882.9,
+   "da": "sug",
+   "text": "We should discuss that.",
+   "utterance_id": "U0259"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.49",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 884.62,
+   "da": "sug",
+   "text": "Um and we should think about the way how these things uh should communicate with each other.",
+   "utterance_id": "U0260"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.50",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 891.16,
+   "da": "inf",
+   "text": "We're not uh living in the uh nineteen eighties anymore, so infrared is not uh",
+   "utterance_id": "U0261"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.152",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 894.752,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0262"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.51",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 897.75,
+   "da": "inf",
+   "text": "is not really uh hot uh technical stuff anymore.",
+   "utterance_id": "U0263"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.52",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 901.63,
+   "da": "sug",
+   "text": "But you should uh think about the things like uh Bluetooth.",
+   "utterance_id": "U0264"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.50",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 903.08,
+   "da": "fra",
+   "text": "But",
+   "utterance_id": "U0265"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.51",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 904.5,
+   "da": "ass",
+   "text": "Yeah, but the infrared, it's uh, well, a little bit old-fashioned, if you would call it like that.",
+   "utterance_id": "U0266"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.54",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 908.77,
+   "da": "bck",
+   "text": "Mm-hmm.",
+   "utterance_id": "U0267"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.55",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 910.16,
+   "da": "ass",
+   "text": "But it's cost-effective.",
+   "utterance_id": "U0268"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.52",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 910.34,
+   "da": "inf",
+   "text": "But all the T_V_s are uh equipped with infrared, so",
+   "utterance_id": "U0269"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.53",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 912.18,
+   "da": "bck",
+   "text": "Yes.",
+   "utterance_id": "U0270"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.56",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 914.2,
+   "da": "ass",
+   "text": "Mm-hmm. Well, not all, not all.",
+   "utterance_id": "U0271"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.53",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 915.25,
+   "da": "fra",
+   "text": "y you you can",
+   "utterance_id": "U0272"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.57",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 917.12,
+   "da": "ass",
+   "text": "So that's the point.",
+   "utterance_id": "U0273"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.54",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 917.54,
+   "da": "ass",
+   "text": "Most of them.",
+   "utterance_id": "U0274"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.58",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 918.36,
+   "da": "fra",
+   "text": "So",
+   "utterance_id": "U0275"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.55",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 918.66,
+   "da": "stl",
+   "text": "Or you shou sh use a",
+   "utterance_id": "U0276"
+  },
+  {
+   "da_id": "TS3011a.D.dialog-act.dharshi.12",
+   "speaker": "D",
+   "participant": "MTD044ME",
+   "role": "ME",
+   "start": 918.666,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0277"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.56",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 919.83,
+   "da": "sug",
+   "text": "you should equip infrared and Bluetooth together in one remote.",
+   "utterance_id": "U0278"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.59",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 922.41,
+   "da": "ass",
+   "text": "Maybe,",
+   "utterance_id": "U0279"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.60",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 923.21,
+   "da": "sug",
+   "text": "but that's uh something we should discuss",
+   "utterance_id": "U0280"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.57",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 925.36,
+   "da": "bck",
+   "text": "Yeah.",
+   "utterance_id": "U0281"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.61",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 925.42,
+   "da": "sug",
+   "text": "and uh about every everybody should think about it.",
+   "utterance_id": "U0282"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.62",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 929.29,
+   "da": "inf",
+   "text": "So that's just my role,",
+   "utterance_id": "U0283"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.63",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 930.48,
+   "da": "off",
+   "text": "I'll just uh give you uh everybody some technical input,",
+   "utterance_id": "U0284"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.64",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 933.79,
+   "da": "sug",
+   "text": "and I think now the time is to have a little discussion about what uh the product should be and how it should look,",
+   "utterance_id": "U0285"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.153",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 940.42,
+   "da": "bck",
+   "text": "Yeah.",
+   "utterance_id": "U0286"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.65",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 940.45,
+   "da": "sug",
+   "text": "but take these things into account when you start the discussion.",
+   "utterance_id": "U0287"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.154",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 944.44,
+   "da": "ass",
+   "text": "Okay,",
+   "utterance_id": "U0288"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.155",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 944.73,
+   "da": "inf",
+   "text": "so the the main por uh the main points you are uh telling us are focus on the inter uh operability,",
+   "utterance_id": "U0289"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.66",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 952.07,
+   "da": "ass",
+   "text": "Yes,",
+   "utterance_id": "U0290"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.67",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 952.57,
+   "da": "inf",
+   "text": "so one thing uh one remote control should uh control one or more uh pieces of equipment,",
+   "utterance_id": "U0291"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.156",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 952.67,
+   "da": "fra",
+   "text": "and",
+   "utterance_id": "U0292"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.157",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 958.47,
+   "da": "ass",
+   "text": "Okay,",
+   "utterance_id": "U0293"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.158",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 959.13,
+   "da": "fra",
+   "text": "and and uh",
+   "utterance_id": "U0294"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.68",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 959.2,
+   "da": "inf",
+   "text": "and the way of communicating with these equipments.",
+   "utterance_id": "U0295"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.159",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 961.78,
+   "da": "ass",
+   "text": "Okay. Okay, good.",
+   "utterance_id": "U0296"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.69",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 963.98,
+   "da": "ass",
+   "text": "Okay.",
+   "utterance_id": "U0297"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.160",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 964.55,
+   "da": "stl",
+   "text": "Um",
+   "utterance_id": "U0298"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.161",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 965.46,
+   "da": "el.inf",
+   "text": "that was your presentation?",
+   "utterance_id": "U0299"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.70",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 966.63,
+   "da": "inf",
+   "text": "That's it.",
+   "utterance_id": "U0300"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.162",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 967.07,
+   "da": "ass",
+   "text": "Okay, okay.",
+   "utterance_id": "U0301"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.166",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 969.27,
+   "da": "stl",
+   "text": "Um okay. Great. Um",
+   "utterance_id": "U0302"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.167",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 975.84,
+   "da": "off",
+   "text": "I'll go back to my own presentation.",
+   "utterance_id": "U0303"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.168",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 978.3,
+   "da": "stl",
+   "text": "Um",
+   "utterance_id": "U0304"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.169",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 984.92,
+   "da": "stl",
+   "text": "Mm. Okay.",
+   "utterance_id": "U0305"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.170",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 986.77,
+   "da": "sug",
+   "text": "Um I I do think it's time now to to discuss uh mm some things.",
+   "utterance_id": "U0306"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.71",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 987.263,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0307"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.171",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 992.96,
+   "da": "inf",
+   "text": "Um Sebastian told us a few things about the technical implemen uh implications.",
+   "utterance_id": "U0308"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.172",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 998.75,
+   "da": "inf",
+   "text": "Um there are other things like um how to make it trendy,",
+   "utterance_id": "U0309"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.173",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1004.51,
+   "da": "inf",
+   "text": "which is I think uh um most uh Ru uh Ruud's uh role.",
+   "utterance_id": "U0310"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.174",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1011.53,
+   "da": "inf",
+   "text": "Um the way how it should be controlled by the user,",
+   "utterance_id": "U0311"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.175",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1015.95,
+   "da": "inf",
+   "text": "which is uh Roo uh r uh during this part.",
+   "utterance_id": "U0312"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.58",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1020.41,
+   "da": "bck",
+   "text": "Mm-hmm.",
+   "utterance_id": "U0313"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.176",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1020.78,
+   "da": "sug",
+   "text": "Um so let's start with you.",
+   "utterance_id": "U0314"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.177",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1022.8,
+   "da": "el.sug",
+   "text": "H how do you think the remote should um function for the user?",
+   "utterance_id": "U0315"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.59",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1027.14,
+   "da": "inf",
+   "text": "Well, I had a few uh things in mind.",
+   "utterance_id": "U0316"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.60",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1032.15,
+   "da": "inf",
+   "text": "Um well, the interoperability, just like uh Sebastian said,",
+   "utterance_id": "U0317"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.61",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1037.7,
+   "da": "inf",
+   "text": "um the remote should work on different T_V_s or even different",
+   "utterance_id": "U0318"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.62",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1042.13,
+   "da": "stl",
+   "text": "uh um",
+   "utterance_id": "U0319"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.63",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1045.6,
+   "da": "el.inf",
+   "text": "Yeah uh, what is it,",
+   "utterance_id": "U0320"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.64",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1047.1,
+   "da": "inf",
+   "text": "devices?",
+   "utterance_id": "U0321"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.178",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1047.82,
+   "da": "ass",
+   "text": "Yep.",
+   "utterance_id": "U0322"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.65",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1049.353,
+   "da": "stl",
+   "text": "Um so i i",
+   "utterance_id": "U0323"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.66",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1051.36,
+   "da": "inf",
+   "text": "I think it's a universal remote control for customers to buy just new in uh a store.",
+   "utterance_id": "U0324"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.72",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1057.03,
+   "da": "ass",
+   "text": "Yes, I think it should be something like that.",
+   "utterance_id": "U0325"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.67",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1057.93,
+   "da": "inf",
+   "text": "It's not for uh for uh for uh Philips or whatever to buy our remote for their own product,",
+   "utterance_id": "U0326"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.68",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1066.74,
+   "da": "el.inf",
+   "text": "right?",
+   "utterance_id": "U0327"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.179",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1067.08,
+   "da": "ass",
+   "text": "Okay, so we're we're going business to consumer,",
+   "utterance_id": "U0328"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.181",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1069.56,
+   "da": "fra",
+   "text": "not we're we're it's not a",
+   "utterance_id": "U0329"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.69",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1070.97,
+   "da": "inf",
+   "text": "Yeah, I do I don't know that.",
+   "utterance_id": "U0330"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.70",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1072.23,
+   "da": "stl",
+   "text": "It's no I have uh",
+   "utterance_id": "U0331"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.73",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1073.33,
+   "da": "el.inf",
+   "text": "We're not developing this product for a specific vendor, are we?",
+   "utterance_id": "U0332"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.71",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1073.36,
+   "da": "inf",
+   "text": "don't have the information for it.",
+   "utterance_id": "U0333"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.182",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1076.12,
+   "da": "inf",
+   "text": "No. No.",
+   "utterance_id": "U0334"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.74",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1076.59,
+   "da": "ass",
+   "text": "No,",
+   "utterance_id": "U0335"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.75",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1077.01,
+   "da": "inf",
+   "text": "we're just developing this product, and we want to sell it to a very broad uh public,",
+   "utterance_id": "U0336"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.72",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1077.1,
+   "da": "ass",
+   "text": "No, okay.",
+   "utterance_id": "U0337"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.76",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1081.66,
+   "da": "inf",
+   "text": "so it should fit to every device.",
+   "utterance_id": "U0338"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.73",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1082.37,
+   "da": "bck",
+   "text": "Yeah.",
+   "utterance_id": "U0339"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.183",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1082.38,
+   "da": "bck",
+   "text": "Yeah.",
+   "utterance_id": "U0340"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.184",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1084.09,
+   "da": "el.ass",
+   "text": "Uh Ruud, y do you agree?",
+   "utterance_id": "U0341"
+  },
+  {
+   "da_id": "TS3011a.D.dialog-act.dharshi.13",
+   "speaker": "D",
+   "participant": "MTD044ME",
+   "role": "ME",
+   "start": 1085.38,
+   "da": "ass",
+   "text": "Yeah, I think I think they're right, yeah.",
+   "utterance_id": "U0342"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.185",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1086.75,
+   "da": "ass",
+   "text": "Okay. Okay.",
+   "utterance_id": "U0343"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.74",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1087.355,
+   "da": "stl",
+   "text": "Um",
+   "utterance_id": "U0344"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.75",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1091.52,
+   "da": "inf",
+   "text": "Well, the techni fu technical function uh what you said is just by pressing the button you should change the state of the T_V_.",
+   "utterance_id": "U0345"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.76",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1099.49,
+   "da": "inf",
+   "text": "That's just the basic f technical function.",
+   "utterance_id": "U0346"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.186",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1102.34,
+   "da": "bck",
+   "text": "Yeah.",
+   "utterance_id": "U0347"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.77",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1102.63,
+   "da": "inf",
+   "text": "So that was my really my part for uh this session.",
+   "utterance_id": "U0348"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.78",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1105.88,
+   "da": "stl",
+   "text": "Um",
+   "utterance_id": "U0349"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.187",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1107.27,
+   "da": "el.inf",
+   "text": "So is that ease of use or uh is that more like um",
+   "utterance_id": "U0350"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.78",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1107.71,
+   "da": "bck",
+   "text": "Yeah.",
+   "utterance_id": "U0351"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.77",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1110.247,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0352"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.79",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1110.95,
+   "da": "inf",
+   "text": "Well, that's just the fu the technical function is pure what should the remote control do,",
+   "utterance_id": "U0353"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.80",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1116.43,
+   "da": "inf",
+   "text": "wh what is his task uh as an uh as an uh device.",
+   "utterance_id": "U0354"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.79",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1118.83,
+   "da": "bck",
+   "text": "Mm-hmm.",
+   "utterance_id": "U0355"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.81",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1122.41,
+   "da": "inf",
+   "text": "It just should change the T_V_'s state.",
+   "utterance_id": "U0356"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.188",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1124.81,
+   "da": "bck",
+   "text": "Okay.",
+   "utterance_id": "U0357"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.82",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1125.59,
+   "da": "inf",
+   "text": "So that's it.",
+   "utterance_id": "U0358"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.83",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1127.32,
+   "da": "fra",
+   "text": "Um but furthermore",
+   "utterance_id": "U0359"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.80",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1128.2,
+   "da": "el.inf",
+   "text": "And you you see uh the buttons as a as a means of doing this?",
+   "utterance_id": "U0360"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.84",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1132.03,
+   "da": "inf",
+   "text": "Yeah. Yeah, with buttons.",
+   "utterance_id": "U0361"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.81",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1132.04,
+   "da": "el.inf",
+   "text": "Or are there any o other controls?",
+   "utterance_id": "U0362"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.82",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1134.66,
+   "da": "fra",
+   "text": "Are there only any other cont",
+   "utterance_id": "U0363"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.85",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1134.86,
+   "da": "inf",
+   "text": "Yeah, or maybe you want a touch-screen or",
+   "utterance_id": "U0364"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.83",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1137.57,
+   "da": "stl",
+   "text": "Well,",
+   "utterance_id": "U0365"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.87",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1138.47,
+   "da": "fra",
+   "text": "But",
+   "utterance_id": "U0366"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.84",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1138.89,
+   "da": "inf",
+   "text": "I I've seen these remote controls with uh this little stick uh which you can move forward, sidewords.",
+   "utterance_id": "U0367"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.86",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1143.99,
+   "da": "bck",
+   "text": "Yeah.",
+   "utterance_id": "U0368"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.189",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1145.08,
+   "da": "bck",
+   "text": "Uh-huh.",
+   "utterance_id": "U0369"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.85",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1145.15,
+   "da": "inf",
+   "text": "You know these things.",
+   "utterance_id": "U0370"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.86",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1146.35,
+   "da": "inf",
+   "text": "And um it's very easy for a user to to switch",
+   "utterance_id": "U0371"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.88",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1147.62,
+   "da": "ass",
+   "text": "They're very vu vulnerable.",
+   "utterance_id": "U0372"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.87",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1149.71,
+   "da": "ass",
+   "text": "w yes,",
+   "utterance_id": "U0373"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.89",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1150.45,
+   "da": "ass",
+   "text": "Yeah.",
+   "utterance_id": "U0374"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.88",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1150.62,
+   "da": "inf",
+   "text": "to to switch b uh between uh channels",
+   "utterance_id": "U0375"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.89",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1152.88,
+   "da": "inf",
+   "text": "or uh change uh between tracks on a on a C_D_,",
+   "utterance_id": "U0376"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.90",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1156.04,
+   "da": "inf",
+   "text": "on on a chapters, you know, on a D_V_D_ player.",
+   "utterance_id": "U0377"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.91",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1159.35,
+   "da": "ass",
+   "text": "So maybe that's an idea,",
+   "utterance_id": "U0378"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.92",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1160.87,
+   "da": "ass",
+   "text": "I don't know.",
+   "utterance_id": "U0379"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.90",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1161.1,
+   "da": "ass",
+   "text": "Yeah.",
+   "utterance_id": "U0380"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.91",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1162.01,
+   "da": "inf",
+   "text": "And for other user interface I had um, well, it's more industrial thing.",
+   "utterance_id": "U0381"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.92",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1167.05,
+   "da": "inf",
+   "text": "Uh point at a T_V_, I think it's it's quite disturbing when you always have to point directly to the T_V_,",
+   "utterance_id": "U0382"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.93",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1172.2,
+   "da": "bck",
+   "text": "Mm-hmm.",
+   "utterance_id": "U0383"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.94",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1173.6,
+   "da": "sug",
+   "text": "so you must point everywhere,",
+   "utterance_id": "U0384"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.95",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1176.84,
+   "da": "fra",
+   "text": "so maybe infrared is",
+   "utterance_id": "U0385"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.94",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1177.17,
+   "da": "bck",
+   "text": "Okay.",
+   "utterance_id": "U0386"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.190",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1178.29,
+   "da": "sug",
+   "text": "Maybe not even pointed.",
+   "utterance_id": "U0387"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.96",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1179.89,
+   "da": "ass",
+   "text": "Yeah, just don't even point it,",
+   "utterance_id": "U0388"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.191",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1180.34,
+   "da": "ass",
+   "text": "Yeah.",
+   "utterance_id": "U0389"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.97",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1181.59,
+   "da": "sug",
+   "text": "so in that case infrared should uh maybe uh be restriction to that.",
+   "utterance_id": "U0390"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.95",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1186.0,
+   "da": "bck",
+   "text": "Mm-hmm.",
+   "utterance_id": "U0391"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.192",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1186.47,
+   "da": "bck",
+   "text": "Okay",
+   "utterance_id": "U0392"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.96",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1186.96,
+   "da": "stl",
+   "text": "Uh is that uh",
+   "utterance_id": "U0393"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.193",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1187.03,
+   "da": "fra",
+   "text": "Uh",
+   "utterance_id": "U0394"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.97",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1187.99,
+   "da": "el.inf",
+   "text": "are there restriction for the range, the operating range too?",
+   "utterance_id": "U0395"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.98",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1191.26,
+   "da": "el.inf",
+   "text": "So when you're not able to point at the device um the range is very limited.",
+   "utterance_id": "U0396"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.98",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1195.16,
+   "da": "ass",
+   "text": "Yeah, if you g if you go to radio or or yeah.",
+   "utterance_id": "U0397"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.99",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1198.17,
+   "da": "inf",
+   "text": "For T_V_, you're always in in the neighbourhood of a T_V_,",
+   "utterance_id": "U0398"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.100",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1200.45,
+   "da": "ass",
+   "text": "so I don't think think the range should be a problem to that,",
+   "utterance_id": "U0399"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.99",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1203.67,
+   "da": "bck",
+   "text": "Mm-hmm.",
+   "utterance_id": "U0400"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.100",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1204.37,
+   "da": "bck",
+   "text": "Mm-hmm.",
+   "utterance_id": "U0401"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.101",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1204.64,
+   "da": "ass",
+   "text": "but if you want to uh get it working with a radio, and you're in outside your garden with just one uh speaker, then maybe the range should be uh",
+   "utterance_id": "U0402"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.101",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1212.51,
+   "da": "bck",
+   "text": "Mm-hmm.",
+   "utterance_id": "U0403"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.102",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1215.86,
+   "da": "stl",
+   "text": "Okay.",
+   "utterance_id": "U0404"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.195",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1216.02,
+   "da": "inf",
+   "text": "Okay, gentlemen, um uh just a reminder, we d we have five minutes left for this meeting",
+   "utterance_id": "U0405"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.102",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1216.38,
+   "da": "fra",
+   "text": "But",
+   "utterance_id": "U0406"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.103",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1220.43,
+   "da": "bck",
+   "text": "Okay.",
+   "utterance_id": "U0407"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.103",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1220.67,
+   "da": "bck",
+   "text": "Yeah.",
+   "utterance_id": "U0408"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.196",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1221.56,
+   "da": "stl",
+   "text": "um",
+   "utterance_id": "U0409"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.104",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1222.45,
+   "da": "off",
+   "text": "Two more things.",
+   "utterance_id": "U0410"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.197",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1223.38,
+   "da": "ass",
+   "text": "okay.",
+   "utterance_id": "U0411"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.105",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1223.73,
+   "da": "stl",
+   "text": "Um",
+   "utterance_id": "U0412"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.106",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1225.63,
+   "da": "stl",
+   "text": "You should able to feel the buttons without uh it mis um",
+   "utterance_id": "U0413"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.107",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1231.41,
+   "da": "inf",
+   "text": "you have to know what you do without looking at the buttons,",
+   "utterance_id": "U0414"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.108",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1235.31,
+   "da": "sug",
+   "text": "so it should be as user interface um for feeling should be uh good to understand.",
+   "utterance_id": "U0415"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.109",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1243.94,
+   "da": "sug",
+   "text": "You must feel the buttons for volume or whatever, I think.",
+   "utterance_id": "U0416"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.198",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1244.04,
+   "da": "ass",
+   "text": "Okay, s yeah.",
+   "utterance_id": "U0417"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.199",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1248.64,
+   "da": "ass",
+   "text": "Yeah.",
+   "utterance_id": "U0418"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.110",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1248.83,
+   "da": "inf",
+   "text": "And of course you don't always know where all buttons are,",
+   "utterance_id": "U0419"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.111",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1252.37,
+   "da": "sug",
+   "text": "so it should be visible al um in dark too.",
+   "utterance_id": "U0420"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.112",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1256.22,
+   "da": "fra",
+   "text": "So when it's dark",
+   "utterance_id": "U0421"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.200",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1256.52,
+   "da": "ass",
+   "text": "Okay.",
+   "utterance_id": "U0422"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.113",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1258.91,
+   "da": "inf",
+   "text": "Those are two really uh user interface",
+   "utterance_id": "U0423"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.201",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1259.248,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0424"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.202",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1261.62,
+   "da": "off",
+   "text": "Uh I'll write down glow in the dark.",
+   "utterance_id": "U0425"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.104",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1263.568,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0426"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.114",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1263.78,
+   "da": "ass",
+   "text": "Yeah. That's perfect.",
+   "utterance_id": "U0427"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.203",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1264.17,
+   "da": "fra",
+   "text": "Is tha",
+   "utterance_id": "U0428"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.105",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1265.46,
+   "da": "ass",
+   "text": "Okay.",
+   "utterance_id": "U0429"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.204",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1265.6,
+   "da": "ass",
+   "text": "Okay.",
+   "utterance_id": "U0430"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.205",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1266.62,
+   "da": "sug",
+   "text": "Okay, um uh I just want to hear uh Ruud's um input for this meeting.",
+   "utterance_id": "U0431"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.106",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1266.72,
+   "da": "fra",
+   "text": "Do do you",
+   "utterance_id": "U0432"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.206",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1272.21,
+   "da": "el.inf",
+   "text": "Um do you have anything already w um ab idea about how the market uh will respond to the such a product?",
+   "utterance_id": "U0433"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.207",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1279.15,
+   "da": "el.sug",
+   "text": "Or what we should take um in account when developing such a product?",
+   "utterance_id": "U0434"
+  },
+  {
+   "da_id": "TS3011a.D.dialog-act.dharshi.14",
+   "speaker": "D",
+   "participant": "MTD044ME",
+   "role": "ME",
+   "start": 1283.22,
+   "da": "inf",
+   "text": "Uh I think most most things have already been said,",
+   "utterance_id": "U0435"
+  },
+  {
+   "da_id": "TS3011a.D.dialog-act.dharshi.15",
+   "speaker": "D",
+   "participant": "MTD044ME",
+   "role": "ME",
+   "start": 1285.87,
+   "da": "inf",
+   "text": "like uh control multiple devices.",
+   "utterance_id": "U0436"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.208",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1288.48,
+   "da": "bck",
+   "text": "Mm-hmm.",
+   "utterance_id": "U0437"
+  },
+  {
+   "da_id": "TS3011a.D.dialog-act.dharshi.16",
+   "speaker": "D",
+   "participant": "MTD044ME",
+   "role": "ME",
+   "start": 1291.0,
+   "da": "inf",
+   "text": "And uh, yeah, infrared might be an issue.",
+   "utterance_id": "U0438"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.209",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1294.07,
+   "da": "el.inf",
+   "text": "Because?",
+   "utterance_id": "U0439"
+  },
+  {
+   "da_id": "TS3011a.D.dialog-act.dharshi.17",
+   "speaker": "D",
+   "participant": "MTD044ME",
+   "role": "ME",
+   "start": 1295.57,
+   "da": "stl",
+   "text": "Uh well, he said about n abo",
+   "utterance_id": "U0440"
+  },
+  {
+   "da_id": "TS3011a.D.dialog-act.dharshi.18",
+   "speaker": "D",
+   "participant": "MTD044ME",
+   "role": "ME",
+   "start": 1297.16,
+   "da": "inf",
+   "text": "what he said about pointing.",
+   "utterance_id": "U0441"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.210",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1298.63,
+   "da": "bck",
+   "text": "Mm-hmm.",
+   "utterance_id": "U0442"
+  },
+  {
+   "da_id": "TS3011a.D.dialog-act.dharshi.19",
+   "speaker": "D",
+   "participant": "MTD044ME",
+   "role": "ME",
+   "start": 1299.45,
+   "da": "inf",
+   "text": "But uh lots of devices already use infrared.",
+   "utterance_id": "U0443"
+  },
+  {
+   "da_id": "TS3011a.D.dialog-act.dharshi.20",
+   "speaker": "D",
+   "participant": "MTD044ME",
+   "role": "ME",
+   "start": 1302.45,
+   "da": "sug",
+   "text": "So",
+   "utterance_id": "U0444"
+  },
+  {
+   "da_id": "TS3011a.D.dialog-act.dharshi.21",
+   "speaker": "D",
+   "participant": "MTD044ME",
+   "role": "ME",
+   "start": 1304.13,
+   "da": "sug",
+   "text": "we'll probably have to implement that.",
+   "utterance_id": "U0445"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.211",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1305.94,
+   "da": "ass",
+   "text": "Okay.",
+   "utterance_id": "U0446"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.212",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1308.92,
+   "da": "stl",
+   "text": "Okay.",
+   "utterance_id": "U0447"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.213",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1317.95,
+   "da": "el.sug",
+   "text": "Okay, Sebastian, did you have any other ideas?",
+   "utterance_id": "U0448"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.107",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1320.56,
+   "da": "inf",
+   "text": "Um well yes, I had, uh about three minutes ago,",
+   "utterance_id": "U0449"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.108",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1324.25,
+   "da": "inf",
+   "text": "but I've seem to forget them forgot them.",
+   "utterance_id": "U0450"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.214",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1324.624,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0451"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.115",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1324.71,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0452"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.109",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1327.36,
+   "da": "stl",
+   "text": "Um",
+   "utterance_id": "U0453"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.110",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1327.89,
+   "da": "inf",
+   "text": "oh yes, I remember.",
+   "utterance_id": "U0454"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.111",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1329.36,
+   "da": "inf",
+   "text": "Um you said something about visibility in the dark.",
+   "utterance_id": "U0455"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.112",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1332.07,
+   "da": "stl",
+   "text": "Um",
+   "utterance_id": "U0456"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.116",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1332.4,
+   "da": "ass",
+   "text": "Yeah.",
+   "utterance_id": "U0457"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.113",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1334.18,
+   "da": "sug",
+   "text": "uh would it be nice for a user to have display on this uh remote control, on which you can see functions?",
+   "utterance_id": "U0458"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.114",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1343.24,
+   "da": "inf",
+   "text": "Which makes it easier to operate it.",
+   "utterance_id": "U0459"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.117",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1344.64,
+   "da": "ass",
+   "text": "Yeah. Well, maybe I um",
+   "utterance_id": "U0460"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.118",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1347.74,
+   "da": "sug",
+   "text": "but it it can be quite simple,",
+   "utterance_id": "U0461"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.115",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1347.84,
+   "da": "ass",
+   "text": "I I don't know.",
+   "utterance_id": "U0462"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.119",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1349.13,
+   "da": "sug",
+   "text": "you can just have white buttons with a black mark on it.",
+   "utterance_id": "U0463"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.116",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1350.72,
+   "da": "bck",
+   "text": "Mm-hmm.",
+   "utterance_id": "U0464"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.117",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1352.27,
+   "da": "bck",
+   "text": "Okay.",
+   "utterance_id": "U0465"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.120",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1352.99,
+   "da": "sug",
+   "text": "The uh the the digits in black.",
+   "utterance_id": "U0466"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.118",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1354.79,
+   "da": "bck",
+   "text": "Mm-hmm.",
+   "utterance_id": "U0467"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.121",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1355.36,
+   "da": "inf",
+   "text": "Uh then it's already visible in dark.",
+   "utterance_id": "U0468"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.119",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1357.87,
+   "da": "ass",
+   "text": "Okay.",
+   "utterance_id": "U0469"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.122",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1358.03,
+   "da": "inf",
+   "text": "So it it don't have to be a lightning or or a fancy",
+   "utterance_id": "U0470"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.215",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1360.304,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0471"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.123",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1361.42,
+   "da": "inf",
+   "text": "well, it can be for design, of course.",
+   "utterance_id": "U0472"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.120",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1361.47,
+   "da": "bck",
+   "text": "Okay.",
+   "utterance_id": "U0473"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.216",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1361.95,
+   "da": "bck",
+   "text": "Okay.",
+   "utterance_id": "U0474"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.217",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1362.41,
+   "da": "ass",
+   "text": "Yeah, yeah, okay,",
+   "utterance_id": "U0475"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.218",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1363.5,
+   "da": "inf",
+   "text": "because because we wa we want to develop a trendy product.",
+   "utterance_id": "U0476"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.121",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1366.6,
+   "da": "ass",
+   "text": "Yes, but there's a cost limitation too.",
+   "utterance_id": "U0477"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.219",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1367.06,
+   "da": "fra",
+   "text": "So",
+   "utterance_id": "U0478"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.122",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1368.9,
+   "da": "fra",
+   "text": "Well, that's more",
+   "utterance_id": "U0479"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.220",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1369.13,
+   "da": "ass",
+   "text": "Yeah,",
+   "utterance_id": "U0480"
+  },
+  {
+   "da_id": "TS3011a.D.dialog-act.dharshi.22",
+   "speaker": "D",
+   "participant": "MTD044ME",
+   "role": "ME",
+   "start": 1369.48,
+   "da": "ass",
+   "text": "Yeah.",
+   "utterance_id": "U0481"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.221",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1369.72,
+   "da": "inf",
+   "text": "twelve Euro fifty, yeah.",
+   "utterance_id": "U0482"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.123",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1370.99,
+   "da": "ass",
+   "text": "So that's a big problem, I think.",
+   "utterance_id": "U0483"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.124",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1373.92,
+   "da": "inf",
+   "text": "I think the the financial part of this project uh implicates that it's not going to be a high high-end product.",
+   "utterance_id": "U0484"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.125",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1382.07,
+   "da": "inf",
+   "text": "The cost price is very low.",
+   "utterance_id": "U0485"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.222",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1382.09,
+   "da": "ass",
+   "text": "Okay.",
+   "utterance_id": "U0486"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.126",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1384.59,
+   "da": "stl",
+   "text": "Um",
+   "utterance_id": "U0487"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.124",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1384.9,
+   "da": "off",
+   "text": "Just remind something.",
+   "utterance_id": "U0488"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.125",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1387.16,
+   "da": "sug",
+   "text": "The digits of uh the the painting on the buttons should not fade.",
+   "utterance_id": "U0489"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.223",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1391.12,
+   "da": "ass",
+   "text": "Okay, okay.",
+   "utterance_id": "U0490"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.127",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1391.31,
+   "da": "ass",
+   "text": "Okay. Very good point. Yeah.",
+   "utterance_id": "U0491"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.126",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1391.51,
+   "da": "fra",
+   "text": "You have a m uh",
+   "utterance_id": "U0492"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.128",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1393.6,
+   "da": "inf",
+   "text": "Always have s the soft buttons, always uh clear the the the paint on it.",
+   "utterance_id": "U0493"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.129",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1400.07,
+   "da": "inf",
+   "text": "The marks.",
+   "utterance_id": "U0494"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.128",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1400.24,
+   "da": "bck",
+   "text": "Okay.",
+   "utterance_id": "U0495"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.224",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1402.72,
+   "da": "stl",
+   "text": "Okay, um",
+   "utterance_id": "U0496"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.225",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1403.6,
+   "da": "off",
+   "text": "I ha I have one point f um which which comes in mind now.",
+   "utterance_id": "U0497"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.226",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1408.08,
+   "da": "sug",
+   "text": "Um uh d I think the device should either be rechargeable very easily",
+   "utterance_id": "U0498"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.129",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1414.61,
+   "da": "ass",
+   "text": "Mm-hmm. Okay.",
+   "utterance_id": "U0499"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.227",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1416.19,
+   "da": "sug",
+   "text": "um or it should not consume too much um power.",
+   "utterance_id": "U0500"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.228",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1420.86,
+   "da": "inf",
+   "text": "Because it's very annoying if you need to change the batteries every s uh uh every other week.",
+   "utterance_id": "U0501"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.130",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1426.29,
+   "da": "ass",
+   "text": "Yeah.",
+   "utterance_id": "U0502"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.130",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1426.3,
+   "da": "ass",
+   "text": "Okay.",
+   "utterance_id": "U0503"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.229",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1427.344,
+   "da": "stl",
+   "text": "So um",
+   "utterance_id": "U0504"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.230",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1429.76,
+   "da": "sug",
+   "text": "maybe we could um for example uh only light the buttons that are um uh applicable at that moment or",
+   "utterance_id": "U0505"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.131",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1432.85,
+   "da": "fra",
+   "text": "But um",
+   "utterance_id": "U0506"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.132",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1435.69,
+   "da": "ass",
+   "text": "Necessary, yeah.",
+   "utterance_id": "U0507"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.231",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1438.31,
+   "da": "ass",
+   "text": "yeah.",
+   "utterance_id": "U0508"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.232",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1438.92,
+   "da": "ass",
+   "text": "I dunno,",
+   "utterance_id": "U0509"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.233",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1439.32,
+   "da": "stl",
+   "text": "it's uh",
+   "utterance_id": "U0510"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.234",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1440.38,
+   "da": "inf",
+   "text": "that's more Sebastian's uh um",
+   "utterance_id": "U0511"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.133",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1441.37,
+   "da": "ass",
+   "text": "Yeah.",
+   "utterance_id": "U0512"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.132",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1442.21,
+   "da": "stl",
+   "text": "Hmm.",
+   "utterance_id": "U0513"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.134",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1442.29,
+   "da": "ass",
+   "text": "But then Bluetooth uh might be problem.",
+   "utterance_id": "U0514"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.135",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1445.18,
+   "da": "inf",
+   "text": "'Cause I think Bluetooth uh",
+   "utterance_id": "U0515"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.131",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1446.469,
+   "da": "inf",
+   "text": "It's use uh a lot of uh",
+   "utterance_id": "U0516"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.136",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1447.98,
+   "da": "ass",
+   "text": "Yeah,",
+   "utterance_id": "U0517"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.235",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1448.34,
+   "da": "el.inf",
+   "text": "Well does it?",
+   "utterance_id": "U0518"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.133",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1448.36,
+   "da": "stl",
+   "text": "well",
+   "utterance_id": "U0519"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.137",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1448.55,
+   "da": "inf",
+   "text": "I know it from the cell phone.",
+   "utterance_id": "U0520"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.236",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1449.18,
+   "da": "ass",
+   "text": "I'm not sure.",
+   "utterance_id": "U0521"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.134",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1449.86,
+   "da": "inf",
+   "text": "Well, cell phones have uh integrated Bluetooth also and, well, it's it seems to work uh quite okay.",
+   "utterance_id": "U0522"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.237",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1449.97,
+   "da": "stl",
+   "text": "Uh",
+   "utterance_id": "U0523"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.238",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1455.56,
+   "da": "bck",
+   "text": "Yeah.",
+   "utterance_id": "U0524"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.135",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1455.84,
+   "da": "inf",
+   "text": "So uh technically it will be possible.",
+   "utterance_id": "U0525"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.138",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1456.37,
+   "da": "inf",
+   "text": "But you can't you can't use Bluetooth all the time, twenty four hours a day.",
+   "utterance_id": "U0526"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.136",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1460.36,
+   "da": "ass",
+   "text": "No, you cannot.",
+   "utterance_id": "U0527"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.239",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1460.42,
+   "da": "inf",
+   "text": "Okay. Gentlemen, I'm afraid we do not have any more time.",
+   "utterance_id": "U0528"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.139",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1460.8,
+   "da": "fra",
+   "text": "Does it",
+   "utterance_id": "U0529"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.140",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1462.256,
+   "da": "el.inf",
+   "text": "It's over?",
+   "utterance_id": "U0530"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.137",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1462.49,
+   "da": "bck",
+   "text": "Okay.",
+   "utterance_id": "U0531"
+  },
+  {
+   "da_id": "TS3011a.D.dialog-act.dharshi.23",
+   "speaker": "D",
+   "participant": "MTD044ME",
+   "role": "ME",
+   "start": 1463.071,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0532"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.240",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1465.27,
+   "da": "stl",
+   "text": "Um",
+   "utterance_id": "U0533"
+  },
+  {
+   "da_id": "TS3011a.C.dialog-act.dharshi.138",
+   "speaker": "C",
+   "participant": "MTD042ID",
+   "role": "ID",
+   "start": 1465.41,
+   "da": "bck",
+   "text": "Okay.",
+   "utterance_id": "U0534"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.241",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1467.456,
+   "da": "sug",
+   "text": "so we will go back to our own uh work.",
+   "utterance_id": "U0535"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.242",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1471.65,
+   "da": "inf",
+   "text": "Um next meeting starts in thirty minutes",
+   "utterance_id": "U0536"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.243",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1475.32,
+   "da": "inf",
+   "text": "and um, well, you know your o your individual actions",
+   "utterance_id": "U0537"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.244",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1478.68,
+   "da": "inf",
+   "text": "or your personal coach will probably email you about th it.",
+   "utterance_id": "U0538"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.245",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1482.07,
+   "da": "stl",
+   "text": "Um so",
+   "utterance_id": "U0539"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.246",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1484.88,
+   "da": "inf",
+   "text": "this was it.",
+   "utterance_id": "U0540"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.141",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1485.52,
+   "da": "ass",
+   "text": "Okay.",
+   "utterance_id": "U0541"
+  },
+  {
+   "da_id": "TS3011a.A.dialog-act.dharshi.247",
+   "speaker": "A",
+   "participant": "MTD041PM",
+   "role": "PM",
+   "start": 1486.39,
+   "da": "inf",
+   "text": "See you in thirty minutes.",
+   "utterance_id": "U0542"
+  },
+  {
+   "da_id": "TS3011a.B.dialog-act.dharshi.142",
+   "speaker": "B",
+   "participant": "MTD043UID",
+   "role": "UI",
+   "start": 1487.97,
+   "da": "ass",
+   "text": "Great.",
+   "utterance_id": "U0543"
+  }
+ ]
+}

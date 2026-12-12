@@ -1,0 +1,27 @@
+[
+ {
+  "summary": "The Industrial Designer will make a presentation on the components concept for the product.",
+  "linked_utterances": [
+   "U0588"
+  ]
+ },
+ {
+  "summary": "The User Interface Designer will make a presentation on the user interface concept.",
+  "linked_utterances": [
+   "U0589"
+  ]
+ },
+ {
+  "summary": "The Marketing Expert will present the marketing concept.",
+  "linked_utterances": [
+   "U0591"
+  ]
+ },
+ {
+  "summary": "The Project Manager will research companies that can provide the Industrial Designer with help on integrating voice recognition into her design.",
+  "linked_utterances": [
+   "U0400",
+   "U0394"
+  ]
+ }
+]

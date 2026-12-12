@@ -1,0 +1,34 @@
+{
+  "purpose": "Held-out real AMI test set. Never train, tune, or write rules on these meetings.",
+  "source": "AMI Meeting Corpus (ami_manual_1.6.2), License: CC BY 4.0",
+  "series": [
+    "ES2008",
+    "IS1008",
+    "TS3011"
+  ],
+  "meetings": [
+    "ES2008a",
+    "ES2008b",
+    "ES2008c",
+    "ES2008d",
+    "IS1008a",
+    "IS1008b",
+    "IS1008c",
+    "IS1008d",
+    "TS3011a",
+    "TS3011b",
+    "TS3011c",
+    "TS3011d"
+  ],
+  "counts": {
+    "series": 3,
+    "meetings": 12,
+    "utterances": 9520,
+    "ami_action_sentences": 43
+  },
+  "verification_status": {
+    "IS1008a-d": "curated_needs_human_review",
+    "ES2008a-d": "pending_human_verification",
+    "TS3011a-d": "pending_human_verification"
+  }
+}

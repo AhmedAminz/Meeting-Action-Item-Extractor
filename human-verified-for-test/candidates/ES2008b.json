@@ -1,0 +1,44 @@
+[
+ {
+  "summary": "Each team member will complete a questionnaire and a summary.",
+  "linked_utterances": [
+   "U0888"
+  ]
+ },
+ {
+  "summary": "The team members will spend time on their individual work.",
+  "linked_utterances": [
+   "U0891"
+  ]
+ },
+ {
+  "summary": "The project manager will post the minutes and project documentation.",
+  "linked_utterances": [
+   "U0892"
+  ]
+ },
+ {
+  "summary": "The team members will post their project documentation.",
+  "linked_utterances": [
+   "U0893"
+  ]
+ },
+ {
+  "summary": "The industrial designer will work on the components concept.",
+  "linked_utterances": [
+   "U0895"
+  ]
+ },
+ {
+  "summary": "The user interface designer will work on the user interface concept.",
+  "linked_utterances": [
+   "U0896"
+  ]
+ },
+ {
+  "summary": "The marketing expert will work on trend watching",
+  "linked_utterances": [
+   "U0898"
+  ]
+ }
+]

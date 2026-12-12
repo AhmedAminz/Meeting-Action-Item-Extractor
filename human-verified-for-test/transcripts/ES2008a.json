@@ -1,0 +1,3867 @@
+{
+ "meeting_id": "ES2008a",
+ "date": "04-02-05",
+ "type": "scenario",
+ "utterances": [
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.1",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 10.462,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0001"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.1",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 10.743,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0002"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.1",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 27.863,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0003"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.3",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 28.965,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0004"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.4",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 31.69,
+   "da": "oth",
+   "text": "Hmm.",
+   "utterance_id": "U0005"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.2",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 32.58,
+   "da": "stl",
+   "text": "Okay.",
+   "utterance_id": "U0006"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.3",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 32.79,
+   "da": "be.pos",
+   "text": "Good morning everybody.",
+   "utterance_id": "U0007"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.4",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 33.86,
+   "da": "be.pos",
+   "text": "Um I'm glad you could all come.",
+   "utterance_id": "U0008"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.5",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 35.36,
+   "da": "be.pos",
+   "text": "I'm really excited to start this team.",
+   "utterance_id": "U0009"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.6",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 37.49,
+   "da": "off",
+   "text": "Um I'm just gonna have a little PowerPoint presentation for us, for our kick-off meeting.",
+   "utterance_id": "U0010"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.7",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 41.95,
+   "da": "inf",
+   "text": "My name is Rose Lindgren.",
+   "utterance_id": "U0011"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.8",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 43.03,
+   "da": "inf",
+   "text": "I I'll be the Project Manager.",
+   "utterance_id": "U0012"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.9",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 46.13,
+   "da": "inf",
+   "text": "Um our agenda today is we are gonna do a little opening",
+   "utterance_id": "U0013"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.10",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 48.56,
+   "da": "inf",
+   "text": "and then I'm gonna talk a little bit about the project,",
+   "utterance_id": "U0014"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.11",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 51.1,
+   "da": "inf",
+   "text": "then we'll move into acquaintance such as getting to know each other a little bit, including a tool training exercise.",
+   "utterance_id": "U0015"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.12",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 56.46,
+   "da": "inf",
+   "text": "And then we'll move into the project plan,",
+   "utterance_id": "U0016"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.13",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 58.47,
+   "da": "inf",
+   "text": "do a little discussion",
+   "utterance_id": "U0017"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.14",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 59.83,
+   "da": "inf",
+   "text": "and close,",
+   "utterance_id": "U0018"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.15",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 60.33,
+   "da": "inf",
+   "text": "since we only have twenty five minutes.",
+   "utterance_id": "U0019"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.16",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 63.86,
+   "da": "inf",
+   "text": "First of all our project aim.",
+   "utterance_id": "U0020"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.17",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 65.62,
+   "da": "inf",
+   "text": "Um we are creating a new remote control which we have three goals about,",
+   "utterance_id": "U0021"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.18",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 69.28,
+   "da": "inf",
+   "text": "it needs to be original, trendy and user-friendly.",
+   "utterance_id": "U0022"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.19",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 72.86,
+   "da": "be.pos",
+   "text": "I'm hoping that we can all work together to achieve all three of those.",
+   "utterance_id": "U0023"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.20",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 77.13,
+   "da": "inf",
+   "text": "Um so we're gonna divide us up into three compa three parts.",
+   "utterance_id": "U0024"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.21",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 82.14,
+   "da": "inf",
+   "text": "First the functional design",
+   "utterance_id": "U0025"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.22",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 83.45,
+   "da": "inf",
+   "text": "which will be uh first we'll do individual work,",
+   "utterance_id": "U0026"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.23",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 86.06,
+   "da": "inf",
+   "text": "come into a meeting,",
+   "utterance_id": "U0027"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.24",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 87.31,
+   "da": "inf",
+   "text": "the conceptional design, individual work and a meeting,",
+   "utterance_id": "U0028"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.25",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 90.64,
+   "da": "inf",
+   "text": "and then the detailed design, individual work and a meeting.",
+   "utterance_id": "U0029"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.26",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 94.34,
+   "da": "inf",
+   "text": "So that we'll each be doing our own ideas",
+   "utterance_id": "U0030"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.27",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 96.37,
+   "da": "inf",
+   "text": "and then coming together",
+   "utterance_id": "U0031"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.28",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 97.15,
+   "da": "inf",
+   "text": "and um collaborating.",
+   "utterance_id": "U0032"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.29",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 101.16,
+   "da": "stl",
+   "text": "Okay,",
+   "utterance_id": "U0033"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.30",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 101.6,
+   "da": "sug",
+   "text": "we're gonna get to know each other a little bit.",
+   "utterance_id": "U0034"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.31",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 103.78,
+   "da": "stl",
+   "text": "So um,",
+   "utterance_id": "U0035"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.32",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 104.92,
+   "da": "sug",
+   "text": "what we're gonna do is start off with um let's start off with Amina.",
+   "utterance_id": "U0036"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.33",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 109.8,
+   "da": "und",
+   "text": "Um Alima,",
+   "utterance_id": "U0037"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.2",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 109.98,
+   "da": "inf",
+   "text": "Alima.",
+   "utterance_id": "U0038"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.35",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 111.08,
+   "da": "be.pos",
+   "text": "sorry",
+   "utterance_id": "U0039"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.3",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 111.654,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0040"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.34",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 111.68,
+   "da": "und",
+   "text": ", Alima.",
+   "utterance_id": "U0041"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.36",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 112.73,
+   "da": "inf",
+   "text": "Um we're gonna do a little tool training,",
+   "utterance_id": "U0042"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.37",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 114.91,
+   "da": "inf",
+   "text": "so we are gonna work with that whiteboard behind you.",
+   "utterance_id": "U0043"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.38",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 117.18,
+   "da": "sug",
+   "text": "Um introduce yourself,",
+   "utterance_id": "U0044"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.39",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 119.58,
+   "da": "sug",
+   "text": "um say one thing about yourself",
+   "utterance_id": "U0045"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.40",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 121.04,
+   "da": "sug",
+   "text": "and then draw your favourite animal",
+   "utterance_id": "U0046"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.41",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 122.12,
+   "da": "sug",
+   "text": "and tell us about it.",
+   "utterance_id": "U0047"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.4",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 123.64,
+   "da": "stl",
+   "text": "Okay.",
+   "utterance_id": "U0048"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.5",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 124.82,
+   "da": "el.inf",
+   "text": "Um I don't know which one of these I have to bring with me.",
+   "utterance_id": "U0049"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.42",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 129.45,
+   "da": "inf",
+   "text": "Probably both.",
+   "utterance_id": "U0050"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.6",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 130.335,
+   "da": "stl",
+   "text": "Right, so,",
+   "utterance_id": "U0051"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.7",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 134.07,
+   "da": "inf",
+   "text": "I'm supposed to draw my favourite animal.",
+   "utterance_id": "U0052"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.8",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 135.81,
+   "da": "be.neg",
+   "text": "I have no drawing skills whatsoever.",
+   "utterance_id": "U0053"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.9",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 138.48,
+   "da": "off",
+   "text": "But uh let's see, introduce myself.",
+   "utterance_id": "U0054"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.10",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 140.6,
+   "da": "inf",
+   "text": "My name is Alima Bucciantini.",
+   "utterance_id": "U0055"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.11",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 142.57,
+   "da": "inf",
+   "text": "Um I'm from the state of Maine in the US.",
+   "utterance_id": "U0056"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.12",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 146.8,
+   "da": "inf",
+   "text": "I'm doing nationalism studies,",
+   "utterance_id": "U0057"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.13",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 149.25,
+   "da": "oth",
+   "text": "blah, blah, blah,",
+   "utterance_id": "U0058"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.14",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 149.75,
+   "da": "be.neg",
+   "text": "and I have no artistic talents.",
+   "utterance_id": "U0059"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.43",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 152.02,
+   "da": "el.inf",
+   "text": "How do you spell your name?",
+   "utterance_id": "U0060"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.15",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 153.08,
+   "da": "inf",
+   "text": "A_ L_ I_ M_ A_.",
+   "utterance_id": "U0061"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.44",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 154.62,
+   "da": "be.pos",
+   "text": "Thanks.",
+   "utterance_id": "U0062"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.16",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 155.82,
+   "da": "stl",
+   "text": "Oh,",
+   "utterance_id": "U0063"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.17",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 156.0,
+   "da": "inf",
+   "text": "and I guess I'm the Industrial Designer on this project.",
+   "utterance_id": "U0064"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.18",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 160.4,
+   "da": "stl",
+   "text": "So",
+   "utterance_id": "U0065"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.19",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 160.68,
+   "da": "fra",
+   "text": "let's see if I can get",
+   "utterance_id": "U0066"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.5",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 160.688,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0067"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.20",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 162.41,
+   "da": "sug",
+   "text": "um here.",
+   "utterance_id": "U0068"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.21",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 165.21,
+   "da": "off",
+   "text": "I will draw a little turtle for you all.",
+   "utterance_id": "U0069"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.22",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 171.72,
+   "da": "inf",
+   "text": "Not necessarily 'cause it's my absolute favourite animal,",
+   "utterance_id": "U0070"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.23",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 174.73,
+   "da": "inf",
+   "text": "but just that I think they're drawable.",
+   "utterance_id": "U0071"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.24",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 180.36,
+   "da": "inf",
+   "text": "And you have the pretty little shell going on.",
+   "utterance_id": "U0072"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.25",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 185.05,
+   "da": "inf",
+   "text": "Some little eyes. Happy.",
+   "utterance_id": "U0073"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.26",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 192.5,
+   "da": "sug",
+   "text": "There you go.",
+   "utterance_id": "U0074"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.27",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 193.48,
+   "da": "inf",
+   "text": "That's a turtle.",
+   "utterance_id": "U0075"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.6",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 195.19,
+   "da": "bck",
+   "text": "Yes.",
+   "utterance_id": "U0076"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.45",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 195.91,
+   "da": "el.inf",
+   "text": "So what are your favourite characteristics?",
+   "utterance_id": "U0077"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.28",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 197.54,
+   "da": "inf",
+   "text": "Um. I I like the whole having a shell thing.",
+   "utterance_id": "U0078"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.46",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 200.49,
+   "da": "bck",
+   "text": "Mm.",
+   "utterance_id": "U0079"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.29",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 201.07,
+   "da": "ass",
+   "text": "It's quite cool carry your home around where you go,",
+   "utterance_id": "U0080"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.30",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 204.61,
+   "da": "inf",
+   "text": "um quite decorative little animals,",
+   "utterance_id": "U0081"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.31",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 207.06,
+   "da": "inf",
+   "text": "they can swim,",
+   "utterance_id": "U0082"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.32",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 207.81,
+   "da": "fra",
+   "text": "they can,",
+   "utterance_id": "U0083"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.33",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 209.28,
+   "da": "inf",
+   "text": "they're very adaptable,",
+   "utterance_id": "U0084"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.34",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 210.88,
+   "da": "inf",
+   "text": "they carry everything they need with them,",
+   "utterance_id": "U0085"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.35",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 212.94,
+   "da": "inf",
+   "text": "um and they're easy to draw.",
+   "utterance_id": "U0086"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.47",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 216.32,
+   "da": "ass",
+   "text": "Excellent.",
+   "utterance_id": "U0087"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.1",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 216.458,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0088"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.48",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 218.4,
+   "da": "el.ass",
+   "text": "Shall we just go around the table?",
+   "utterance_id": "U0089"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.2",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 220.07,
+   "da": "ass",
+   "text": "Uh Okay.",
+   "utterance_id": "U0090"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.3",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 220.85,
+   "da": "stl",
+   "text": "Well,",
+   "utterance_id": "U0091"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.4",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 221.58,
+   "da": "inf",
+   "text": "my name is Iain uh",
+   "utterance_id": "U0092"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.49",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 222.53,
+   "da": "bck",
+   "text": "Mm.",
+   "utterance_id": "U0093"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.5",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 224.69,
+   "da": "inf",
+   "text": "and I'm the User Interface Designer for the project. Um.",
+   "utterance_id": "U0094"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.6",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 230.56,
+   "da": "off",
+   "text": "And I'll try and draw my favourite animal.",
+   "utterance_id": "U0095"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.36",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 238.625,
+   "da": "ass",
+   "text": "No,",
+   "utterance_id": "U0096"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.7",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 239.09,
+   "da": "fra",
+   "text": "I'll",
+   "utterance_id": "U0097"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.8",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 239.27,
+   "da": "off",
+   "text": "I should leave that one on there",
+   "utterance_id": "U0098"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.9",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 240.29,
+   "da": "el.ass",
+   "text": "shouldn't I",
+   "utterance_id": "U0099"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.37",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 240.62,
+   "da": "sug",
+   "text": "you can erase the turtle,",
+   "utterance_id": "U0100"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.10",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 241.09,
+   "da": "be.neg",
+   "text": "before I callously rub it off.",
+   "utterance_id": "U0101"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.38",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 241.75,
+   "da": "ass",
+   "text": "it's alright.",
+   "utterance_id": "U0102"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.50",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 242.75,
+   "da": "sug",
+   "text": "Might be nice to have them all up there at same time.",
+   "utterance_id": "U0103"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.11",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 243.952,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0104"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.12",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 246.18,
+   "da": "off",
+   "text": "Um I'm not gonna draw it quite to scale um.",
+   "utterance_id": "U0105"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.39",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 265.046,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0106"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.13",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 274.809,
+   "da": "el.inf",
+   "text": "Is that at least identifiable?",
+   "utterance_id": "U0107"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.40",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 278.14,
+   "da": "inf",
+   "text": "Snake.",
+   "utterance_id": "U0108"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.7",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 278.29,
+   "da": "el.inf",
+   "text": "Well.",
+   "utterance_id": "U0109"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.14",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 279.06,
+   "da": "inf",
+   "text": "It's a whale, yes.",
+   "utterance_id": "U0110"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.51",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 279.07,
+   "da": "stl",
+   "text": "Em",
+   "utterance_id": "U0111"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.41",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 279.5,
+   "da": "stl",
+   "text": "Well,",
+   "utterance_id": "U0112"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.42",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 279.87,
+   "da": "el.inf",
+   "text": "snake?",
+   "utterance_id": "U0113"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.43",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 280.15,
+   "da": "fra",
+   "text": "It's w",
+   "utterance_id": "U0114"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.15",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 281.05,
+   "da": "be.pos",
+   "text": "Thanks.",
+   "utterance_id": "U0115"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.8",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 281.21,
+   "da": "ass",
+   "text": "Oh my god, it's better than what I'm gonna be able to do.",
+   "utterance_id": "U0116"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.16",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 283.5,
+   "da": "stl",
+   "text": "Um and, yeah,",
+   "utterance_id": "U0117"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.17",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 284.75,
+   "da": "inf",
+   "text": "the reason I like whales is 'cause uh they're well, first of all they're quite intelligent",
+   "utterance_id": "U0118"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.18",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 289.6,
+   "da": "inf",
+   "text": "um and also they're they're kind of mysterious,",
+   "utterance_id": "U0119"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.19",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 292.75,
+   "da": "inf",
+   "text": "like we don't really know much about them",
+   "utterance_id": "U0120"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.20",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 295.77,
+   "da": "inf",
+   "text": "or or understand how they work,",
+   "utterance_id": "U0121"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.21",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 297.8,
+   "da": "inf",
+   "text": "how they form groups.",
+   "utterance_id": "U0122"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.22",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 299.24,
+   "da": "inf",
+   "text": "And I just find them interesting animals.",
+   "utterance_id": "U0123"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.9",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 308.15,
+   "da": "oth",
+   "text": "Take my contraptions with me.",
+   "utterance_id": "U0124"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.10",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 312.1,
+   "da": "stl",
+   "text": "Alright,",
+   "utterance_id": "U0125"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.11",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 312.6,
+   "da": "inf",
+   "text": "I'm Jessy.",
+   "utterance_id": "U0126"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.12",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 313.57,
+   "da": "inf",
+   "text": "I'm from around D_C_ ish sort of in the U_S_.",
+   "utterance_id": "U0127"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.13",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 319.19,
+   "da": "inf",
+   "text": "And we're gonna keep the deep sea sort of theme going on, animal.",
+   "utterance_id": "U0128"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.14",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 328.44,
+   "da": "inf",
+   "text": "Don't really know how to draw this.",
+   "utterance_id": "U0129"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.15",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 330.87,
+   "da": "fra",
+   "text": "Just where can I",
+   "utterance_id": "U0130"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.16",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 333.73,
+   "da": "oth",
+   "text": "Mm.",
+   "utterance_id": "U0131"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.17",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 339.48,
+   "da": "oth",
+   "text": "Mm.",
+   "utterance_id": "U0132"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.18",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 341.06,
+   "da": "off",
+   "text": "Maybe if I do the water,",
+   "utterance_id": "U0133"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.44",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 342.331,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0134"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.19",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 342.55,
+   "da": "el.sug",
+   "text": "but how?",
+   "utterance_id": "U0135"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.20",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 343.94,
+   "da": "inf",
+   "text": "Sort of give an idea.",
+   "utterance_id": "U0136"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.21",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 346.74,
+   "da": "inf",
+   "text": "I have no idea how one would explain this.",
+   "utterance_id": "U0137"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.23",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 350.7,
+   "da": "off",
+   "text": "Mm maybe with some whiskers.",
+   "utterance_id": "U0138"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.24",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 353.53,
+   "da": "inf",
+   "text": "Briefly, it's supposed to be a seal.",
+   "utterance_id": "U0139"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.52",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 355.856,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0140"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.45",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 356.175,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0141"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.25",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 356.66,
+   "da": "inf",
+   "text": "You can imagine it in the water.",
+   "utterance_id": "U0142"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.26",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 358.6,
+   "da": "inf",
+   "text": "I like them,",
+   "utterance_id": "U0143"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.27",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 359.69,
+   "da": "inf",
+   "text": "because they are like playful and silly sort of",
+   "utterance_id": "U0144"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.28",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 363.41,
+   "da": "inf",
+   "text": "have a good time.",
+   "utterance_id": "U0145"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.29",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 366.07,
+   "da": "off",
+   "text": "Not gonna try and pretend like I can get any better than that.",
+   "utterance_id": "U0146"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.53",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 372.67,
+   "da": "stl",
+   "text": "Mm 'kay.",
+   "utterance_id": "U0147"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.54",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 375.64,
+   "da": "off",
+   "text": "Mm 'kay?",
+   "utterance_id": "U0148"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.55",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 376.02,
+   "da": "inf",
+   "text": "I'm Rose",
+   "utterance_id": "U0149"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.56",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 376.58,
+   "da": "inf",
+   "text": "and I'm Project Manager, from California.",
+   "utterance_id": "U0150"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.57",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 382.26,
+   "da": "stl",
+   "text": "Um. Hmm.",
+   "utterance_id": "U0151"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.58",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 396.624,
+   "da": "fra",
+   "text": "S",
+   "utterance_id": "U0152"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.46",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 409.864,
+   "da": "stl",
+   "text": "Oh,",
+   "utterance_id": "U0153"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.30",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 411.52,
+   "da": "ass",
+   "text": "It's definitely significantly harder once you are doing it.",
+   "utterance_id": "U0154"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.47",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 412.9,
+   "da": "el.inf",
+   "text": "a cat.",
+   "utterance_id": "U0155"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.48",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 414.76,
+   "da": "bck",
+   "text": "Yeah.",
+   "utterance_id": "U0156"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.59",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 415.11,
+   "da": "inf",
+   "text": "Um it's actually a coyote.",
+   "utterance_id": "U0157"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.60",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 416.73,
+   "da": "stl",
+   "text": "Let's see. Let's see,",
+   "utterance_id": "U0158"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.49",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 417.09,
+   "da": "bck",
+   "text": "Right.",
+   "utterance_id": "U0159"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.31",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 417.722,
+   "da": "ass",
+   "text": "That's impressive.",
+   "utterance_id": "U0160"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.61",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 418.42,
+   "da": "off",
+   "text": "let's give it a little bit of a snout, I don't know, some teeth.",
+   "utterance_id": "U0161"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.50",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 420.78,
+   "da": "fra",
+   "text": "That's",
+   "utterance_id": "U0162"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.62",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 423.32,
+   "da": "inf",
+   "text": "Yeah.",
+   "utterance_id": "U0163"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.51",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 424.04,
+   "da": "ass",
+   "text": "That's pretty impressive.",
+   "utterance_id": "U0164"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.23",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 424.46,
+   "da": "ass",
+   "text": "Cool.",
+   "utterance_id": "U0165"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.63",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 425.098,
+   "da": "oth",
+   "text": "Oh dear. Yes.",
+   "utterance_id": "U0166"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.52",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 425.984,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0167"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.64",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 429.42,
+   "da": "inf",
+   "text": "I live um I live right across the street from an open space in California.",
+   "utterance_id": "U0168"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.65",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 433.23,
+   "da": "inf",
+   "text": "We have coyotes howl all the time.",
+   "utterance_id": "U0169"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.66",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 435.7,
+   "da": "inf",
+   "text": "So I really enjoy their their singing,",
+   "utterance_id": "U0170"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.67",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 438.44,
+   "da": "inf",
+   "text": "you they're really beautiful animals. Mm.",
+   "utterance_id": "U0171"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.68",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 442.427,
+   "da": "stl",
+   "text": "Okay um,",
+   "utterance_id": "U0172"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.69",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 444.66,
+   "da": "sug",
+   "text": "moving on to slightly more serious stuff.",
+   "utterance_id": "U0173"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.70",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 448.95,
+   "da": "sug",
+   "text": "We're gonna talk about project finances.",
+   "utterance_id": "U0174"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.71",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 452.89,
+   "da": "fra",
+   "text": "Um we have a couple",
+   "utterance_id": "U0175"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.72",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 455.49,
+   "da": "inf",
+   "text": "we'd like to sell it for about twenty five Euro with the profit aim of um fifteen million Euro um from our sales",
+   "utterance_id": "U0176"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.73",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 463.13,
+   "da": "inf",
+   "text": "and because this is such this is for television it's a we have a market range of Internet, like it's an international market range,",
+   "utterance_id": "U0177"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.74",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 469.42,
+   "da": "inf",
+   "text": "we don't have to worry about specifics.",
+   "utterance_id": "U0178"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.75",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 471.89,
+   "da": "inf",
+   "text": "Um in order to make a profit of this magnitude, we need to um be able to produce each one at a maximum of twelve fifty Euro.",
+   "utterance_id": "U0179"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.76",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 482.36,
+   "da": "inf",
+   "text": "So we're selling it for twice what we'd like to produce it for.",
+   "utterance_id": "U0180"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.77",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 490.42,
+   "da": "stl",
+   "text": "Okay um,",
+   "utterance_id": "U0181"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.78",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 493.52,
+   "da": "sug",
+   "text": "just to generate a little bit of discussion about the project um, I could I'd like to hear about your experiences using ro remote controls,",
+   "utterance_id": "U0182"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.79",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 500.5,
+   "da": "sug",
+   "text": "um your first ideas about um creating a new r remote control,",
+   "utterance_id": "U0183"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.80",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 504.29,
+   "da": "el.inf",
+   "text": "what would be the best um like you what are the features that you really like",
+   "utterance_id": "U0184"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.81",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 508.49,
+   "da": "el.inf",
+   "text": "what are the features that you don't like, etcetera,",
+   "utterance_id": "U0185"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.82",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 511.24,
+   "da": "fra",
+   "text": "so",
+   "utterance_id": "U0186"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.32",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 513.36,
+   "da": "ass",
+   "text": "Um I hate when there's like four different buttons and you have to press to actually turn on the T_V_",
+   "utterance_id": "U0187"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.33",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 518.68,
+   "da": "inf",
+   "text": "like you have to do one for the power of the T_V_",
+   "utterance_id": "U0188"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.34",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 520.63,
+   "da": "inf",
+   "text": "and then like another one to get the actual screen on",
+   "utterance_id": "U0189"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.35",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 523.67,
+   "da": "inf",
+   "text": "and something else to get it all going, I don't know.",
+   "utterance_id": "U0190"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.36",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 525.95,
+   "da": "inf",
+   "text": "Now they keep combining all different remotes together,",
+   "utterance_id": "U0191"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.37",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 529.93,
+   "da": "ass",
+   "text": "and I don't know if I necessarily like that",
+   "utterance_id": "U0192"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.38",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 532.33,
+   "da": "inf",
+   "text": "'cause I feel like you end up with multimedia overload.",
+   "utterance_id": "U0193"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.39",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 535.45,
+   "da": "inf",
+   "text": "I just wanna watch the T_V_ um.",
+   "utterance_id": "U0194"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.24",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 535.495,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0195"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.83",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 536.8,
+   "da": "bck",
+   "text": "Hmm.",
+   "utterance_id": "U0196"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.40",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 540.249,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0197"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.41",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 541.43,
+   "da": "inf",
+   "text": "Always gets lost.",
+   "utterance_id": "U0198"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.42",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 542.8,
+   "da": "sug",
+   "text": "Some sort of like device to help you find it.",
+   "utterance_id": "U0199"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.25",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 551.1,
+   "da": "inf",
+   "text": "I've used, I've used remote controls, for things like T_V_ and the C_D_ player and video recorder",
+   "utterance_id": "U0200"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.26",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 558.76,
+   "da": "ass",
+   "text": "and I I guess they're they're pretty neat neat little tools uh.",
+   "utterance_id": "U0201"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.27",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 563.39,
+   "da": "inf",
+   "text": "You don't have to get up",
+   "utterance_id": "U0202"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.28",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 564.68,
+   "da": "inf",
+   "text": "and walk across the room to change a channel.",
+   "utterance_id": "U0203"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.84",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 565.86,
+   "da": "bck",
+   "text": "Mm.",
+   "utterance_id": "U0204"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.29",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 567.06,
+   "da": "ass",
+   "text": "So especially if you're someone really lazy like me they they're pretty nice. Um.",
+   "utterance_id": "U0205"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.30",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 573.0,
+   "da": "fra",
+   "text": "I find them",
+   "utterance_id": "U0206"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.31",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 573.88,
+   "da": "ass",
+   "text": "they can be a bit annoying,",
+   "utterance_id": "U0207"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.32",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 575.2,
+   "da": "inf",
+   "text": "especially, like you know if I'm watching T_V_ I have have to have three separate remote controls of in front of me, you know, one for the T_V_, one for the digital box, one for m the video recorder as well. Um.",
+   "utterance_id": "U0208"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.33",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 588.15,
+   "da": "ass",
+   "text": "And also they tend to they tend to be a bit confusing,",
+   "utterance_id": "U0209"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.34",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 590.89,
+   "da": "ass",
+   "text": "they've got too many buttons on them",
+   "utterance_id": "U0210"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.35",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 593.08,
+   "da": "ass",
+   "text": "uh too too sort of too sort of complicated",
+   "utterance_id": "U0211"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.36",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 596.72,
+   "da": "inf",
+   "text": "when all I really wanna do is switch on and off,",
+   "utterance_id": "U0212"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.37",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 599.59,
+   "da": "inf",
+   "text": "change the channel,",
+   "utterance_id": "U0213"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.38",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 600.17,
+   "da": "inf",
+   "text": "change the volume.",
+   "utterance_id": "U0214"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.53",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 603.44,
+   "da": "stl",
+   "text": "Yeah um.",
+   "utterance_id": "U0215"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.54",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 605.81,
+   "da": "ass",
+   "text": "I agree with having too many remotes around.",
+   "utterance_id": "U0216"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.55",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 608.91,
+   "da": "inf",
+   "text": "My dad has a whole drawer at home of remotes for various things,",
+   "utterance_id": "U0217"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.56",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 612.94,
+   "da": "inf",
+   "text": "and I don't know how to work half of them um.",
+   "utterance_id": "U0218"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.57",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 617.43,
+   "da": "inf",
+   "text": "What's important for me, I guess, is that it's easy to use",
+   "utterance_id": "U0219"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.58",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 621.78,
+   "da": "inf",
+   "text": "and that there's not too many buttons,",
+   "utterance_id": "U0220"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.59",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 624.33,
+   "da": "inf",
+   "text": "they are not too small,",
+   "utterance_id": "U0221"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.60",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 625.93,
+   "da": "inf",
+   "text": "you know you know you need to n to know what you're doing.",
+   "utterance_id": "U0222"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.61",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 630.21,
+   "da": "ass",
+   "text": "And one thing I particularly like is if you are not um sort of moving it around to get it to work with the infra-red.",
+   "utterance_id": "U0223"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.43",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 637.59,
+   "da": "ass",
+   "text": "Yeah.",
+   "utterance_id": "U0224"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.39",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 638.12,
+   "da": "ass",
+   "text": "Yeah.",
+   "utterance_id": "U0225"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.62",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 638.34,
+   "da": "inf",
+   "text": "Um, I think there is a way around that,",
+   "utterance_id": "U0226"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.63",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 640.92,
+   "da": "inf",
+   "text": "but I know in my residence right now the the television you sort of have to walk all around the room to get it to turn on,",
+   "utterance_id": "U0227"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.85",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 646.422,
+   "da": "bck",
+   "text": "Mm-hmm.",
+   "utterance_id": "U0228"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.64",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 647.35,
+   "da": "inf",
+   "text": "so i it's just simpler just to just turn around the T_V_ itself,",
+   "utterance_id": "U0229"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.65",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 651.26,
+   "da": "sug",
+   "text": "and I think that's if we're gonna make a remote control, it should actually work for what it's doing.",
+   "utterance_id": "U0230"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.66",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 657.32,
+   "da": "fra",
+   "text": "So",
+   "utterance_id": "U0231"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.44",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 657.92,
+   "da": "el.inf",
+   "text": "What about like batteries and things like that,",
+   "utterance_id": "U0232"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.45",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 659.83,
+   "da": "el.inf",
+   "text": "like are there some remotes that don don't require like batteries",
+   "utterance_id": "U0233"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.46",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 664.43,
+   "da": "el.inf",
+   "text": "or do all remotes require batteries?",
+   "utterance_id": "U0234"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.86",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 666.297,
+   "da": "inf",
+   "text": "Um I would imagine all of them,",
+   "utterance_id": "U0235"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.67",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 667.58,
+   "da": "bck",
+   "text": "I know.",
+   "utterance_id": "U0236"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.87",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 668.12,
+   "da": "fra",
+   "text": "but we could",
+   "utterance_id": "U0237"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.88",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 669.3,
+   "da": "sug",
+   "text": "but it's possible we could use like a lithium battery",
+   "utterance_id": "U0238"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.89",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 671.5,
+   "da": "inf",
+   "text": "um that would last a lot longer than like double A_s.",
+   "utterance_id": "U0239"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.68",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 671.94,
+   "da": "ass",
+   "text": "Yeah,",
+   "utterance_id": "U0240"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.69",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 672.19,
+   "da": "fra",
+   "text": "something that doesn't",
+   "utterance_id": "U0241"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.47",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 673.67,
+   "da": "bck",
+   "text": "Mm-hmm.",
+   "utterance_id": "U0242"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.90",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 674.81,
+   "da": "inf",
+   "text": "Um like tho those are the batteries that are used in a lot of um M_P_ three players now and that kind of thing. Um.",
+   "utterance_id": "U0243"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.48",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 680.0,
+   "da": "bck",
+   "text": "Mm-hmm.",
+   "utterance_id": "U0244"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.70",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 682.36,
+   "da": "bck",
+   "text": "Mm.",
+   "utterance_id": "U0245"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.91",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 685.9,
+   "da": "stl",
+   "text": "Um. Okay,",
+   "utterance_id": "U0246"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.92",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 688.1,
+   "da": "inf",
+   "text": "it seems we have a little bit of a conflict over um to uh combining all the remotes cont together versus having f five different remotes.",
+   "utterance_id": "U0247"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.93",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 697.8,
+   "da": "stl",
+   "text": "So um",
+   "utterance_id": "U0248"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.94",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 699.15,
+   "da": "inf",
+   "text": "like you said you don't like having all the buttons on one on one remote,",
+   "utterance_id": "U0249"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.95",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 703.16,
+   "da": "inf",
+   "text": "and yet you don't wanna have five remotes.",
+   "utterance_id": "U0250"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.96",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 705.75,
+   "da": "el.sug",
+   "text": "So how do we work with that?",
+   "utterance_id": "U0251"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.71",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 705.777,
+   "da": "bck",
+   "text": "Yeah.",
+   "utterance_id": "U0252"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.40",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 705.9,
+   "da": "bck",
+   "text": "Mm.",
+   "utterance_id": "U0253"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.72",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 707.48,
+   "da": "sug",
+   "text": "Could we get something that",
+   "utterance_id": "U0254"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.73",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 709.65,
+   "da": "sug",
+   "text": "just has",
+   "utterance_id": "U0255"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.74",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 711.9,
+   "da": "ass",
+   "text": "No",
+   "utterance_id": "U0256"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.75",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 712.08,
+   "da": "sug",
+   "text": "doesn't have all the buttons that you need to program the video recorder",
+   "utterance_id": "U0257"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.76",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 715.78,
+   "da": "sug",
+   "text": "or program s other things that I'm not very coherent about,",
+   "utterance_id": "U0258"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.77",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 721.09,
+   "da": "sug",
+   "text": "but that just has your major buttons for that work for everything, you know volume control, on, off,",
+   "utterance_id": "U0259"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.97",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 726.96,
+   "da": "bck",
+   "text": "Mm-hmm.",
+   "utterance_id": "U0260"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.78",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 729.67,
+   "da": "sug",
+   "text": "channel changing.",
+   "utterance_id": "U0261"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.49",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 730.72,
+   "da": "sug",
+   "text": "And maybe that spatially divides it,",
+   "utterance_id": "U0262"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.50",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 732.55,
+   "da": "sug",
+   "text": "so it's like if you're looki if you're trying to get the T_V_ on that's, you know, like the top thing on the remote, I dunno if d be vertical or horizontal in terms of how we're gonna make it, but if it's like all the T_V_ stuff was here,",
+   "utterance_id": "U0263"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.79",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 739.5,
+   "da": "bck",
+   "text": "Yeah.",
+   "utterance_id": "U0264"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.51",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 742.59,
+   "da": "sug",
+   "text": "then all the V_C_R_ stuff was here,",
+   "utterance_id": "U0265"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.52",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 744.06,
+   "da": "sug",
+   "text": "all the whatever else we have programmed into it it's all just in its separate place and not like all the on buttons together,",
+   "utterance_id": "U0266"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.98",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 745.5,
+   "da": "bck",
+   "text": "Mm.",
+   "utterance_id": "U0267"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.80",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 745.88,
+   "da": "fra",
+   "text": "N that way",
+   "utterance_id": "U0268"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.81",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 747.63,
+   "da": "bck",
+   "text": "Yeah.",
+   "utterance_id": "U0269"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.53",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 749.97,
+   "da": "inf",
+   "text": "'cause then you like, I don't even know what I'm turning on.",
+   "utterance_id": "U0270"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.82",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 751.363,
+   "da": "stl",
+   "text": "Yeah,",
+   "utterance_id": "U0271"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.99",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 751.55,
+   "da": "bck",
+   "text": "Mm.",
+   "utterance_id": "U0272"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.83",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 752.48,
+   "da": "sug",
+   "text": "and if um if you'd save the more complicated functions maybe for separate remotes that you wouldn't need to use every day.",
+   "utterance_id": "U0273"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.54",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 758.336,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0274"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.55",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 760.71,
+   "da": "bck",
+   "text": "Mm-hmm.",
+   "utterance_id": "U0275"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.100",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 761.29,
+   "da": "stl",
+   "text": "Okay,",
+   "utterance_id": "U0276"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.101",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 761.49,
+   "da": "sug",
+   "text": "so maybe have like one remote that has the main functions on, off, channel changing, volume, and another rote remote with all the special things.",
+   "utterance_id": "U0277"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.84",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 761.51,
+   "da": "bck",
+   "text": "Um.",
+   "utterance_id": "U0278"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.102",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 768.66,
+   "da": "inf",
+   "text": "Because that is one thing that um remotes tend to have buttons that the T_V_s no longer have as well.",
+   "utterance_id": "U0279"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.85",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 768.8,
+   "da": "bck",
+   "text": "Yeah.",
+   "utterance_id": "U0280"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.86",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 774.3,
+   "da": "bck",
+   "text": "Mm.",
+   "utterance_id": "U0281"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.103",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 774.54,
+   "da": "inf",
+   "text": "So like you have to have them somewhere,",
+   "utterance_id": "U0282"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.41",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 774.57,
+   "da": "bck",
+   "text": "Yeah.",
+   "utterance_id": "U0283"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.104",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 776.1,
+   "da": "inf",
+   "text": "'cause you're gonna m need those special functions occasionally.",
+   "utterance_id": "U0284"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.87",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 778.8,
+   "da": "ass",
+   "text": "Right.",
+   "utterance_id": "U0285"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.105",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 778.92,
+   "da": "sug",
+   "text": "Um but not necessarily on the m the normal remote.",
+   "utterance_id": "U0286"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.42",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 783.99,
+   "da": "off",
+   "text": "Can I ask,",
+   "utterance_id": "U0287"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.43",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 784.52,
+   "da": "el.inf",
+   "text": "are we designing a remote control for a television only",
+   "utterance_id": "U0288"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.106",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 788.524,
+   "da": "ass",
+   "text": "Good question.",
+   "utterance_id": "U0289"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.44",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 789.09,
+   "da": "el.inf",
+   "text": "um, and if if this device is just to be used for the television",
+   "utterance_id": "U0290"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.45",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 795.05,
+   "da": "el.inf",
+   "text": "would we even technically be possible to include video recorder functions on it?",
+   "utterance_id": "U0291"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.107",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 801.049,
+   "da": "inf",
+   "text": "I don't know that yet.",
+   "utterance_id": "U0292"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.46",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 801.8,
+   "da": "el.ass",
+   "text": "Um or should we just stick to just stick to having television television related buttons on it?",
+   "utterance_id": "U0293"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.88",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 808.13,
+   "da": "bck",
+   "text": "Mm.",
+   "utterance_id": "U0294"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.108",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 810.4,
+   "da": "ass",
+   "text": "It's a good question. Um.",
+   "utterance_id": "U0295"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.109",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 813.951,
+   "da": "off",
+   "text": "I'll look into that.",
+   "utterance_id": "U0296"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.56",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 814.08,
+   "da": "bck",
+   "text": "Mm-hmm hmm.",
+   "utterance_id": "U0297"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.110",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 815.99,
+   "da": "off",
+   "text": "If I can.",
+   "utterance_id": "U0298"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.57",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 816.24,
+   "da": "inf",
+   "text": "I think it's just T_V_,",
+   "utterance_id": "U0299"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.47",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 816.72,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0300"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.58",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 817.6,
+   "da": "fra",
+   "text": "I mean, if it if we're taking it just new product a new television remote control that's not like doesn't say.",
+   "utterance_id": "U0301"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.89",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 827.41,
+   "da": "bck",
+   "text": "Mm yeah.",
+   "utterance_id": "U0302"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.59",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 828.63,
+   "da": "inf",
+   "text": "You know, things might be more advanced than that.",
+   "utterance_id": "U0303"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.111",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 831.0,
+   "da": "bck",
+   "text": "Mm.",
+   "utterance_id": "U0304"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.49",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 831.152,
+   "da": "sug",
+   "text": "So we should maybe we should assume that i t it's just a television that we're wanting to control.",
+   "utterance_id": "U0305"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.90",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 838.867,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0306"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.50",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 839.03,
+   "da": "stl",
+   "text": "Well,",
+   "utterance_id": "U0307"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.51",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 839.98,
+   "da": "ass",
+   "text": "I mean I suppose it would be nice to have playing and record and stop buttons on it for the video recorder as well",
+   "utterance_id": "U0308"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.52",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 845.23,
+   "da": "inf",
+   "text": "I I don't know if that works technologically or not.",
+   "utterance_id": "U0309"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.91",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 850.31,
+   "da": "stl",
+   "text": "Yes.",
+   "utterance_id": "U0310"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.92",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 850.6,
+   "da": "sug",
+   "text": "I guess we have to define what what we're aiming for.",
+   "utterance_id": "U0311"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.93",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 854.42,
+   "da": "inf",
+   "text": "If it's just a television then that it's a bit simpler,",
+   "utterance_id": "U0312"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.94",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 857.2,
+   "da": "inf",
+   "text": "'cause there's less buttons that would even need to be on it.",
+   "utterance_id": "U0313"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.53",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 860.47,
+   "da": "ass",
+   "text": "Yeah.",
+   "utterance_id": "U0314"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.60",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 861.52,
+   "da": "ass",
+   "text": "It's an idea with the buttons being really.",
+   "utterance_id": "U0315"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.95",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 864.42,
+   "da": "inf",
+   "text": "Large.",
+   "utterance_id": "U0316"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.61",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 865.28,
+   "da": "bck",
+   "text": "Yeah.",
+   "utterance_id": "U0317"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.96",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 865.41,
+   "da": "sug",
+   "text": "If you have older people or people like me that aren't very co-ordinated hand-eye, it's really quite important that you are not pressing a small like teeny mobiles phone size buttons, if we can help it.",
+   "utterance_id": "U0318"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.112",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 870.43,
+   "da": "bck",
+   "text": "Mm.",
+   "utterance_id": "U0319"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.54",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 874.76,
+   "da": "bck",
+   "text": "Yeah.",
+   "utterance_id": "U0320"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.113",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 878.47,
+   "da": "stl",
+   "text": "Okay. 'Kay",
+   "utterance_id": "U0321"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.114",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 879.65,
+   "da": "ass",
+   "text": "sounds like we've had a good little discussion for our first ideas.",
+   "utterance_id": "U0322"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.115",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 882.79,
+   "da": "sug",
+   "text": "Mind if we move on?",
+   "utterance_id": "U0323"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.116",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 883.97,
+   "da": "fra",
+   "text": "Ps",
+   "utterance_id": "U0324"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.97",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 883.99,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0325"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.55",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 884.19,
+   "da": "ass",
+   "text": "'Kay.",
+   "utterance_id": "U0326"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.62",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 884.29,
+   "da": "ass",
+   "text": "Mm-hmm.",
+   "utterance_id": "U0327"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.117",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 884.56,
+   "da": "und",
+   "text": "mm okay.",
+   "utterance_id": "U0328"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.119",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 886.71,
+   "da": "inf",
+   "text": "Um now our next meeting starts in thirty minutes.",
+   "utterance_id": "U0329"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.120",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 891.62,
+   "da": "inf",
+   "text": "I believe we've actually been only working on this this one for about twenty,",
+   "utterance_id": "U0330"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.121",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 895.38,
+   "da": "sug",
+   "text": "so we can continue discussing more new ideas if you'd like um,",
+   "utterance_id": "U0331"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.98",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 895.59,
+   "da": "bck",
+   "text": "Hmm.",
+   "utterance_id": "U0332"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.122",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 899.51,
+   "da": "inf",
+   "text": "but this is just a breakdown of what we'll be doing individually.",
+   "utterance_id": "U0333"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.123",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 903.23,
+   "da": "inf",
+   "text": "Um the industrial design, Alima will be doing um the working design.",
+   "utterance_id": "U0334"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.99",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 905.59,
+   "da": "bck",
+   "text": "Yeah.",
+   "utterance_id": "U0335"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.124",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 908.75,
+   "da": "inf",
+   "text": "Um the User Interface Designer, that's for. Technical functions, I guess like keeping in mind the buttons thing, the size of the buttons.",
+   "utterance_id": "U0336"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.125",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 918.09,
+   "da": "inf",
+   "text": "Um user requirements um, so you'll be hearing about different trends, uh about different things that people need,",
+   "utterance_id": "U0337"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.126",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 925.72,
+   "da": "inf",
+   "text": "um I guess kind of the same uh discussion that we've been having, we'll get from the actual consum s consumers.",
+   "utterance_id": "U0338"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.63",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 928.64,
+   "da": "bck",
+   "text": "Mm-hmm.",
+   "utterance_id": "U0339"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.127",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 932.89,
+   "da": "stl",
+   "text": "Mm 'kay um.",
+   "utterance_id": "U0340"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.128",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 935.78,
+   "da": "inf",
+   "text": "And you will get specific instructions sent by your personal coach.",
+   "utterance_id": "U0341"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.129",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 938.78,
+   "da": "inf",
+   "text": "I realised in this past one we we didn't have much,",
+   "utterance_id": "U0342"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.130",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 940.87,
+   "da": "inf",
+   "text": "we just wanted to get a little brain-storming done.",
+   "utterance_id": "U0343"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.131",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 943.31,
+   "da": "inf",
+   "text": "Um so very exited to see all your animals",
+   "utterance_id": "U0344"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.133",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 949.98,
+   "da": "ass",
+   "text": "and how what wonderful um artists we all are um.",
+   "utterance_id": "U0345"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.56",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 953.74,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0346"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.134",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 958.66,
+   "da": "el.und",
+   "text": "Any questions?",
+   "utterance_id": "U0347"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.100",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 963.675,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0348"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.57",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 972.63,
+   "da": "el.inf",
+   "text": "What we're gonna be discussing at the next meeting?",
+   "utterance_id": "U0349"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.58",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 975.29,
+   "da": "el.inf",
+   "text": "Do we know that?",
+   "utterance_id": "U0350"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.135",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 976.01,
+   "da": "inf",
+   "text": "I haven't gotten an agenda yet,",
+   "utterance_id": "U0351"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.136",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 977.55,
+   "da": "off",
+   "text": "um I'll put that together.",
+   "utterance_id": "U0352"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.137",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 979.07,
+   "da": "inf",
+   "text": "I'm sure as we'll each get our own instruction",
+   "utterance_id": "U0353"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.59",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 979.38,
+   "da": "bck",
+   "text": "Right.",
+   "utterance_id": "U0354"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.138",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 981.19,
+   "da": "inf",
+   "text": "and then um because what we gonna do is first our individual actions",
+   "utterance_id": "U0355"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.139",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 984.49,
+   "da": "inf",
+   "text": "and then we'll come back together.",
+   "utterance_id": "U0356"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.60",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 986.13,
+   "da": "bck",
+   "text": "Yep.",
+   "utterance_id": "U0357"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.140",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 986.5,
+   "da": "inf",
+   "text": "So I'm sure we'll all have more concrete things to contribute next time",
+   "utterance_id": "U0358"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.101",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 988.8,
+   "da": "bck",
+   "text": "'Kay.",
+   "utterance_id": "U0359"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.61",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 991.82,
+   "da": "ass",
+   "text": "Yep.",
+   "utterance_id": "U0360"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.102",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 992.5,
+   "da": "inf",
+   "text": "I'm sure we'll be busy.",
+   "utterance_id": "U0361"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.62",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 993.658,
+   "da": "fra",
+   "text": "",
+   "utterance_id": "U0362"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.141",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 996.44,
+   "da": "stl",
+   "text": "Mm 'kay um",
+   "utterance_id": "U0363"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.142",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 998.76,
+   "da": "off",
+   "text": "I'll type up mi minutes",
+   "utterance_id": "U0364"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.143",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 1000.09,
+   "da": "off",
+   "text": "and probably email those out to all of you. Um just including all the things that we talked about. Um.",
+   "utterance_id": "U0365"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.63",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 1002.35,
+   "da": "bck",
+   "text": "Okay.",
+   "utterance_id": "U0366"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.64",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 1005.96,
+   "da": "sug",
+   "text": "Can you e-mail your slides as well?",
+   "utterance_id": "U0367"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.65",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 1008.21,
+   "da": "el.inf",
+   "text": "Is that possible?",
+   "utterance_id": "U0368"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.145",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 1009.26,
+   "da": "ass",
+   "text": "Yes, I yes, I think I can.",
+   "utterance_id": "U0369"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.146",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 1011.04,
+   "da": "inf",
+   "text": "Mm-hmm.",
+   "utterance_id": "U0370"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.66",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 1011.06,
+   "da": "ass",
+   "text": "Cool",
+   "utterance_id": "U0371"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.147",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 1012.03,
+   "da": "off",
+   "text": "I'll just attach it to an email.",
+   "utterance_id": "U0372"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.148",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 1013.94,
+   "da": "el.inf",
+   "text": "And you're you're number two,",
+   "utterance_id": "U0373"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.103",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 1015.7,
+   "da": "inf",
+   "text": "I'm two.",
+   "utterance_id": "U0374"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.149",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 1016.23,
+   "da": "el.inf",
+   "text": "three,",
+   "utterance_id": "U0375"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.150",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 1016.84,
+   "da": "el.inf",
+   "text": "four?",
+   "utterance_id": "U0376"
+  },
+  {
+   "da_id": "ES2008a.D.dialog-act.vkaraisk.64",
+   "speaker": "D",
+   "participant": "FEE032",
+   "role": "ME",
+   "start": 1016.96,
+   "da": "inf",
+   "text": "I'm four.",
+   "utterance_id": "U0377"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.151",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 1017.47,
+   "da": "el.inf",
+   "text": "Is that correct?",
+   "utterance_id": "U0378"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.152",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 1018.03,
+   "da": "und",
+   "text": "Okay.",
+   "utterance_id": "U0379"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.104",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 1020.14,
+   "da": "oth",
+   "text": "Alright.",
+   "utterance_id": "U0380"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.153",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 1021.15,
+   "da": "ass",
+   "text": "Excellent.",
+   "utterance_id": "U0381"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.154",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 1021.51,
+   "da": "be.pos",
+   "text": "It was lovely meeting you all.",
+   "utterance_id": "U0382"
+  },
+  {
+   "da_id": "ES2008a.C.dialog-act.vkaraisk.67",
+   "speaker": "C",
+   "participant": "MEE031",
+   "role": "UI",
+   "start": 1022.39,
+   "da": "bck",
+   "text": "'Kay",
+   "utterance_id": "U0383"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.155",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 1032.66,
+   "da": "sug",
+   "text": "Just make sure you keep checking the company web site and the emails.",
+   "utterance_id": "U0384"
+  },
+  {
+   "da_id": "ES2008a.B.dialog-act.vkaraisk.105",
+   "speaker": "B",
+   "participant": "FEE030",
+   "role": "ID",
+   "start": 1038.02,
+   "da": "bck",
+   "text": "'Kay.",
+   "utterance_id": "U0385"
+  },
+  {
+   "da_id": "ES2008a.A.dialog-act.vkaraisk.156",
+   "speaker": "A",
+   "participant": "FEE029",
+   "role": "PM",
+   "start": 1039.88,
+   "da": "off",
+   "text": "Let me see if I can do that right now.",
+   "utterance_id": "U0386"
+  }
+ ]
+}

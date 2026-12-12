@@ -40,9 +40,14 @@ def fallback_split(series_id: str) -> str:
     return "val" if bucket == 8 else "test"
 
 
-def build_splits(index_csv: Path, meetings_xml: Path | None) -> dict:
+def build_splits(
+    index_csv: Path,
+    meetings_xml: Path | None,
+    heldout_test_series: set[str] | None = None,
+) -> dict:
     """Group meetings by series and assign each series to a single split."""
     seen_map = load_seen_types(meetings_xml)
+    heldout_test_series = heldout_test_series or set()
     rows = list(csv.DictReader(index_csv.open(encoding="utf-8")))
 
     series_meetings: dict[str, list[dict]] = defaultdict(list)
@@ -58,7 +63,10 @@ def build_splits(index_csv: Path, meetings_xml: Path | None) -> dict:
     for sid, mrows in sorted(series_meetings.items()):
         seen_vals = {seen_map.get(r["meeting_id"]) for r in mrows}
         non_null_seen = [v for v in seen_vals if v is not None]
-        if len(non_null_seen) == 1 and non_null_seen[0] in SEEN_TO_SPLIT:
+        if sid in heldout_test_series:
+            split = "test"
+            reason = "heldout_human_verified_test"
+        elif len(non_null_seen) == 1 and non_null_seen[0] in SEEN_TO_SPLIT:
             split = SEEN_TO_SPLIT[non_null_seen[0]]
             reason = f"ami_seen_type:{non_null_seen[0]}"
         elif meetings_xml is not None and meetings_xml.exists() and not non_null_seen:
@@ -96,13 +104,18 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Build series-grouped dataset splits.")
     parser.add_argument("--index-csv", type=Path, default=Path("data/processed/index.csv"))
     parser.add_argument("--meetings-xml", type=Path, default=None)
+    parser.add_argument("--test-manifest", type=Path, default=Path("human-verified-for-test/TEST_SPLIT.json"))
     parser.add_argument("--out", type=Path, default=Path("data/processed/splits.json"))
     args = parser.parse_args(argv)
 
-    payload = build_splits(args.index_csv, args.meetings_xml)
+    heldout: set[str] = set()
+    if args.test_manifest.exists():
+        heldout = set(json.loads(args.test_manifest.read_text(encoding="utf-8")).get("series", []))
+
+    payload = build_splits(args.index_csv, args.meetings_xml, heldout_test_series=heldout)
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
-    print(f"Wrote {args.out}: {payload['counts']}")
+    print(f"Wrote {args.out}: {payload['counts']} (heldout={sorted(heldout)})")
     return 0
 
 

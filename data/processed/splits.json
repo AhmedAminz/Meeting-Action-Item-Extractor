@@ -1,9 +1,9 @@
 {
   "strategy": "series_grouped_no_leakage",
   "counts": {
-    "train": 98,
-    "val": 20,
-    "test": 21
+    "train": 90,
+    "val": 16,
+    "test": 33
   },
   "splits": {
     "train": [
@@ -23,10 +23,6 @@
       "ES2007b",
       "ES2007c",
       "ES2007d",
-      "ES2008a",
-      "ES2008b",
-      "ES2008c",
-      "ES2008d",
       "ES2009a",
       "ES2009b",
       "ES2009c",
@@ -97,10 +93,6 @@
       "TS3010b",
       "TS3010c",
       "TS3010d",
-      "TS3011a",
-      "TS3011b",
-      "TS3011c",
-      "TS3011d",
       "TS3012a",
       "TS3012b",
       "TS3012c",
@@ -115,10 +107,6 @@
       "ES2011b",
       "ES2011c",
       "ES2011d",
-      "IS1008a",
-      "IS1008b",
-      "IS1008c",
-      "IS1008d",
       "TS3004a",
       "TS3004b",
       "TS3004c",
@@ -133,11 +121,19 @@
       "ES2004b",
       "ES2004c",
       "ES2004d",
+      "ES2008a",
+      "ES2008b",
+      "ES2008c",
+      "ES2008d",
       "ES2014a",
       "ES2014b",
       "ES2014c",
       "ES2014d",
       "IB4003",
+      "IS1008a",
+      "IS1008b",
+      "IS1008c",
+      "IS1008d",
       "IS1009a",
       "IS1009b",
       "IS1009c",
@@ -149,7 +145,11 @@
       "TS3007a",
       "TS3007b",
       "TS3007c",
-      "TS3007d"
+      "TS3007d",
+      "TS3011a",
+      "TS3011b",
+      "TS3011c",
+      "TS3011d"
     ]
   },
   "meeting_to_split": {
@@ -177,10 +177,10 @@
     "ES2007b": "train",
     "ES2007c": "train",
     "ES2007d": "train",
-    "ES2008a": "train",
-    "ES2008b": "train",
-    "ES2008c": "train",
-    "ES2008d": "train",
+    "ES2008a": "test",
+    "ES2008b": "test",
+    "ES2008c": "test",
+    "ES2008d": "test",
     "ES2009a": "train",
     "ES2009b": "train",
     "ES2009c": "train",
@@ -244,10 +244,10 @@
     "IS1007b": "train",
     "IS1007c": "train",
     "IS1007d": "train",
-    "IS1008a": "val",
-    "IS1008b": "val",
-    "IS1008c": "val",
-    "IS1008d": "val",
+    "IS1008a": "test",
+    "IS1008b": "test",
+    "IS1008c": "test",
+    "IS1008d": "test",
     "IS1009a": "test",
     "IS1009b": "test",
     "IS1009c": "test",
@@ -284,10 +284,10 @@
     "TS3010b": "train",
     "TS3010c": "train",
     "TS3010d": "train",
-    "TS3011a": "train",
-    "TS3011b": "train",
-    "TS3011c": "train",
-    "TS3011d": "train",
+    "TS3011a": "test",
+    "TS3011b": "test",
+    "TS3011c": "test",
+    "TS3011d": "test",
     "TS3012a": "train",
     "TS3012b": "train",
     "TS3012c": "train",
@@ -367,8 +367,8 @@
       "ami_action_sentences": 5
     },
     "ES2008": {
-      "split": "train",
-      "reason": "ami_seen_type:training",
+      "split": "test",
+      "reason": "heldout_human_verified_test",
       "meetings": [
         "ES2008a",
         "ES2008b",
@@ -578,8 +578,8 @@
       "ami_action_sentences": 5
     },
     "IS1008": {
-      "split": "val",
-      "reason": "ami_seen_type:development",
+      "split": "test",
+      "reason": "heldout_human_verified_test",
       "meetings": [
         "IS1008a",
         "IS1008b",
@@ -698,8 +698,8 @@
       "ami_action_sentences": 5
     },
     "TS3011": {
-      "split": "train",
-      "reason": "ami_seen_type:training",
+      "split": "test",
+      "reason": "heldout_human_verified_test",
       "meetings": [
         "TS3011a",
         "TS3011b",

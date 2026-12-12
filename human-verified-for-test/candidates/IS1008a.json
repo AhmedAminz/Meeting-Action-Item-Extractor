@@ -1,0 +1,29 @@
+[
+ {
+  "summary": "The Marketing Expert will prepare a sales plan for the product and discuss the project budget and the sales strategy.",
+  "linked_utterances": [
+   "U0191",
+   "U0188"
+  ]
+ },
+ {
+  "summary": "The Industrial Designer will prepare an initial functional design.",
+  "linked_utterances": [
+   "U0239"
+  ]
+ },
+ {
+  "summary": "The User Interface Designer will contribute studies on user requirements to the functional design.",
+  "linked_utterances": [
+   "U0240",
+   "U0200"
+  ]
+ },
+ {
+  "summary": "The Project Manager will post his presentation to be available for all participants.",
+  "linked_utterances": [
+   "U0248",
+   "U0249"
+  ]
+ }
+]

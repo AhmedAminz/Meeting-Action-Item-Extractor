@@ -1,0 +1,32 @@
+[
+ {
+  "summary": "The industrial designer will look into what would be an appropriate technology to help users find their remote, when it is lost.",
+  "linked_utterances": [
+   "U0462"
+  ]
+ },
+ {
+  "summary": "The project manager will add the minutes into the project folder.",
+  "linked_utterances": [
+   "U0972"
+  ]
+ },
+ {
+  "summary": "The ID will present the components concept.",
+  "linked_utterances": [
+   "U0974"
+  ]
+ },
+ {
+  "summary": "The UI will present the user interface concept.",
+  "linked_utterances": [
+   "U0980"
+  ]
+ },
+ {
+  "summary": "The marketing expert will need to find information on current trends.",
+  "linked_utterances": [
+   "U1012"
+  ]
+ }
+]

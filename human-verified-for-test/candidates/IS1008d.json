@@ -1,0 +1,28 @@
+[
+ {
+  "summary": "The Project Manager will negotiate with production companies and with management to decrease the cost of production.",
+  "linked_utterances": [
+   "U0243",
+   "U0246"
+  ]
+ },
+ {
+  "summary": "He will also present the new promotion plan to management.",
+  "linked_utterances": [
+   "U0524"
+  ]
+ },
+ {
+  "summary": "The Marketing Expert will begin his marketing plan after production has begun.",
+  "linked_utterances": [
+   "U0568"
+  ]
+ },
+ {
+  "summary": "The group will evaluate the product after real units have been produced.",
+  "linked_utterances": [
+   "U0394",
+   "U0548"
+  ]
+ }
+]
